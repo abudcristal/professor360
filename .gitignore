@@ -1,3 +1,6 @@
+# Course source files — not needed by the app, may contain student data
+course_files_export/
+
 # Logs
 logs
 *.log
