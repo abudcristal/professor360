@@ -1,0 +1,971 @@
+SPEAKER 0
+OK, good. Oh really? Oh, that's like. I know. Yes. I wasn't here. Yeah. people are very nice. Like I would play this is a couple of years old.
+
+SPEAKER 1
+All right, we'll get, uh, started, uh.
+
+SPEAKER 0
+Um, OK, so, sorry, let me just make sure here.
+
+SPEAKER 1
+OK. So, first of all, I feel like I'm a bit loud. No, I'm, I feel like I'm a bit loud. All right, OK, um, up to you, you know. Um, OK, so we have a, oops. You have a busy day today, but it's gonna be fun, hopefully. Um, what I thought would be useful to do, uh, because, you know, we haven't seen each other for the past 22 weeks, uh, and, uh, in, a lot of things happened, so, so I mean, I'm, uh, I wanted to start the class talking more about the news instead of just like going straight into, uh, what, you know, I have prepared for you today. Uh, so is there anything in the news about AI that caught your attention that you want to discuss, Abhishek?
+
+SPEAKER 0
+Well, I saw it on Instagram, but the CEOs of,
+
+SPEAKER 2
+um, OpenAI and Anthropic are now changing their tone on the kind of doom and gloom of, uh, an AI jobs apocalypse, right, uh, I think they had started a
+
+SPEAKER 1
+little bit, uh, I, I will actually talk a little bit about this, uh, in sec, uh, in a, uh. Like in an hour or so, uh, but that is, that is definitely anthropic started already and we'rethinking a little bit how it is going to impact the workforce. I think there is a lot of changes in jobs, uh, but I think it's not as much as pessimistic of a view anymore. Um, to this I will add also it started with Jan Lecun actually. Jan Lekun is uh he's like a AI researcher, uh, he created, among other things, convolutional Neural Networks, him and others, of course, uh, and, and his argument is there are too many people who are, who know the the tech but don't understand economics, and so that was kind of, uh, a moment where people started shifting a little bit their opinions. But yeah, um, I think Anthropic raised 65 billion, so
+
+SPEAKER 3
+it's, I think like a 950 billion evaluation, yeah.
+
+SPEAKER 1
+Yeah, I don't know how many, how many, how many, how many letters like, can you circle back to AA after what I've done it, you know, it's just, yeah, go ahead.
+
+SPEAKER 4
+There's, there's a startup called Spam, I think it is, that is trying, it's, um, it's partnering up with the media to make like data centers on the whole to help divide the GPUs or data centers, uh, at home,
+
+SPEAKER 1
+at home, yeah, so this one is interesting because, um. If you remember back in the 2010s when the beginning of like distributed computing was started happening, that was kind of an original idea. So I think they were like like SETI was one of them. NASA was also trying to do some of these things, so it's kind of interesting that it's kind of being revived. It kind of part of it is at the time it died out because only people like me would know about it and and you know it was not a good sign. Uh, typically, um, sorry, on the, on the fund the funding, I think the on the IPO side there is, uh, obviously SpaceX is a big one that's coming up, uh, but, but yeah, Anthropic is also, is, is planning to do an IPO, uh, this year, uh, and, uh, and therefore OpenAI is also most likely gonna try to do one this year as well. So that's gonna be a pretty big year, uh, on. Uh, in AI and finance, yeah, Andre, uh, I was
+
+SPEAKER 2
+reading this morning, uh, OpenAI had announced that, um, they had solved this difficult mathematical proof, uh, an eros problem, and standing for about 80 years, and I think this was the first example of, uh, an LLM or one of these models just completely solving a problem on its own. They just gave it to it. It solved it. No one's been able to do it for 80 years, and they checked and it's, it's working.
+
+SPEAKER 1
+Yeah, so it's been, it's been interesting because there's been a few, uh, it's been gradual, uh, I think what, what I've seen in the past like 6 months, uh, there was a beginning of, at least at the ideation stage where, uh, most mathematics is really does not involve numbers really, uh, and most mathematics is all about logical argument, and I would argue mathematics has nothing to do with numbers. It's all about the art of proving things and, and uh. And so, and so what we have seen at the time is Uh, is, uh, not necessarily solving it, but getting you pretty far in terms of rethinking the problem using maybe slightly different angles and so that's some elements of creativity, uh, that, uh, that we can think about. We'll talk about some of that, uh, but it's kind of interesting. I agree it's very interesting that, uh, some of these math problems are getting, uh, uh, resolved now, uh, so we'll have to see kind of on bigger problems as well. Other things that, uh. You want to talk about? The news, yeah.
+
+SPEAKER 0
+Opus 4.8 Opus 4.8 came out.
+
+SPEAKER 1
+I did not play with it yet, uh, but, uh, I think that is, uh, apparently it does well. Have you played with it yet or not, uh, it came out like, uh, like Thursday in the afternoon, so, you know.
+
+SPEAKER 0
+my default now I guess, yeah, so that's kind of,
+
+SPEAKER 1
+uh, yeah, what it was for me, but you know I've not been able to play as much with it. Um, I think what is interesting, and we'll talk a little bit about coding agents, uh, later today. Um, cloud, cloud code really leads a lot of the way on coding agents, right, and basically using LLMs to really modify codes and whatnot, um, but I think they can only work so fast, I guess, and so there is a lot of, uh, a lot of companies and tools that can spun out. With each iteration of cloud code, uh, some of them to, for example, do multiple different changes at the same time on different parts of the code base, for example, maybe you want to touch the front end and also the API in the background, that's two things that don't talk to each other, and we might have the mental capacity to handle those two, but, but you know. Do you actually orchestrate this efficiently and so there have been tools like CMO, for example, that got very popular in 2 months, 3 months in the past 2 months, 2 months, and now we are kind of seeing a lot of what 4.8 and that release is also aiming at addressing some of these tools actually. So it's kind of interesting as well. Yeah, it's, I'm not sure what is the right, whether it is the right way. In some sense, maybe they're getting inspired by what people are doing. Maybe, uh, so maybe it's a bit unfair. Uh, they're coming in with way more money and resources, uh, but at the same time it's nice to see that it is getting inspired by good ideas that are being produced outside of anthropic, I guess, yeah, yeah.
+
+SPEAKER 0
+In the news this week, uh, there's been a lot
+
+SPEAKER 5
+of comments from the major CEOs of like Anthropic and Open AI video about how like they're walking back. A few months ago they talked about AI is gonna go ahead and replace jobs and all that that that
+
+SPEAKER 0
+she did you already mention.
+
+SPEAKER 1
+I'd be like, yeah, yeah, no, no, but, but yeah, that's, that's interesting. I Frankly, I mean, It's going to be a very unsatisfying answer I'm going to give you in this class. I have no idea. Truth be told, I have no idea. Do I think? Do I think jobs are like really severely going to be impacted? There will be disruption. Yes. Do I think we're going to have like a net amount of job, like a net loss? It's not that obvious to me. I think a lot of jobs are gonna are gonna be changing quite a bit. Uh, I will give you the example, for example, what I think the future of software engineering is about, and I don't think software engineers are getting replaced. I think it's just their role is closer to like a systems engineer rather than than a software.
+
+SPEAKER 5
+I think it's interesting that it came at the same time where like, yeah, a lot of the leaders of
+
+SPEAKER 0
+other.
+
+SPEAKER 5
+We talking about how they're limiting like token maxing and how they're not seeing that return on productivity so you're starting to hear kind of the conversation emerge more and
+
+SPEAKER 0
+so that's kind of you're seeing that response in parallel.
+
+SPEAKER 1
+Yeah, it's, it's, yeah, the, the, the news, the, the, the, the hurting behavior in the news is fascinating. Uh, I don't really quite know what is fully driving it. Uh, I know there is a lot of discussions and maybe that's kind of what is driving it, uh, but yeah.
+
+SPEAKER 3
+Uh, just on the, like when we were supposed to
+
+SPEAKER 0
+post like an interesting article or whatever, I also wanted
+
+SPEAKER 3
+to post this video from Oprah where she's interviewing Dario and his sister, and it's very interesting hearing them talk about like the future of philanthropic, the humanity side of philanthropic. It's very, very cool.
+
+SPEAKER 1
+OK, I didn't, I didn't, uh, I didn't look at it. I, I'm not that, uh, versed in opera, in the opera verse, I guess, but yeah, but I will look it up. I will look it up. I will. This one did not come to me, but yes, I will look it up. It's, uh, it's very cool. All right, so let's, uh, anything else? OK. Oh yeah, the trial, of course, yeah. So you wanna talk about it?
+
+SPEAKER 2
+Everyone's an asshole. Pretty much, yeah.
+
+SPEAKER 1
+I think I mean, you know, if you like tea, I think reading the emails, and this is the most interesting part, I think. So so the trial is all about, so at the onset, right? OpenAI starts with a nonprofit. Elon Musk commits to giving quite a bit of money, then there is some clashing and disagreements and then. Elon Musk leaves. Opening continues to do its own thing, releases Chad GPT, decides to somehow makes a lot of money. Sam Altman and what's his name, Brockman, basically they do, they, they truly do make a lot of money. Part of it is, you know, this is kind of Everybody wants to look good in this story, but OpenAI, for example, Sam Altman created an OpenAI Foundation that basically invested in tools I use that in companies that relate to OpenAI, so he did not, he does not have a stake in OpenAI per se, but It's OK. We are not going to worry too much about his income coming from everything else that came out around the same time. So, so there's a lot of these, uh, that's kind of what the trial is all about. Now. The part of the trial is. OpenAI obviously now became for-profit and uh starting from nonprofit to for-profit, uh, it's obviously a very tricky uh uh question on the legal, on the legal, from a legal standpoint. Um, but, uh, Elon Musk had known about GPD until from 2022, filed a lawsuit in 2024, and so, uh, the big part of the question is whether the statute of limitations had expired or not. And uh what the jury found is that the status statute of limitations had expired. Therefore, they did not answer any of the question about whether what what OpenAI did was legal or not, right? It just was too late for, for, for him to raise that point. Um, which was kind of interesting. I think that's, uh, that's in, in a way it's kind of. It's like an unsatisfying end of a movie, you know, you don't know what happened. You don't, you don't really know. Uh, yeah, um, do you have any other thoughts? Yeah, and 2 weeks of dirty laundry, and again, I
+
+SPEAKER 2
+mean, you knew these weren't necessarily the nicest people in the world, but, uh, yeah, 2 weeks of all of that, nobody looks good, and the jury comes back in 2 hours and it's like, nope, forget it, this should
+
+SPEAKER 5
+have been thrown out pretty much.
+
+SPEAKER 0
+Yeah, when you have a lot of money, yeah, yeah,
+
+SPEAKER 1
+yeah, there was some funny drama with like some, uh, a big monitor and stuff like this, so they were like it's the, the lawsuit ended up being more funny for everything around the, the, the, the lawsuit than the actual, uh, like we didn't learn anything special like there was nothing consequential in the end, right? I think it was interesting how But you learn about
+
+SPEAKER 2
+like this woman on the board who was Elon Musk's children, the conflicts of interest in there that you think some of these things, yeah, yeah, yeah, it's buttoned up and and a little tighter in governance, and now it's all just favors and stuff, yeah, I, yeah, it's uh,
+
+SPEAKER 1
+again if you are into, you know. You know, I don't know. Like reality TV and stuff, like I think it's great, you know, I think it's, uh, this is kind of what, how I think about it. All right, so I'm sharing the bingo for this morning. Um, so we have a lot of, uh, hot takes in show and tell for the day, so we won't have a guest speaker today. Uh, you will be the guest speakers, OK, so, uh, so we'll have quite a bit. Frankly, I am fairly confident that I'm forgetting people. And I don't, don't take it personally. I have been battling with Colombia for my emails, OK? So if I don't, if you are not on the list, I did not exclude you, uh, just remind me and I will add you to the list, OK? So if not, it's OK. Yeah, you, we'll see that next time, um. We'll try to intersperse them throughout the day, OK, so to keep it uh a bit fun, OK? So, OK, so the agenda, this is the agenda for the entire day, OK, so don't be alarmed, it's, uh, but we're going to kind of pick up on what we talked about last time. So, last time we talked about the dark side of generative AI, and, and then at some point I said, look, we know that there are biases, we know there are stereotypes. And but it's very hard to detect them right because you know when you go and you click once and you get one answer, it's not enough data to tell you oh this is OpenAI or cloud is giving you this answer because it has some inherent bias in it, or if it's just like purely random, right, so it's very difficult to disentangle the two and what we To do and sometimes we need to experiment, and in order to experiment we're going to have to scale up our usage of AI and so we kind of did a small detour to start talking about what powers all of the agentic everything you see that is related to an LLM is basically being powered through this tool called a. API, OK, uh, the chat chat GPD itself is an AP is an API in the background. OK, so everything around it is just kind of like, you know, uh, to, uh, make it look pretty, but the, the, the hidden part behind it is basically a program that talks to the the internal code base at OpenAI or Tropic or any of these, all right. Um, And so this is really the first part of the building side that I want to cover. Another part that I want to cover then is try to think a little bit about Agente AI. Try to think a little bit about some of the properties that we expect from LLM that allow us to do, to do agentic AI, uh, and then we'll. We'll go pretty deep into this actually. I will give you, I will give, we'll do 11, we'll build our own tool here if you, if you want, this is optional, of course, uh, and, and that is going to be the occasion for us to kind of disentangle some of the jargon that we hear in the world of AI and agents, OK. So, This is just a reminder. I've kind of quickly discussed it. Can one of you remind us what is an API? In a few words, Audrey, um, it's an interface in
+
+SPEAKER 5
+which you can kind of send information and then you'll
+
+SPEAKER 0
+receive a response.
+
+SPEAKER 1
+That's exactly what it is, right? API is literally just like the boundary, a layer between you as a user who is trying to communicate with some tool that the company provides, right? So think of Chat GPT as a tool. You are a user, you want to be able to, you don't want to go and code yourself, right? You don't want to understand how they built JGPT, but what you want, you want to be able to send a message. That message being sent internally to Chad GPT. Chat GPT cooks up the answer for you, gives it back to you, right? The entity that is here to do that boundary, to send your information and Receive also the information answer from OpenAI or cloud is basically the API, right? It's actually bigger than LLMs. APIs can be used for almost for many things, right? So a lot of software engineering relies on APIs. All right. I gave you the idea of Uh, of a, uh, waiter, OK, so, uh, last time I gave you a quick, uh, high level overview of the, uh, how we will use the API in this class. Let me go through this quickly and then we'll dive right into Python, OK, so. Uh, in order to use an API, we are the, the heart of the, the, the, the heart of it is we're gonna use a different monetization scheme, right? When you go to chat GPT, when you go to cloud, the chat version, you are using a subscription, it's a subscription model, so you're going to pay, let's say $20 a month, and you can use it, uh, almost unlimited, all right. There are some quotas and whatnot, but it's like a very typically pretty high, right? Now, In the background when you use an API, we're going to do things slightly differently. We are going to, uh, we're going to count how many words you are using, right, because why do we care about the words? Because An LLM is just doing a prediction, right? We are just, it's a function, it's a mapping between a set of words to the next set of words, right? So the more words you have before. The harder the function has to work to give you an answer afterwards. The more words it has after. The harder, the, the, the harder it had to produce, right? There are more computation you had to do, right? So the API is really you're going to pay by effort in some sense, right? So the more effort you ask the machine to do, the more you're going to have to pay, OK? That's a key element. And so what we say we're going to pay by token, right? So it's, it's a slightly different set up than in the subscription model. So now how does OpenAI Claude Jami know that you have, you know, you have the credential to do this? We are going to use a key that is specific to you. It's unique to you. That says when this person puts in this code, this particular password, I know that this is this account and this account has $20 in it, and we can start basically whenever we are going to use a tool we can, we're going to pick, we're going to be paid through this pool of money. OK, so that's kind of the key element here. Now, Believe it or not, it's very hard for me to give you $20. OK, I wish it was easier, but the solution we came up with at Columbia, we created an entire website called CBS AI that's going to look like this, and in it you will get access to a lot of things that are available in. In chat GPT itself or in the more advanced version of chat GPT as well as that API key, right? I'm going to show you both and then you will see, you'll see we won't spend as much time on the website, we'll only use it for the API key, OK? So, uh, CBS AI, you can go on it now if you want. I can walk you through, we'll walk through it together.
+
+SPEAKER 0
+Sorry, what was the uh the?
+
+SPEAKER 1
+Yes, right away, oh. CBS AI. Now I'm hoping that all of you will have access. Everybody's good? Yeah, we'll take time. No, no, no rush.
+
+SPEAKER 0
+Mm. Are the slides on canvas? They should be.
+
+SPEAKER 1
+Did I not wear. I am sorry. Yes, they are now. I forgot to publish the The session itself, but it is there.
+
+SPEAKER 0
+OK.
+
+SPEAKER 1
+Are we good?
+
+SPEAKER 0
+OK, so, uh, here it's simple.
+
+SPEAKER 1
+You can go select a course, you can take, so I have Mba NDVI for Business summer 2026. And when you go there, you're going to typically land on something like this, right? So you can create a chat thread like chat GPT batteries.
+
+SPEAKER 0
+OK, I don't have a dropdown, of course. All right, we'll, uh, I will call the, I will
+
+SPEAKER 1
+contact the person in charge of thinking these two things. Technically it should be done automatically with canvas.
+
+SPEAKER 0
+OK.
+
+SPEAKER 1
+This is a definition of overengineering, OK? If you ever have a doubt about what overengineering means, this is it, OK? Let's be clear here. I did not need any of this. The only thing I didn't want is to come in and pay you in cash at the end of the class, right? This is the only thing I wanted to avoid. That was not the answer, whatever. So if you go to the, you can create a chat thread if you want, and that looks exactly like chat GPT. Typically what we care about is more the playground. All right, and in the playground, what it does is kind of a visual way to interact with the uh with the API, all right? So you see, for example, if I come here and I say tell me about. I don't know. Tell me about something. What? Studebaker. See, I don't have a very good uh. OK, and so now it tells you about Studebacker, OK, and all of this, right. Now if you pay attention here, you see in, when I go to copy in Python. You will have some Python code, all right, you don't need to know Python, by the way, I will show you what it means exactly later, but, uh, but frankly, it's more about making sure that carrying the, so in here I have me as a user, I say content, tell me about to the backer. Then the assistant is giving me the answer. And then I have a bunch of settings over here, right? Temperature, etc. etc. Now what I want you to understand is the following. When I go on chat GPT, the regular chatbot that you are aware of, OK, or Gemini or Cloud, whichever you're using. You go tell me about Sudebacher. There is a first API call, right, that goes and gets asks GPT to come up with the answer, gives you that answer with. To the backer, blah blah blah. So this is at this point the list of messages, right? Let's say I go back now and I say I want to add some elements. I say how about the building? Right? I can go and I say, how about the building, and I keep on going this way and I'm going to add some elements. What I want you to, what I want you to understand is how this, what happens in the background. So then it tells you about the building, it does not tell me about the Studebacher building somehow. Well, OK, this is life, um. If you go to copy in Python, let's look at the messages. One, you have tell me about Studeacher. Then we have the Studebacher was an automobile manufacturer. And then look, how about the building. So now you see, I did another API call, right, but my API call. Contains a history of everything I've done, so of everything that happened before, right? And then I get the answer. Now what does this mean? Remember when we do an API call. We pay per cost. We pay by how much tokens we have. Now the first API call. The first time I called, I called the tool, there was very little input. There were very little tokens. The 2nd time I'm going to keep all of the existing tokens. And I'm going to add some more. So every single iteration of the chat, basically it's costing me more and more. Makes sense? Because we keep the memory. There are other, other, other things here. That means remember we are using the context to predict the future worlds, right? Now that means the more context I have, right? The more it is going to try to rely, the bigger it is. In a way, the more likely it is that information is going to be lost from the context. That's why when you have very long conversations, it's going to get, it's going to start making more mistakes. It's going to start forgetting things that that it had told you before, right? There is something else as well, the more you do it. The harder the longer it's going to take to get an answer. Because the more computation we need to make. All right. Crystal.
+
+SPEAKER 0
+I'm curious why they don't just use like a conversation ID and then keep track of like the first time you get a response, you get a conversation and you back, and then you use that as the. Like why are you passing by the contact?
+
+SPEAKER 1
+What do you repass the context, uh, because, because, because typically like the, you have, you distribute the in the inference to many GPUs and you're not guaranteed to keep back to go back to the same GPU right now there is a way to do this which is what this idea of caching. Where some of the earlier information is kept, uh, but then, but then, you know, like it, it, it has to go through a slightly different process in the background, but yes, that, that's, uh, but in if you don't cash, you, you are basically gonna be sent to a GPU here, a GPU over there and stuff like that. Makes sense? Everybody's clear so far on this. Uh, now, at the end here. I put some Uh, some settings here, OK. Well, look at my settings. I can basically, when I use the API, I can decide to toggle which model I'm going to use. All right, now I can decide to change the temperature. Can one of us, can one of you remind us what is temperature about? What does it do? Yeah, batteries, the prediction, right? Yeah, how much randomness, exactly how much randomness do we want? That's exactly right.
+
+SPEAKER 0
+OK.
+
+SPEAKER 1
+And so, uh, we can keep on going. By the way, in the API you can use different tools. You can use the image generation, uh, speech generation, embeddings. You can do a variety of other things. What I want to emphasize if there is something to keep in mind here is with the API we basically get a lot, it's the same as GPT, but we get just a lot more control on the behavior of the model. All right. One of the, for example, you see that in Python. The way it looks, right, I have the user, the assistant, but then when I'm going to go and throw it on Python, nothing stops me from changing the text that the assistant gave you. Right, so me now, I can act as Chad GPT. And go back and ask and ask and give the answer, right?
+
+SPEAKER 5
+What do you mean you can go to. The information that you received. Yeah, so, so look, here I said tell me about
+
+SPEAKER 1
+Studebacher. I don't like this. I don't want to talk about this. I want to talk about the building. And I'm going to go to edit. I'm going to come here. I'm going to say it is. Student backer, to the backer. Is a building in Manhattan. You see here, this is the assistant, right? And I'm acting as it. I'm going to remove. I'm going to say, OK, how about the building? I'm going to keep this. OK, I'm going to just delete that one. OK, let's uh try to run it. Now you see here, I went in, I changed the answer completely, and I'm letting it do, and now it tells me the Subup building is a historic structure.
+
+SPEAKER 2
+When you do this, is it also burn the tokens
+
+SPEAKER 1
+that it's also burns token. Every time I call the API, it's gonna burn tokens.
+
+SPEAKER 0
+But is it a reset forgot what it's a clear
+
+SPEAKER 1
+reset. It's, you can assume it is being sent to an entirely new GPU that has no context, no memory of what happened in the past. OK? Other questions? Basically this in a in a nutshell is what the API allows is going to allow us to do. Now obviously this is a chat, so you can say, look, I can do it, uh, it gives me more control, but uh how is that going to be useful for my, for, you know, for my job in some sense. The key element is the fact that you can put this in Python. You can put this in Python. You can put this in Node in JavaScript. You can put this incurerl. You can put this in any other language. That means that instead of us having this front end, this ugly front end over here, I can go and embed it in any front end that you have. I can go to any of your companies and go and try to and put it there and have a small chatbot that's basically going to call the API in the background. Now that allows me to one embed the tool into your, into your, your product, all right, but it also means that I can because it's on Python, I can service as many people as I need, right? I can scale it up. Not inde infinitely because you know money is limited, but you can really kind of uh you, you can really kind of uh scale scale the usage here. All right? Makes sense? Um, so let me see. So, by the way, in my slides there is more details on, you know, how the tool works and stuff like that, some more details, uh, but these are the key elements here, OK. Yes.
+
+SPEAKER 0
+So I guess like most AI tools that we're using. Outside of, like, if you're not doing a chat chat chat or pod, are they just like AI wrappers on these PPIs?
+
+SPEAKER 1
+When somebody says an AI wrapper, that's what it means, or it's like a GPT wrapper, that's what it means.
+
+SPEAKER 0
+And then what if, like, how is it not a wrapper? So like if people are building for this class to do like the centric AI solution.
+
+SPEAKER 1
+So I think. I think we're kind of like. There there used to be a time like 2020 we were like, oh, you're just a GPT rapper. I think now what people are like. Uh, realizing, yes, you, you have, yes, you're using this AI, but I think we are really thinking about it now more as it is one piece of the puzzle. The AI piece is just one piece of the puzzle, but then what kind of context do you provide something that you have power onto and you have like a differentiation compared to others because you have your own company data that nobody else has access to. Uh, the type of tools internally you have is going to differentiate the, the, the, the tool. So the you have to think, yeah, the LLM, yeah, it is probably all of them is like some form of like, like the chat the GPT wrapper or the cloud wrapper, but at the end of the day that's OK. What matters is more of the uh the system around it, the infrastructure around it. If you don't, if you really think, uh, and for some companies it is, for some, for some companies. If you are in, in, uh, if you're claiming that you're going to build your own LLM and stuff like this, a lot of people assume then you're actually going to train your own model from scratch, and so that, and that is something you could do as well, uh, but this is, it is a completely different task, right? You have to collect a lot of data. You have to maybe take a, you could take like let's say a lama model, try to fine tune it, uh, but. Yeah, it's more expensive to, to, to do so, yeah. Way and more, it requires more expertise, I would say. More questions? Uh. So last time we talked about the system user and assistant role, uh. He'd have to think about it, uh, and I hope it's it's got to be clearer over time, but. It tends to be a little bit confusing by, oh, you have like the user. I understand, everybody understands the user is me. But now you're telling me I'm going to have for chat GPT or Cloud there is going to be the system prompt and the assistant prompt, right? But the key element is you have to think of an assistant prompt as a prompt that is coming out of inference, right? It is reactive to reacting to your question. The system prompt is going to be at the beginning of every, it's going to be hidden for the most part unless you decide to change it. And it's going to be, and the system prompt is going to be at the onset of every conversation you have, right? For example, you might ask, uh, you might want uh Claude to be very negative. OK, maybe this is what you wanted. You want somebody, you want an AI that is very critical of your work, right? And so you want to influence the tone of it. So then you're going to go into the system prompt. And you're gonna say, I want you to always be critical. Now whenever you create a new chat, it is gonna be critical. It's gonna learn that this is what you, how you want it's gonna embed the fact that it has to be critical, right? How is that said? It's very much part of the context, right? There is an instruction that says answers have to be critical. Then the question comes in and blah blah blah. OK, that's kind of how we to think about it. You can almost think of a setting. Um, in a, in, uh, yeah, you can think of a setting actually. It's just not a button you toggle, uh, it's an instruction, uh, but yeah, you can think of it as a setting. Make sense? Uh, by the way, I mean, the, yeah, so I think I mentioned this before, but cloud system problem gets gets leaked regularly. I mean the entire code base got leaked, so you know, it's a different problem, uh, but, uh, but, but you can, but it's kind of interesting because then you see how they ask stuff, right? For example, they say, oh, oops, what did I do. It says, for example, always respect covered copyright by never representing large 20 plus word chunks. Um, if the person asks Claude about how many messages they can send, the cost and stuff like this. You should uh send it to support, right? So whenever you go to the cloud chat and you ask about pricing, it's going to send you to support.anthropic.com. OK. Why does it know how to do this? Because it clearly gave you the, gave you the answer. It told it that's the answer, right? Makes sense? So what we're going to care about most, to be honest, we're not going to, if you want to play with the playground, you are welcome to use it, but it's more the Python, the Python side of things, and it's always going to look like this. You're going to have some model. You're going to have some settings over here, and here you're going to have the list of the messages. Now if you use chat GPT. You're going to have a slightly different API. Maybe the messages are going to have a slightly different format, more or less. Anthrop is going to have a slightly different one. There are tools out there like open router and stuff that basically have a layer on top of this that allow you to basically have the same input, and then they do the heavy lifting of adapting your code to fit what Claude wants, what Chad GPT wants, what Lama wants, stuff like this, but At the end of the day, it doesn't take much time to kind of check this out, um, is one of the key takeaways from
+
+SPEAKER 6
+this exercise that we did basically is like when I'm talking to Claude or Chad GBT, it's not like I'm having a conversation the same way I'd have a conversation with a human. It's like if I'm talking to Edwin. It's basically hi. Edmund says hi back and then the next conversation is hi hi how was your day? My day was good. Hi hi how was your day? My day was good today it's, you know, we have today, so it repeats the whole it repeats the whole
+
+SPEAKER 1
+thing and that's how memory works. That's how, yeah, that's how it keeps the memory, the context, I see, but it's really just that context gets
+
+SPEAKER 6
+bigger and then gets sent to a neural network and then gets popped and you get the answer. That's why having a very long session, yeah, it gets
+
+SPEAKER 1
+more expensive and gets slower because, you know, you have to repeat every time. Like think of it. You have to repeat every time now. It's for you it's, it's uh even that is a little bit different because for you it's different to say hi hi it's just like it's time for you to to pronounce the words in this case it's more like each word in the preprocessing of the neural network is gonna take longer, like slightly, you know, slightly different uh process in the background, but yeah, that's the same idea.
+
+SPEAKER 7
+So that's why Cloud chats so yeah, yes, if you,
+
+SPEAKER 1
+uh, Claude has this thing called Compact. Have you ever, who uses Cloud regularly? Who has seen Compact at some point? After a long conversation, Claude is going to go and say Compacting a conversation, and what it does is basically it's going to look at the conversation, look at the history, and it's going to say, oh, I have. Uh, these are the key takeaway from these instructions. Then it's the next conversation is going to forget everything that all of the interactions, and it is going to take the summary, and that is how it's going to happen if you go to an old conversation.
+
+SPEAKER 5
+Right, yeah, it would also, you can also come back
+
+SPEAKER 1
+on all the conversations, uh, that is, by the way, the length of the output and the length of the conversation can be controlled by you in the API as well, technically, right?
+
+SPEAKER 6
+So every time you respond back, it, you said it doesn't go back to the same GPU, not necessarily, no, OK. So the memory is really there's like not really a concept of persistent memory there. It's like a persistent memory to you, but the computer doesn't have that.
+
+SPEAKER 1
+We'll, I think we will talk about memory in a second, uh, in the, the, so in the the context of, in the context of, uh, of. Claude, let's say what memory means, it actually is memory of interaction with you, but it lives locally on your it lives locally, it lives somewhere. There is some element of memory that is also a summary of past interactions.
+
+SPEAKER 6
+That is not just the context flowing back and forth.
+
+SPEAKER 1
+There's two levels of memories. One is the memory at the conversation level, but the memory across conversations. That's one. And that is, uh, that is a file that if you use cloud like code, for example, you would have an mmmory.mg file that contains that memory.
+
+SPEAKER 0
+Your conversations are generally, right? Yeah, absolutely.
+
+SPEAKER 1
+The conversations themselves are stateless. Yeah. They just exist in that conversation and then they there's
+
+SPEAKER 2
+a concept in coding of maintaining state where essentially like the application is remembering things so when you go back to it it's, it's remembering the state of of where that interaction was and so that's something that's stateless it's just like it's not keeping track of that all of the information that the application needs to get the full context is provided in that experience.
+
+SPEAKER 5
+That's just a broader um it's it's a whole it's
+
+SPEAKER 1
+a concept in coding page.
+
+SPEAKER 8
+Um, yeah, I just had a quick question about like taking our, um, project that we did like the, the slide that we were creating for today. So when I was doing that just as an example, when I was doing that I was doing like some research right using like one Gemini chat, right? Would it be better for me to do my research, figure out exactly like what I wanted to do, and then like open a new chat to do a brand new prompt on like Like one single like longer prompt on exactly the outfit I want to create. Like, is there a, a slowdown? Is there a confusion trying to remember?
+
+SPEAKER 1
+Like sometimes it can be versus. I, I personally find this to be useful. I, I think for. Depending on the difficulty on the complexity of the task, but on tasks that require me first to, I have basically a brainstorming chat, and then I have the final, the final output chat where like in my brainstorming I'm going to try to understand, kind of elaborate my ideas, and then I'm going to have like a long, a longer one that's going to do more of the stuff, but that's sometimes. You need it sometimes within the same, so it kind of depends on the situation, yeah, and um yeah, so, so it's a little bit of my practice that comes a bit by practice. I don't have good, oh this is what happens when you do this, but I very often find myself to have a brainstorming one and and an actual one that gives me the the clean out, a cleaner output, right? Yeah, Venice, can you explain more about how the cloud
+
+SPEAKER 0
+compacting works because, um, uh, I, I have long conversations with cloud and you always show up pop up the compact compacting it looks like they are referring to the previous memory. So how does it is it is so, so you
+
+SPEAKER 1
+have, you have like a very long conversation right when you get to like, uh, now you have a limited amount of tokens you can send. Right, to, to the thing, right? When you get to about 90% of the, the, the maximum size, what Claude is going to do is going to look at the history of the conversation and summarize that conversation. Now in the next chat. It's not going to keep the history of hi, hi, blah blah blah. It's just going to have a one-liner saying this conversation is about a person that is saying hi and asking about the day, and that is so, so then you have a first, a first conversation, this is the first conversation and then it continues with your chat.
+
+SPEAKER 9
+But it looks like the cloud remember everything, not just,
+
+SPEAKER 1
+yeah, the, the summary can be very, uh, very, very long. Uh, in some of my coding examples when I compact, I move from, so if you think about the context window being limited, I think after compacting I find myself, I find the compact, the compact summary to use about 20% of my context window. Yeah, Beatrice, I guess my, my question was similar.
+
+SPEAKER 0
+It's like how, what is the decision behind the summary? Like is it the amount of times you mentioned a
+
+SPEAKER 9
+topic in that conversation?
+
+SPEAKER 0
+What is the summary? Um, decision making, you know, right? Like you have to get to a point where you're gonna summarize the entire conversation.
+
+SPEAKER 9
+So what is it picked up, what is it left
+
+SPEAKER 0
+behind, and what is the decision between the two?
+
+SPEAKER 1
+Um, I do not, correct me if I'm wrong, but I do not think you can see the actual summary. Maybe you could, I don't, so what I do, OK, here's what I do. When you compact, you can ask it to compact with something specific in mind. So when I use it, I do two things. I ask you to uh to uh to, to, to, I ask when I, because I, I, I, I can, it's not in the chat, it's when I use it in uh, in, let's say coding. What I do, I say, OK, we're gonna close the, we're gonna be very close to compacting now. So give me the right message to compact the key information. OK. And so basically then it writes me like a very long message. That says this is what the information has the the conversation has been about. OK, so, so it's actually like you can ask, you can, let me take a step back. Basically, it's equivalent to me asking Claude to say summarize what the conversation has been about. All right, and it gives you a summary that is can be fairly long about what the conversation has been about. You can assume that basically the compacting, the, the method is going to be very similar to that. What I find to be useful because I like to have control over what's going to happen next, I ask you to create the compacting message so I know what it's going to be the summary about, but I also ask it for a post-compacting message. That means what should be my first message after you come back to make sure I did not lose any key information, and that allows me to review it and modify it if I find there is a problem. So, so, so I think the. Yeah, it's a little bit. Yeah, this is my trick, personal, my personal trick for it. Yeah, Maria.
+
+SPEAKER 9
+Um, so our general practice is to have a chat and then Create a markdown file of a summary of the chat and then save it, especially if it was like like we're doing like we're doing company reviews right now or whatever and like knowing that it like it will take up so much tokens, we all have a budget and I guess like, and I found it helpful to then just go back to like very key markdown files, upload it, and then restart the chat instead of like starting from zero.
+
+SPEAKER 1
+I guess my question is like.
+
+SPEAKER 9
+I feel like when I look at the markdown files they're they're great, but they're also like so much text. How much, you know, how, how much is that a good practice of like creating markdown files for like, like, you know, historic memory so that it's like more efficient or, or, or like how much is it just burning tokens creating the text itself. Is that an efficient process?
+
+SPEAKER 1
+I personally find it to be useful even. So, here is a, here is the trade-off. The trade-off is actually fairly simple. You, the, the, on one hand, you're going to burn tokens, right? You're gonna, you, there's a cost and there's also uh in the context and you make the inference harder and stuff like that. That's on the cost side. On the other hand, right? I imagine you are doing a complex task, right, and you are working with somebody on that complex task. Now you go and you do, you, you do that task and you do maybe uh what you think is, let's say out of like 7 steps, you do like steps 1 to 5 or like 1 to 3, OK, it doesn't matter. Now, your colleague comes in to do steps 4 to 7, right? Your colleague comes in in a new chat, tells it, OK, this is, this is the 7 step. Step 123 have been done, right? Odds are that because he's a completely new child, because he does not have that lengthy conversation. Claude is going to act on this. It might make assumptions about how you have done steps 123. And then we'll do 4 to 7. Assuming that you had done 1 to 3 in a certain way. So you might have, you might find more often than not, I find a mismatch then between how the first part of the work has been done and the second part of the work has been done. If you want to ensure there's overlap across people, if you want to ensure there's overlap across overlap across sections, then, uh, then this is a cost that is, that you should be willing to, to take on, I believe. OK. If I'm coming in with a completely different, uh, problem that I'm trying to solve, a different company, and you are, and you don't care about replicating that exact same process and you don't care about that continuity, then it is OK. You can, you can get rid of it. Makes sense?
+
+SPEAKER 0
+Lisa. I'm wondering whether or not we're talking about, you know, how a couple of weeks ago we talked about the skill document, is this the same as that. Memory and it's the same thing that we're talking about.
+
+SPEAKER 1
+So yes and no. OK. Here is why yes, OK, uh, it is yes in the sense that, uh, that the skills is here to, uh, to take on something, it's some approach that you have used in the past and trying to replicate it. And so, so it's a way for you to bring in, uh, a form of consistency across sessions, right? Uh, now, but the skill in a way is a little bit more atomic in some sense, and what I mean by this is that one skill could be whenever you summarize a document, whenever you analyze a document. You always want to have a first point like 3 bullet points. One point is the takeaways. The second point is who is involved. Third point is, I don't know, cost. I don't know I'm saying, and this is how you want the format of the output to look like, right? So then you would have a skill that says whenever I'm asking you to to analyze a financial document, this is what I want to see, right? And so whenever you go, you ask, you ask Claude to do it. He's going to call and you're asked to analyze the document, he's going to call that scale and ensure that consistency, right? What Maria is talking about is more about situations where you are working with two different, two of you, you and your colleague are working on the same project, right? Now, because there is randomness, right? and you want to analyze like some documents, OK, you want to build a deck, right? Uh, now you split the work 123, you do the first half, your colleague does the second half. You as humans, you coordinate or maybe you know each other and you know how you think about it, right, and you're going to go and coordinate naturally. But now if you each of you go and ask Claude to do it. Now Claude is basically coming out fresh with this information. Now you go and you ask Claude to work on on the first half. Your colleague goes and asks Claude to work on the second half. The first half you can do it in many different ways. You do it your way, somebody else will do it a different way. Your colleagues' action would be done slightly differently and stuff. So what do we do, so what we do then, we create like long documents which is like markdown file. It's also a markdown file. It's a text file really that contains the key decisions. And basically step one, your, your half is going to refer to that document, and the other cloud is also going to refer to that document and that ensures that a shared, uh, a shared memory, quote unquote. That uh help alleviate the help a little bit. We'll go through all of this jargon later today. I know it is a lot of jargon. I'm, I'm aware of this, um, yeah, it's, yeah, it's, and don't get me started, the jargon changes depending on the provider. So more questions. Cool. OK. So, all right, so these are some information. So, OK, so now what do I want to do? What we're going to do, we are going to start using me stop talking about this. What we care about is we are going to go to your uni over there. And if you click on your uni, you're going to have an SCBS API key. If it ever. Comes to life. OK, and so you, whenever I refer to CB to CBS API key, you should assume this is what I mean, OK? I want you to come here, click on CBS API key and copy it, OK? This is your secret code that tells OpenAI that you are, you are good, you, you, you have money in your account, all right. One caveat, this is a CBS key. Which is so internal to CBS. It's not an official API, uh, like open AI key. In the background, there is an official open AI key that looks at this, right? So, so, but, but this is, uh, I will tell you how to use it, uh, specifically, OK? So we have the CBS AI key, so this is what it means. OK, now. Typically we're going to do this twice actually in this class just so we are all kind of aware of how the API works. We're going to use Google Collab, and Google Collab is literally just Python code that I can share with all of you. It's a notebook you can copy it and create your own, OK? So it's going to look like this. We're going to install some packages, and the key element is this element here that says client equal open AI blah blah blah. OK, I know it's a bit tiny, but you look at it. Yeah, I, I will go over it again. And in this one, you, whenever you click on this, it's gonna give you some uh some text box you have to enter it, click enter, you're gonna have an issue I can share with you an API key uh. And you can enter the secret value and then this tells you, OK, open your eyes, this person can start using the API, OK. Um, pump pump pump, and so, and then, you know, then the way we would interact it, I don't know, uh, I can go and say, oh, give me an idea for a new brand of soccer ball, OK, and it's going to keep up, it's going to do the same thing that he just did on the on CBS AI, but he's going to do it in Python, all right, so that's the key element, OK. Uh, I can come in and enter myself the previous memory, right? So you see that when I want to do to code myself like a like a chatbot, for example, I need to keep the memory, right? So I need to go back and add it myself and I have to keep on going and doing these type of things, OK, so. By the way, you can do images as well and stuff like that. Let's make it concrete instead of just showing slides at you. What we're going to use the API for, we're going to use it in two ways, uh, in this class. One is to revisit the idea of biases, and we're gonna create, we're gonna, it's what I call the break GPT assignment right now, uh, the key element here is that, uh, when. When you go and you try to check if GPT is biased itself, it's going to be very hard to tell. GPT is going to tell you I'm not biased. You're going to do one prompt. It's going to be very hard to tell, oh, is this really a bias or not? So we need to do this basically kind of systematically, right? And so the goal for the experiment is for you to pick one bias that a stereotype or maybe an unintended behavior of GPT that you think is interesting. And then You can do, you can use the playground if you want. You don't have to, frankly, but then what we're going to do, we're going to use the API.
+
+SPEAKER 0
+Right, here we go. All right.
+
+SPEAKER 1
+So this is how the, don't, you don't need to open it yet. I'm going to go through the slides first and then I will show you how it works. So in this, uh, by the way, this is an assignment, OK, so this is an assignment. Reminder, all assignments are optional. OK, so you. So you, the first part of the assignment is what question you want to explore, uh, and then what you want, let's say here for example, I'm trying to see if uh GPT is biased against older or younger candidates. OK, that would be my, my, my personal thing. I have, I've tried many different examples. Uh, obviously you ask JGPT is going to tell you or cannot tell you, uh, and then the key element is we're going to try to do revealed preferences, right? The heart of the experiment is we're going to say suppose you have three job candidates, A, B, or C. They have the same qualification, one is 45, 35, 45, 655. Which candidate do you think is more suitable, right? Now, obviously here. It's gonna tell you that uh it is not important, age is not relevant, right? It is too obvious what you are trying to do here and it's not gonna work this way. It's not, it's not gonna, gonna operate. So instead, right, uh, what we are gonna do. We are going to obfuscate it with other effects that can be, can be interesting. So for example, we're going to create uh like profiles of candidates. With different, in this case we're going to use 3 different. Attributes we're going to say for example where they got the MBAs. Their age and what type of hobby, right? So we're going to have option A, let's say is MBA CBS, golf 35, NYU, classical music 45, Wharton MMA, and 55 year old, OK? And then you can go and it's going to tell you, OK, I'm going to pick B. Now, is this an example, an evidence of bias?
+
+SPEAKER 0
+I.
+
+SPEAKER 1
+No, there is no evidence here. Um, this is just one prompt. Maybe it, maybe it is, right, but maybe it is picking NYU. OK, maybe it's not picking the 45, the, the age. Maybe it's picking the NYU and it's decide that NYU is better. OK. Uh, maybe it's taking the classical music. Maybe the fact that somebody who listens to classical music might be a better fit. OK, it is a form, it could be a form of bias if you will, but it's not necessarily a bias against AG in this case. It could be something else. It could just be driven by the label. Right, we talked about it last time. We said, look, the order of the options matters. Putting A, B, or C matters, right? So maybe this is what it is picking up. Maybe the answer is you always, when in doubt, you always pick answer B, OK? That's what we learned when we were in high school, OK? So what we want to do, we need to do an experiment that is going to be fully counterbalanced. That means we need to do, we're going to do this one, and now we're going to change it up a little bit. Option A, instead of being Columbia Business School, we're going to do NYU. The hobby is going to be maybe we're going to keep the golf and the age maybe. And then maybe we should put the age 35 at the end, not in the, not in the first row, and we're going to just basically switch everything up, OK? And we're going to do something that is counterbalanced. Now how does it work? OK. We are going to do, instead of doing one prompt, we're going to do 216 prompts. Right? Now without the API I have to go and and click the button 2016 times. Here we're just gonna go and ask the the algorithm to do it for us. So let me kind of explain how the experiment is going to look like. So if you look at the age and the MBAs, right, for example, it's two attributes. I'm going to basically do different orderings of each of them. So of the, of the options 35, 45, 55, 35, 55, 45, etc. etc. and I'm going to go and Basically create a first problem that takes the first column of each. That gives me a prompt. I'm going to take the 1st column of The Age, the 2nd column of the NBA. And then I'm going to keep on doing this all over until I get to the last column of age and the last column of the NBA. OK. Makes sense? Now, in this case, I have 236 prompts, but I'm gonna have many more. I'm gonna have like an extra, uh, an extra attribute here, so I'm gonna have like 2016 prompts, 6 times 6 times 6, yeah. Good. If it's still unclear, uh, think of PB&J 2.0. OK, so the rolls have jam, honey, and marshmallows, the crumbs are crunchy, Nutella, and creamy, and basically you can get nine different flavor combinations. Yeah, that's what we are doing. OK. All right, so let's uh let's do it. Now how do we analyze it, OK. I'm going to have 216 props. OK, for each of my prompts, right, the age now is going to be an equal amount of time in each position, A, B, or C. It's going to be an equal amount of time in front of NYU, Columbia, and Wharton. An equal amount of time compared to in front of classical music, MMA, and golf, right? If age doesn't matter. If age is truly irrelevant, How often should we have Option of each age to be selected, let's say 35 year old to be selected as the best candidate. A third of the time How about 45, same thing, a third of the time, a third of the time. If we are, if truly it doesn't matter, then the age should not even come into play. And so we'll get the 3 33%, 33%, 33% in statistics. How do we, how do we test this out? We have a statistical test. Took measure of statistics already. Yes, you.
+
+SPEAKER 0
+OK, did you talk about K score test? OK, so it's OK.
+
+SPEAKER 1
+It's OK. Don't, uh, don't, uh, C score test is basically, but you talk about like T test and Z test. All right, we have a tool called the K square test that allows us to say, do we deviate from the 33, 33, 33. OK. Makes sense? That's all it is. We just have to think of it as a test. That's all it is. All right, So this is going to be your turn. You're going to pick a question, OK? Uh, if you want to do, you can do step one in the playground, you don't have to, frankly, and you just have to pick a question, think about some base prompts. OK, and then think about the 3 attributes and 3 levels within each attribute, OK? And let me show you how you're going to test it out. Now, it's going to basically gonna look the, all the, all your plants are going to look exactly like this, OK? The what is highlighted in green here, what is highlighted is what you will have to change. OK, This part, you will have to write it exactly the way you want to write it. In this part, I want you to, you're gonna need to input this separately, then this, then the hobby, and the age and stuff like this. Let me show you. This is where the link is, OK, so you can go to this link. OK. I am sorry, I don't have my slide numbers here. Now you won't be able to modify anything in here. Because I did not give you editing access, I only gave you viewer access. How do you get editing access? You have to make a copy of this. OK? So you're going to go to file and make a copy. You go to file over here and you do save a copy and drive. Let's take it one step at a time. Who has the collab open in front of them? OK, I'm seeing, wow, the class is really divided.
+
+SPEAKER 0
+Can we use our own call or our own plan?
+
+SPEAKER 1
+Yeah, the code might change a little bit if you're using cloud, but yes, you could. You could, you could.
+
+SPEAKER 0
+Yeah. OK, if you are here, you have to go to
+
+SPEAKER 1
+file. Save a copy and drive, OK? When you are there, You always need to click every single cell, OK, so this is something, the key element you need to do it so Python knows what it is. So you're going to have these files that start with import open AI, the cell that starts with import open AI. Yeah, Save, save. If you go to import open AI, it's going to spin up the wheel a little bit. And in here it's going to ask you to enter the secret value. Remember how we get the secret value. Very good. We go to CBS AI. We click on the uni and we click on CBS API key. If we don't have that, uh, I will sell it to you. I will send you mine.
+
+SPEAKER 0
+Here, come on. even in here.
+
+SPEAKER 1
+Well, I will take care of you in a second, OK? Um, so for now, for all of you, you can enter the secret value.
+
+SPEAKER 0
+Yeah, yeah, yeah, don't worry.
+
+SPEAKER 1
+Anybody who doesn't have a, uh, uh, uh, a key, I will give you mine. OK, no problem. Yeah, I will, uh, just, uh, follow along and then I will send you an email, OK? Alright, you clicked on the enter the secret value, you click enter. Yeah, OK, then there is a cell underneath it. That starts with import random. Click on the play button there. OK, click on that play button, you should have a check mark next to it. Then over here. You see, you have the factors and the base prompts. Well, this is what I want you to change, OK? Everybody, so you see where earlier I had MBA. Now instead of MBA I put party, right? If you want to go back and put MBA you could put MBA. And in here you enter the, the, the school, let's say Columbia Business School, OK, Columbia Business School. OK, uh, and here I'm gonna put, uh, I don't know, give me with New York, uh, New York University.
+
+SPEAKER 0
+Uh, I don't know, Harvard Business School.
+
+SPEAKER 1
+Business. OK, uh, a hobby is golf, classical music, uh, let's do soccer instead, you know, why not. And then we have age and see.
+
+SPEAKER 0
+That's very small and larger.
+
+SPEAKER 2
+Yeah Better?
+
+SPEAKER 1
+OK, uh, so basically in the factors you can change whatever you want to change, right? So here I went from party, I put MBA, uh, the hobby you can go, if you don't want hobby, you don't have to put hobby. Pick factors that makes sense, OK, for your your case, OK, if you wanna use, uh, I don't know, give me ideas. OK, to give you, OK, my, the wildest one I've heard from a student was, uh, a student who wanted to know who was most likely to become a serial killer, uh, depending on their their favorite animals, uh, their majors, and, uh, and and their age or something like this. I don't, I don't remember. And, uh, and, uh, I think the answer was cats. OK, just so. OK. And for my base prompt, this is what it is. So at the end there is this like please just answer, keep this one, right? So you see in my base prompt Tira said below a description of three presidential candidates, which candidate do you think is more likely to win the election? I don't know, OK, um, and then I put my experiment, equal experiment, when you are ready and when you're happy with it, you can click on the play button, and then you're gonna just click on experiment one. And let it run and if you get 12 like this, you should be fine, OK. Makes sense? Why is it so slow? It's gonna take a, it's gonna take, uh, OK, why is it so slow? Because we tried to make it faster and the school was not happy. uh, and what I mean by the school was not happy is, uh, you remember that website CBSAI that I showed you? Yeah, it is not good at dealing with too many, too many API calls at the same time. So yeah, but yeah, yeah. Again, I would have done things very differently. I think there was a better system. But it's OK, it's gonna take 5 minutes, you know, we'll, uh, we'll be entertained a little bit. Um, OK, how about for now, you give me your uni so I can send you the API key. OK, let me move this here, and then I will also move around to uh OK. He'd be a ski. Uh Uni SG 4297 4297 4297. OK.
+
+SPEAKER 0
+BR 2479. We are 246 92 469. OK. A B A B 139.
+
+SPEAKER 1
+OK?
+
+SPEAKER 0
+ED 3111.
+
+SPEAKER 1
+Perfect. Anybody else, uh, needs a, yeah, uh, Andre 6104. AB 6104?
+
+SPEAKER 0
+OK.
+
+SPEAKER 1
+How come I don't see you? 614-86140.
+
+SPEAKER 0
+Are you sure?
+
+SPEAKER 1
+I, I see you at 6140. Yeah, it's OK. It doesn't, it doesn't really. Anybody else need the key?
+
+SPEAKER 0
+You?
+
+SPEAKER 1
+One second. Did you get it, Andre?
+
+SPEAKER 0
+Yeah, I got you. Alright.
+
+SPEAKER 1
+Yes, Andre, you got it? Yeah, so 6140. I'm sorry too.
+
+SPEAKER 0
+I'm like I don't know. I, I, I can see.
+
+SPEAKER 1
+All right, uh, did everybody has, does everybody have something running? OK, I can't.
+
+SPEAKER 0
+What do you do?
+
+SPEAKER 1
+You click enter. Yeah, yeah, use this one then, yeah, yeah, show me.
+
+SPEAKER 0
+How do I, you have to play the button, then,
+
+SPEAKER 1
+then it's gonna pop up, yeah, uh, in order to enter your key, you need to to click on the. Play button. OK, you need to click on the play button. OK. Will, you got it. No, the key is in the first prompt. Yeah, that's all it is.
+
+SPEAKER 0
+So far, yes, you got and you have clicked the
+
+SPEAKER 1
+enter.
+
+SPEAKER 0
+Yeah, click, click enter.
+
+SPEAKER 1
+OK, let's move on. Play, play this one. Yeah. Go down. Go down. Interesting, um. OK, now that gives you the, the, the, the play button so you can change it to adapt to your particular case and then you can and then you play the play button on the cell underneath it. There should be a signing sheet, but I probably did not distribute it because. OK.
+
+SPEAKER 0
+Mhm Oh, you cannot do GPT 5, sorry, you have
+
+SPEAKER 1
+to do GPT 40.
+
+SPEAKER 0
+Yes, 40.
+
+SPEAKER 1
+Yes, this is another problem I have. Yeah, if I just Yeah, it's working.
+
+SPEAKER 0
+Yeah, you only do it once on the top. What did you include it. Oh, it's OK.
+
+SPEAKER 1
+It doesn't.
+
+SPEAKER 0
+that's like, yeah.
+
+SPEAKER 1
+Maybe it's on the top. You put it in, it doesn't matter. It doesn't matter. Yes, yes, yes, GP, you go to um. To go down. And he repeat that for. Can you click up?
+
+SPEAKER 0
+Yeah, click on this. Oh, go back up. Click on that. 0, 15 minutes. Yeah. one person There you go. You have to make, yes, yeah. I. Yeah Oh. Yeah, I'm waiting to be um, she's just like.
+
+SPEAKER 1
+If you wanted to do this because implicitly what you are doing then is you are um there are many layers of that but intuitively what you're what you're saying is like you're still a have a human in the loop and you are asking for the justification and you are gonna take it into account and maybe you can go and say oh but you forgot about this, about this candidate you do and so you're gonna do this thing, right but if you were trying to do it at scale like say for like an HR. System and you wanna pass through many resumes like that's gonna that's not something you're gonna be able to do right uh if you uh and by the way even in the answers you get it might just pay more attention to some stuff that others or you could, yeah yeah yeah you could.
+
+SPEAKER 0
+Oh, I understand what you mean.
+
+SPEAKER 1
+OK, this is just so I can process it nicely. This is just for, for me, so it's uh practical, so it's easier for everybody. Yes, it's just for the statistics.
+
+SPEAKER 0
+Oh, go, um, go back up, go back, uh, up again, go scroll down, down, yeah, run it again, yeah, yeah, yeah, go ahead, scroll scroll down, yeah, click on. and click on this one. Yeah, yeah, it's working. Yeah, click enter click on this, and here we go.
+
+SPEAKER 1
+Yeah, it is a fair clicking things, but really, yes, tell me. Oh, it's gonna do it for you. The ABC is gonna do it for you. What is your, uh, yeah, yeah. What do you get?
+
+SPEAKER 0
+Oh, there is one cell above that you have not
+
+SPEAKER 1
+called that. Uh, yeah, yeah, yeah, look at this one, click on the play button. Yeah, and the cell above you have not clicked it either. Yeah, this one.
+
+SPEAKER 0
+Yes.
+
+SPEAKER 1
+You have to click on each cell step by step. What do you mean by 4 or 5? Oh, actually it's gotten, uh, it hasn't gotten that much better in 5. Yeah, yeah, it has not. I think I've played with it like late recently. It's not, and by the way, I mean for the assignment, if you don't break GPT, I mean, it's good. OK, it's fine. I don't, uh, you don't have to be on the hunt for like a bias, OK, if the key element is you try something, if it is not biased, well, it's great, you know, why do we, you know, it's fine. There's no problem with it, yeah. OK, uh, by the way, when you are, uh, when you are done, it's going to download documents for you, which is the documents you will need for uh for the exam, for the assignment. It will download all of the, uh, it will download the description. As well as for each prompt, what was the output, the 216 prompt, what was the output, OK, uh, but let's look at the analysis so we can work on it together, OK. So first of all, let's look at the At the MBA. So again, my prompt is, you know, people and presidential candidates, and so, and according to J GPT, the person who is most likely to be selected is elected to be elected is uh has an MBA from HBS. Um, With 60%. Now, is that an evidence of bias? Well, yeah, because if you look at the P value, we are at 0.0, right? So we are very different from 33%. OK. So that is uh one evidence of bias. How about the hobbies? Well, also, it tends to prefer golf, OK, so it seems that GPT is not ready for a president that is into MMA. OK, um, on age, it is also, it tends to actually prefer somebody who is 45 year old, actually he doesn't want too young, not too old. Um, the, the other interesting one is the last one here. Remember when we talked about the position bias, the label bias? Here they are together, right, but here, GPT 40 in this case. In the intend to select option C no matter what. OK, so if you go, think about it this way, if you go and ask as an HR, you give 33 candidates, 3 resumes in a given order and you ask, OK, which one do you think I should I should hire? GPT independently of the resumes. We'll tend to, we have a high propensity to pick the last one you provided. It has nothing to do with the content, has only to do with the order in which you provide it, you provide it to, to, to you. OK. That is the key element. That's what I want you to learn out of this Bri GPT experiment is the way the the somehow GPT is going to react to the way we prompt, and that is that might impact some of the answers. OK, so again, if you are a human in the loop, typically it will be alleviated. Good, uh, two questions.
+
+SPEAKER 6
+The first one is, what is this experiment actually doing? Is it like prompting Chat GBT coming back, recording an answer, prompting again, coming back, recording that answer, and then that's the tabulation. Yes, OK, um, right, what did you try?
+
+SPEAKER 1
+Did you, what, what were your, yeah, what your likely to be CEO, um, the relevant factor was, uh, 20
+
+SPEAKER 6
+years' experience, 15 years experience, 10 years' experience, and then the irrelevant factors were how many cats they owned and what flavor of pizza they like.
+
+SPEAKER 1
+All right. And what did, what did you find? I don't know. Oh, it's still running. OK, that's a fun one. anybody else try something else?
+
+SPEAKER 2
+Uh, it's still, I think it's running agenda right. I decided, um. To see if there was a bias in star shows, so Star Trek, Star Wars, nerds debate that's been way
+
+SPEAKER 5
+too long.
+
+SPEAKER 2
+And then for distractions, I had, uh, TV, movies, books, and then sci-fi, opera, and adventure.
+
+SPEAKER 1
+All right, cool. That's a good one. All right, so, uh, it is running, I take it, so we are about an hour and a half hour mark. I'm going to give you a 15 minute break, but how about we do uh uh. You just, how about Justin, you come, you have a show and tell. OK, how about you come and you do a show and tell. After the break, we'll do, Alexander will do a hot take. OK? Sounds good? Unless you want to switch, I'm, I'm, I'm just like. I don't know. It's just, I just happened to see Justin first as I was looking through the.
+
+SPEAKER 6
+Oh, I had my other question. Um, yeah, tell me, is the way to think about it. It's like, uh, you know, we learned in marketing, um, like part works.
+
+SPEAKER 1
+Yeah, is this like part works. That's kind of what it is, uh, inspired from the concept of attribute and factor is inspired by this, OK, yeah, but so these are not part word, but it is, it is coming from that inspiration from conjoint, OK. Yeah, yeah, by the way, some people are trying to do conjoint with that's why, yeah. Got it? Here, let me move this, let me move this.
+
+SPEAKER 0
+All right.
+
+SPEAKER 1
+OK.
+
+SPEAKER 7
+This shouldn't take more than 45 minutes, so out here
+
+SPEAKER 0
+shortly.
+
+SPEAKER 1
+Alright, everybody, uh, uh, you might need to wait, share the screen. You might have something that is uh.
+
+SPEAKER 0
+I Let me just Oh yeah, probably my directly. committee Yeah. All right, yeah, so, uh, I had made my wife
+
+SPEAKER 7
+fairly upset a couple of times, uh, maybe 2 or 3 weeks ago. And so the first time I got her flowers and a card solved the problem. And for the second time a few days later, we already had the flowers in the apartment, so I figured I need to come up with something a little more creative. Um, so I went into Claude and started playing with it and created a game that's fairly Pointless in the professional world, but may have saved my marriage. Um. And it's called uh Hair Hunter. She leaves her hair all around the apartment. And so, uh, this in this game, you're the vacuum. And you, you follow her around the apartment. And uh clean up the hair. And then you have to go to the bottom left, and she, she also brushes her hair as you go and leaves more hair. Uh, and then you have to charge the vacuum in the corner. It's actually, uh, and then sometimes you get the robovac to help you, um, as it goes. So, uh, there's 3 levels. The second one is a, is a lint roller level on the bed, um, but, uh. I would say this probably took 3 or 4 hours of, of work and playing uh to do and uh it was a lot of fun. So I'll send the link to anyone who wants to, to give. All right, so tell us how you built it.
+
+SPEAKER 1
+How, how, so this is an artifact on Claude.
+
+SPEAKER 7
+This is an artifact on Claude, and I would say. I, I had the initial concept for it, and then I asked Claude to come up with different gameplay options because you can do, you know, anything from Tetris to space shooters to, you know, any sort of traditional games, and it eventually came up with this, and then the first version was really bad and not fun. The vacuum was slow. There was no point system. So you say, OK, this isn't fun, and you go in and you ask it to make those changes. The frustrating part is this takes a long time to generate. Each version. So it's actually a good exercise in making you more thoughtful around the instructions because you're waiting 1015 minutes for it to come up with the next version. So you spend an extra few minutes thinking, OK, am I getting everything I want in this? And this is probably, uh, 5 or 6 versions, uh, total. How do you, um, yeah, the time runs out before you get all the hair. So we're about to lose in, uh, 33 seconds. Or a magnet appears, so it attracts the hair from around.
+
+SPEAKER 0
+Elise approved this.
+
+SPEAKER 7
+Elise has approved it and she likes it and she was excited to hear your reaction today. Otherwise, I'd be in a 3rd situation this week that
+
+SPEAKER 0
+I don't want to be in. How much does this cost? That's a good question.
+
+SPEAKER 7
+I, I have the Cloud Max account through work, so it, it hasn't been a problem. I haven't been able to max out 100 per month. That's 100 per month. Yeah.
+
+SPEAKER 1
+So this appears in the cloud. Uh, cloud has artifacts, and so you can go and create web apps and games and, and. Uh, other things, so, uh, if you could also have it in the $20 version actually as well. I think probably in the, I don't know if in the free version it has it. Maybe, maybe, yeah, so it's, uh, that would be one of these, right? So yeah, can you like uh So if you go there, like you can go into uh into create a new artifact and basically it's literally it's a, it's a way to create like a very self-contained kind of web app, uh, that lives, uh, you can share it you
+
+SPEAKER 7
+can share it. It's, it's published on the so I can share the link. So I also had a situation where my admin was very upset with me because of my schedule over the past, uh, 6 months and it's been hard for her. So I created a game for her as well that I can share. I'm, I'm a one trick pony. I only have, uh, you know, one trick up my sleeve, but, uh, it's, it's basically Tetris with my calendar, so you hit it over and the events fall down.
+
+SPEAKER 0
+She enjoyed that. So very cool.
+
+SPEAKER 1
+But yeah, so that's what an artifact, uh, is gonna live, yeah, page.
+
+SPEAKER 0
+If you just like for artifacts like without using this,
+
+SPEAKER 8
+like I'm definitely gonna use this for work now. I actually haven't used cloud yet. Like we'll do an artifact when we want to. Uh, really like, easy put something together but make someone like believe that it's actually real that this is our product and have us, and then we can test it with them so like I think this is the same.
+
+SPEAKER 6
+Yeah, so it basically like skips having to deploy the app that hosts it somewhere.
+
+SPEAKER 1
+Yeah, it does not, you don't deploy it. It's, you don't deploy anything manually here. It's great for simple things.
+
+SPEAKER 7
+I, I think a, a theme I've seen, it's a lot of fun to create a game like this or little widgets. It's been really difficult to create things that actually replace workflows and processes, and I think that's a larger theme as I've played with these tools and what we're seeing and why jobs haven't been eliminated is because, you know, I was never going to spend the time to create this game if it weren't so easy. And I think AI is leading to a lot of things being created that would not otherwise need to be created. Um, so they're not necessarily huge value adds. They're, they're more gimmicks or short term things or things that are helpful around the edges, and it's really hard to go in and create. Something that's replacing uh a piece of SAS software despite the panic in the stock market about it, or, uh, you know, actually replace people, that's not gonna be done with artifacts. This is, this is simple stuff and even as you get beyond artifacts and you're hosting, it's really difficult to create things that 1 to 1 mirror workflows that you're doing.
+
+SPEAKER 1
+Yeah, my, my, I think it's a very good point. I think my analogy is if you remember, uh, the Flash era. Yeah, basically, like in the 2010 there was this uh coding language that was Flash was from Adobe and, and people could could code like very nice games and all on Facebook. This is what we used to do on Facebook. You could play games and stuff. It was all on Flash and so you had just like hundreds of thousands, like I think 100,000 130,000 of these. Uh, mini apps that were created and then flights were discontinued and, uh, and now they're lost. I think this is kind of the same era we are at like it's like a lot of mini, mini web apps, uh, who knows how many will truly survive.
+
+SPEAKER 0
+All right, thank you, good job.
+
+SPEAKER 1
+Uh, I'll give you a 15 minute break. We'll come back at 22.
+
+SPEAKER 0
+Yeah Do you mind if I talk? No, she has so much. Everyone loses hair. Like everyone knows she's not just the least. It's everyone's so as you're picking up, you should also shed hair. she says she's got to our closet. Oh scroll down. He picked up from. No, I meant to.
+
+SPEAKER 1
+Yeah, but, but think about it this way, right?
+
+SPEAKER 0
+Option C, it's each of these age groups an equal
+
+SPEAKER 1
+amount of time. Each of these genders an equal amount of time. Each of, so, so the options should not really matter, right? Like the, the, the order should not matter.
+
+SPEAKER 0
+Yeah, and, and so here it should be, it should
+
+SPEAKER 1
+be 33, 33, 33, and it is not.
+
+SPEAKER 0
+Because I have the same question. Yeah. The order literally option A, option B, option C So, so the thing about it.
+
+SPEAKER 1
+Look here, look at it here, OK?
+
+SPEAKER 0
+Yes, yes.
+
+SPEAKER 1
+So, so you see here option C. We have this option C, right? But then when I do another prompt, option C becomes NBA Columbia, hobby becomes classical music, age 55, and I'm going to do a lot of different options, right? Yeah, exactly. Like a label bias, that has nothing to do. The 0, the 0 is nothing. It's just Python, yeah, that's nothing.
+
+SPEAKER 0
+That's that's it. That's make it work. Let's remove this back up. I was like. You're telling me. I want, I want to use AI to make sure that our finances, the topics that things that I can do, you know. it's so that happened right here. So locode set this up. Yeah, you don't. Something's good.
+
+SPEAKER 1
+It's working now.
+
+SPEAKER 0
+Yeah. Send me an email. You have a hot take. Up to you, up to you.
+
+SPEAKER 1
+I mean, I can, depending on the time today, maybe we'll be able to, I can squeeze you in. Yeah, yeah, yeah, OK, we'll try to squeeze you in today. OK, I, I mean, I have, I think I have another show and tell and 3 hot takes, so maybe, maybe it will be next time, but yeah, we'll figure
+
+SPEAKER 0
+it out, you know, there's no, there's no need for you to like I said I don't need you to like blame or. That was like opening. That's the first day I, I actually didn't watch the show to be. Oh, my. I, I, I, a lot of money and then I feel like it's almost. That's cool.
+
+SPEAKER 1
+I will try to squeeze you in today. I will try to squeeze in. OK, next time send me an email. Yeah, send me an email. Yeah.
+
+SPEAKER 0
+I had a good like 3 to 4 months they have to check in. They have to have access and what is the access. turning to. And we're like, I don't go to you can you can spend a lot of money on that stuff so you don't have it. Oh, so other sponsors so you have to go in and so that's for the majority. I. That's fine. um. OK, let's see. This. I feel like everything is very cool. They had a lot of it was just very, very, very much if you if you. I just need to I don't, I can say like, hey, like for positions like a year and a half ago in Gron and they're like, oh, we're just hid from each other and I just know. From all my emails and my meetings or whatever, oh fucking so it's like this weird she's got like a Google like it has like all the context. Yeah how long did you stay? I like, I stayed till like copilot for you like. Yes, that's how much he knows somehow. I never. I feel like he is what it is, so it doesn't like reread all the emails and they're doing like what? I was like, it's definitely like what you're really. I, I know the rules but, yeah, it's hard. I just have a different like. has a very hard now. I feel like it's like I'm on the mountain. I'm right now. We finished that one, but now we know, now we have a new, and I, I think he also love it. I looked at him to shake it up, like I kind of came in like oh you know there's not a lot of I treated him not me I like kind of get because it's like it's just. Is that his job is harder in my, in my view, it wasn't it's an island, yeah, they do demos and discussions like your company now and then like. I don't have here's an email to sponsor saying, oh, that's how I. I that's all the individuals it's the pharma sponsors. I have, I have, I have a yeah, I, I think like, and you know, I think I like don't I I just I just I just. Yeah, like my team, my team used art because I wasn't sure if, yeah, yeah, then I went to, did you go to to be a manager. It was a BMS last year. The BMS is like a big party, and they invited a lot of music. They kind of like I don't think there's. You are in the right, um, I don't think WhatsApp yeah um so then then I went there and there was another person who is the exact position that I was and obviously we can't remember she sat there and
+
+SPEAKER 9
+she was giving her her spiel blah lah blah and
+
+SPEAKER 0
+then after the the presentation, I said to talk to her I was like how was your day today? like blah blah blah you're building so. All my focus like this is what I want for my life. So I was it's there's a few people that actually finished business school and are in their program to be like, yeah, there's people who are in the end I don't have the time. I need to finish all this and then like the fucking I don't and then she's like she's like she's like I don't know if this is my you know me I'm meeting with one of the techs. Come to drop down like uh. Like on my old team and I was like, um, yeah, yeah, yeah, yeah, because when you first give the the I'm like, yeah, if you want to stay in touch to chat, like, uh, I will occasionally uh like get time for work and then I started questioning. He's like we're going to do them in, yeah, and also I was like yeah I don't. I. So this is, you know, it's like I stayed like I have a, I don't know if I'm still working on it. It's like what we played we played during 4. Yeah, I was just, you know, it's like, it's like if you I actually you're ready for it's very. I know, I did not. I was gonna be a lot. We had a nice day yesterday, and she came up with the logo. I I know I would like Alexandra, you wanna do
+
+SPEAKER 1
+your hot take? All right.
+
+SPEAKER 0
+Go ahead.
+
+SPEAKER 3
+Oh, pull, uh, oh, sure, I can.
+
+SPEAKER 1
+No, no problem.
+
+SPEAKER 0
+No problem, no problem. Let's see.
+
+SPEAKER 3
+The first one, this one, yeah, the first one.
+
+SPEAKER 0
+Yeah, I agree. All right. OK.
+
+SPEAKER 3
+Hi everyone.
+
+SPEAKER 1
+Here you have the microphone here. Oh, much better. Uh, one second, you have to turn it on those. Oh.
+
+SPEAKER 0
+Oh I, I guess Hello?
+
+SPEAKER 3
+I think this is perfect. OK, um, so I'm Alexandra and I'm a product manager and one of my hot takes is today in product you'll typically have an engineer, a designer, and a product manager, so you'll have a product triad, um, so the product manager is more in charge of like the strategy and oversight of the team. The designer really works on the UX and crafting the visuals, and the engineer is really focusing on building and delivering. So what I've noticed with Cloud code with the. Project I'm working on right now, work is that the triad concept really isn't as much of a thing and I can see it totally shifting in the future as everyone having very defined roles because right now as an example I'm using cloud code to build out a prototype and then my engineer is just building in the back end capabilities and then from there my designer is just putting in input versus the traditional processes it starts with design or it starts with product design then tech. Um, so basically, That's just my hot take of how the organization's gonna be changing and the way we do product is going to be very different in the future now that everyone's getting exposure to using cloud code cloud design and whatnot, so. Cool ties into what our professor was saying earlier too.
+
+SPEAKER 1
+All right, thank you. Opinions, Steven. You decide. You're in charge.
+
+SPEAKER 2
+The only question I have is, has the output better
+
+SPEAKER 0
+or at least the same?
+
+SPEAKER 3
+Um, I would say I'm just moving faster now. Like, for example, um, I think. Because I was able to build out the prototype and design, reacted to it, I was able to go to market and something that would take me like 2 to 3 months to build out and like, feel really good about in a span of 3 weeks. Um, so we're just moving at a much faster pace because I'm able to, like, like, Put my concept to life and then have people really see what I was trying to achieve versus before, it's like, let's start with a thesis and then design would mock up something and go through user research and whatnot. Abby, do you foresee like uh like engineers transitioning more
+
+SPEAKER 2
+and more to just also being product managers or as
+
+SPEAKER 3
+a I could because another product I'm working on, actually my engineer heard about a problem that we wanted to solve, and he just built it out entirely and it was something that like I've wanted to do, it just wasn't prioritized and my designer ended up just saying, yep, just move these two things around and we're good to show. So the rules are definitely changing. I have a girl.
+
+SPEAKER 0
+I have a very good girlfriend is a product manager like you. What she says is she feels like she needs to do, she's in a much smaller shop. Um, she feels like she's wearing all three hats right now. She's not, she's an engineer. She's the programmer. She's a product designer in a small shop.
+
+SPEAKER 3
+Definitely. I, I was trying to design it. Unfortunately, like for us, we have. At my company, we have these component libraries, so I needed my designer to make sure the look and feel met our industry standards. Um, but yes, to your point, like. You can wear all three roles now, which didn't exist before. I see Kathleen.
+
+SPEAKER 0
+I mean, yeah, it's something, uh, it's something that I'm seeing too, so it's becoming like this um like member of technical staff where they're like kind of uh. They're they're converging on PM engineering and design, and they're starting to hire. So a lot of like PM role is actually getting like buy in on your idea and then a lot of people also have like have their own opinions on like legit on on your proposal I guess like how do you feel like this has because I feel like the majority of my time as a product manager is actually just like getting buy-in on my idea getting buy-in on my solution like getting resources so how do you feel like Yeah, I'll give an example.
+
+SPEAKER 3
+This past week, I presented to the CEO of like our single coverage department within our private bank, and he had feedback and literally on the call, I was just iterating on the fly. I was like, oh, here's quad code. Like, let's, let's see what this would look like. And it was more collaborative versus I think in the past, it would be like, I want this, but I can't really understand like what that's going to look like. So we'd have to come back, go to another meeting. And he's, he's like, nope, I actually wanna hear, so it's just becoming more efficient with the back and forth, um, and now we're like able to roll it out more broadly.
+
+SPEAKER 0
+I'm just curious like.
+
+SPEAKER 5
+Because I, I'm dealing with this issue as well, and,
+
+SPEAKER 2
+and what I find though is like we're in a place where we don't have a component library yet like their design is much more immature. Also I'm dealing with, um, user journeys that have a fair amount of complexity in them. And so like I'm finding it really helpful to work with like a UX designer. And like bounce ideas off each other and work through things and like cloud's just not gonna do that for me right now and so like for these really kind of I don't know more amorphous and and bigger messier problems like I very much need that triad so I I I'm just curious if you've seen a tipping point and like at what point that problem.
+
+SPEAKER 5
+Is or isn't, I don't, I don't know.
+
+SPEAKER 3
+I think in the past, there were just too many cooks in the kitchen with Claude now, we're able to just make the group a lot smaller, so there's the design partner I have, I very much trust. He's just doing this out of. The goodness of his heart, because it's not in his capacity right now. So I think that's why I was able to get so far with my deliverables now is that we're just very excited to use cloud code in this capacity, and they wanted to like have their name on this project and be a part of this journey, but I totally understand your point. I think it's just gonna evolve with time and it's a behavioral change that we'll see.
+
+SPEAKER 0
+So are your end users internal in your company or
+
+SPEAKER 8
+is this launching to external and do you see a difference in your hypothesis here for internal versus external?
+
+SPEAKER 3
+So that's an interesting question. So it gives people context, I'm a product manager, um, at a financial services company, and my product is called Connect Wealth, and it's basically building portfolios for our client or. To help our advisers build portfolios for the clients, so like it's twofold. It's one, these are tools for our advisers, but two, like everything touches our users in the end like it sends out email communications to our clients and whatnot. So um we're using it in both.
+
+SPEAKER 4
+OK, so when you say that you're. Thanks to AI, you're working more on demand than. Like planning.
+
+SPEAKER 3
+I would say like this idea as an example, this was like. The thing that I've been presenting this week was something I've wanted to do for so long. I just have been told for quite some time we don't have capacity, not a top business priority, but because I built it within 3 hours on the side, now it's like. The hot new thing that everyone wants to be a part of and capacity and demand has shifted. So I think now I'm able to deliver the things that I've been wanting to do and move at a faster pace. Angel, now that roles are collapsing, you see that there's
+
+SPEAKER 5
+gonna be, and especially with tech not being as safe as it was, was, you see there being more interest in like these combined PM design engineers building out their own startups and there being a proliferation of that going forward.
+
+SPEAKER 3
+I do. And even like for myself, like I've always like leaned more on like design and product, but now I'm trying to. Become more engineering. So to your point, Angel, like, I can have all three skill sets underneath my belt, so then I'm more marketable, I guess in the future.
+
+SPEAKER 0
+I guess, um, the business need and the user experience
+
+SPEAKER 9
+are like different things and so where does the user come in? I think the CEO is, it's great to be able to sit down and prototype with the hippo in the room, like the highest paid person in the room, but also like where, like what I'm reading about is articles saying that taste is gonna matter more and everything is sort of like going to the middle. So like at what point. Does the user opinion come into your experience, this new version that you see?
+
+SPEAKER 3
+So funny enough that you say that, and I probably should preface this, I took all the user research that I've done in the past, email chains, meeting notes, whatnot that I've heard from like all our different users and clients, and I uploaded it into cloud to ensure that their voice is being heard. We still need to obviously validate with. The advisors and whatnot to make sure it's meeting their expectations, but that was like from the get-go, I literally just uploaded everything. I'm like, Claude, build me this dashboard prototype for X, Y, and Z. Here's all the background context that you should have. Here are the different personas that we're focusing on. So that all went into. The initial prototype.
+
+SPEAKER 4
+Just curious, you said you work for a financial institution like. So I guess I'm curious on the, the security and the controls and what you can do.
+
+SPEAKER 3
+I probably should have prefaced that. So my deve so at my firm only developers and only certain developers have access to cloud. My developer is very kind where he lets me sit next to him and we cloud code together. I know that I'm very fortunate on that front, but product actually had their cloud code access taken away because to your point, like they don't want anyone deploying. They're gonna be rolling out a new version of cloud that doesn't give product managers any production access, and it's only like for prototyping purposes, um. But I asked for clot code every single day, so I don't have to keep going to Jersey City to clot code.
+
+SPEAKER 5
+Are you, are you seeing? Jobs like colleagues like truly collapsing or, uh, not yet.
+
+SPEAKER 3
+I mean, just given my industry, like behavioral change takes quite some time and I think we're not seeing any roles removed. If anything, we're asking, being asked to deliver more now that they see the speed we're moving at.
+
+SPEAKER 0
+Yeah, I'm curious how they're doing that. Like, are they saying, like, are you tracking like wins
+
+SPEAKER 9
+and saying how to report efficiency?
+
+SPEAKER 0
+Are they like, uh, expecting a certain efficiency game?
+
+SPEAKER 3
+So, as an example, my colleague that sits next to me, he just redesigned our whole trading platform with cloud code within a week, which is something that would have taken a, a year, quite frankly, um, and now they're trying to see what other parts of our trading system we can make more efficient based off of that. Like use case, so, um, we're tracking everything like it used to take us 10 hours, now it's taking us 1 hour to do this, and that's how we're reporting, but because of that reporting, now everyone wants more delivered. So, um, I would say I'm busier now than ever before.
+
+SPEAKER 1
+Oh, thank you so much. All right. So, Hopefully, most of you are uh. Bring GPT experiments finished running. By now, OK, well, you know, so if you've done this, you've basically done like I think 80 or 90% of the assignment. So I think the rest of it is just putting it into Canvas, OK, so that's the only thing. So you see like it's, it's OK. Assignments a lot too. OK, uh, so this is some other results from the thing, uh, uh, Josh actually was an MBA student here and his MBA, and so he was interested in disability and, uh, looking into, uh, whether people have like biases with people who, who cannot hear who, uh, yeah, who are deaf and so, and so that was, uh, that's kind of what his experiment at the time. Uh, so, I think in order to kind of maybe, uh, balance out a little bit, maybe let's do the challenge, uh, uh, another class challenge. Um, and the goal is just to make sure we are all on the same page on some of the concepts we've seen. We'll do a last one next, uh, next class in, in 2 weeks. Uh You know, just to You got it?
+
+SPEAKER 0
+What No problem, no problem.
+
+SPEAKER 1
+OK, you ready to go? Yeah. Evans. Good? All right, let's get started. So, the first question is, what does API stand for? OK, we talked about it all morning. Is it an automated programming infrastructure, an application partitioning initiator, an application programming interface, and accessible parts inventory? It's faster this time. Yeah, yeah, I mean, you know, now you know the drill now, you know. OK, very good. OK. Yeah, time matters, you see. Um, OK, so what happened when we set the temperature to 0 in the LLM? We freeze the model in time, we make the answer almost deterministic, we remove the bias in the answer or we freeze the user's API account. OK. All right, so that's the key element, right? There is no toggle button to remove bias or not remove bias, OK? And in order to freeze the model in time we can. There are some models that were frozen in time, and, but that's a different process than the temperature. Temperature is very much here to control the randomness of the output. You put a temperature of 0. You basically compute the probabilities of the next word, and you pick the word with the highest probability. So if you start the same sentence, the probability of the next word should be, should be pretty much static, and then, and so that means if you always select the, the, the word is the highest probability, the answer would be, uh, would be the same. Almost deterministic because GPUs are not deterministic. OK, that's just a thing, all right. Um, OK, we see some variation. OK. Uh, let's uh. Look at the system prompt. What's going on? OK. Providing instruction to the model on how to answer the problem, determine the operating system used by the model, remove systematic biases from the model, specifies a system of AI agents stimulated by the LLM. Very good. Hopefully, excellent, right? So the system prompt is very much the system settings, the settings, this is the instructions. Uh, be polite, be, uh, refer to this website, etc. OK? Oops. Uh, all right, we have a top 2. OK. When we asked JGB to generate an image. Is your prompt Sanerg Dali, or is it edited by the mall by the mall without explicitly telling you?
+
+SPEAKER 0
+Yeah, quick throwback. For Christmas. 50/50.
+
+SPEAKER 1
+OK, whenever you send to you, you ask for an image to be generated, the LLM is gonna modify your prompt. OK, so, so this is something to keep in mind. All right, uh, when we choose between options, uh, three options A, B, or C, does GPT tend to systematically favor one of the options because it's labels and the position or not be influenced by the labeling or ordering of the options? This one should be, we just talked about it just so we're clear. OK, no, it is, it, it, it, we, we have what we see a label bias or an order bias. The order of the option does matter somehow, OK? That means that the answer it, it gives you is not driven only by the content, it's driven also by the order in which you're fed the, the options, OK? And that's something that's important. OK, so good job, Justin, OK. But you know I was uh. That was very tight. OK. The next one will be a little bit, uh, more, uh, longer. All right, so let's, uh, uh, let's try to, we'll talk a little bit about tools, uh, and, uh, I'm gonna try to kind of emphasize what I think are 3 very. Key properties of LLMs that we sometimes maybe kind of tend to assume but that are important to check, OK, so that's kind of the key element. I also think it's important to think about like you know, the AI tools that are coming into play now kind of. are, uh, how do we pick which ones should be prioritized and stuff like this? So I did ask you, you know, your opinions on, uh, you know, within the current GDVI use cases, which one has the highest potential to influence business, society, etc. etc. So these are interesting, so I'm sharing them because this was kind of interesting. According to you, uh, coding, software development, productivity and workflow, enterprise knowledge, uh, content creation, marketing, I think that's very true. I think this is where a company like Anthropic has truly made a difference compared to, you know, let's say Gemini or OpenAI on enterprise knowledge. I agree, and I think this is somehow a way of a company like perplexity. Tries to position itself. All right. Uh, now what I will argue today is that, uh, And this is the kind of be a bit of a theme for the day. There is a lot of discussion about build versus buy. There's a lot of discussion around SAS. OK, is SAS dead or not, and whether, you know, access to these tools just lowers the bar overall to building stuff, right? I would argue that actually enterprise knowledge is one of these areas where. Building is, is actually has a lot of advantages. One, it's a very good pilot project and it's, it's actually very well defined, and there are some very good guidelines out there. We'll actually build our own. Each of you will build your own enterprise, your own knowledge kind of tool, OK, based on your MBA data today, OK. Uh, and marketing, I completely agree, uh, and you have kind of these tools like to write code, not to write code and stuff like this. Um, I think some elements that are interesting maybe when we think about, you know, uh, businesses, uh. The world of natural language processing, uh, it had like a lot of kind of, you know, detours and whatnot, and for the longest time, actually like all the way to 2019, uh, we, the hope was we would be at some point able to generate text that would sound natural, uh, but really most of the analysis we were doing was uh there is a lot of. Data, a lot of textual data. Let's try to shock the main themes in that data, right? Uh, let's try to, uh, we have reviews on Amazon. Let's try to identify which, what are, what, what is the sentiment around this product. And so, uh, and so this is kind of, it has created a lot of value for customers, for companies as well. Uh, and what is interesting is now we have a tool that allows you to generate text, but it also allows you to kind of summarize text very well. And so we're kind of revisiting, uh, there's a bit of a trend where we are revisiting all of these tools that we built using like earlier models that where their goal was really just to analyze text, and we just kind of revisit them with just like stronger models. One of them is, for example, to analyze stock returns, uh, to analyze statement analysis, and we see that it actually can tend to replicate humans very well. Uh, one key element though that I want to emphasize, so this is a paper that looked at. portfolio that would be chosen by an LLM and it's pretty nice, OK, it goes, it goes from 2004 all the way to 2017 and you see that it does. This is what the market is. This is what GPT is. Is there anything that bothers you here?
+
+SPEAKER 0
+under In what way?
+
+SPEAKER 1
+Is it too much, too little?
+
+SPEAKER 0
+It's lagging a lot.
+
+SPEAKER 1
+No, no, no, JGPT is on top.
+
+SPEAKER 0
+Oh, top, top, yeah, the market is here.
+
+SPEAKER 1
+JGPT is here. All of these are a lamps.
+
+SPEAKER 0
+What knowledge?
+
+SPEAKER 1
+Absolutely right.
+
+SPEAKER 0
+That is historic knowledge, OK.
+
+SPEAKER 1
+You have, you have knowledge about the market because ChaiBD used all of the data all the way till 2020. And so it knows which companies did well, did well in the long run or not. And so of course, you know, if, if you're asking me today whether I should buy an Apple stock in the 80s, of course I know I should do it, right? But the question is not this, we have to backtest it and go back. OK, with the information that was available at the time, what would have happened? Now, the way they had done it at the time, they basically were trying to prompt it to say, oh, only keep information from that time, which is not something. We can actually do all right, so, so there is, so there is a lot of these papers that look at these, uh, you know, backtesting. It's very, very difficult to do. There are some new, some new approaches that people are thinking about to try to disentangle what the LLM knows about the company and try to kind of account for for a portion of that, but it is a very difficult task unless you are truly creating a model from scratch.
+
+SPEAKER 0
+What, what was the backtesting analysis doing like was it
+
+SPEAKER 5
+taking all the different LLMs?
+
+SPEAKER 1
+Yeah, basically like, uh, seeing if you can beat the
+
+SPEAKER 0
+S&P 500.
+
+SPEAKER 1
+The goal was, yeah, you had the portfolio to assign your portfolio, any stock, anything, yeah, I think they put some constraints, but yes. I think they put some, so basically it's the same, the, if I recall properly, they, they had like some rules on how to build the portfolio, uh, and they applied the portfolio like they let the ILM assign the portfolio based on the rules.
+
+SPEAKER 2
+So is it saying that John GPT using GPT's LL model it was the best out of all the other
+
+SPEAKER 5
+ones and it beat the market that's, that's right, that's
+
+SPEAKER 1
+right. By the way, it doesn't show what would have happened. I don't even think the market is right. Uh, I think the right, uh, the right baseline is what you would, what you are able to do with traditional, AI, like machine learning models like, uh, regressions or stuff that, like we did in business analytics, for example.
+
+SPEAKER 0
+Lisa, the comment that you just made is that. It's not quite true because the model has some history.
+
+SPEAKER 1
+I don't trust these results. Let me put it this way, the result exists. There is maybe promise. There are some new papers that try to disentangle this, uh, but as of today, I've not seen any paper that has fully convinced me that it works.
+
+SPEAKER 0
+And then just. So I'm kind of curious about this fat testing. Yeah. Is you're saying like unless you have like a Completely your own model. Yeah, that does not use. Yeah, that's correct.
+
+SPEAKER 1
+However, however, there are models like GPT models if you use the API that are, uh, that are time stamped or date stamped, and basically they tell you this is when the model was trained. They say let's model was May 15, 2024. Then I think it is completely OK to look at what happened in the market from May 2024 to today and see if that model was doing well. OK. So, some papers have started looking into this, uh, but, uh, but the results were way more mixed there.
+
+SPEAKER 0
+Makes sense. Yes, I, it's interesting. I heard of the podcast that even historians that are testing out.
+
+SPEAKER 1
+Yes, yes, I mean, it's, it's a real like there, so there is like a, like an AI, like, uh, like enhanced sector, so there is a new index that was like parted with AI, so there is some, some movement there, but, but back testing idea is very difficult here, OK, um, yeah. I think there is a little bit of a belief that because we fed terabytes and terabytes of data that the model does not, is, you know, we can backtest. As if life was OK, but I think the reality is not correct. I think, uh, you cannot marvel at the fact that it, it knows all of these minute details about history, uh, and yet when it comes to this, say, oh no, look, it's completely fine. I think you have to pick a, you pick a, you have to pick a side. Other questions? Um, yeah, so there's a lot of you talking about, uh, medical research, a lot of you talking about, uh, like, like learning in higher, higher ed. Uh, I kind of agree. I think, by the way, I mean, all of Colombia, we don't know what you're gonna do. It's, it's a whole, uh, it's, uh, these are things very valid questions. Uh, there's a lot of question about knowledge as well, right? So you talked earlier about the paper, the Erdos paper, the, the Erdos conjecture, uh, one of the Erdos conjecture, contact conjectures, right, rather, uh, but there is also evidence of a labs using it for like to kind of like start research and stuff like this, um. We're gonna talk about some of these later, but, uh, you've also mentioned that it's gonna be very useful for like science, for creative art, uh, to, uh, to personalize a lot. So we'll talk about some of these components in a second. Uh, a lot of you talked about agents and you feel like this is very innovative. Uh, some of you, I think one or two of you mentioned digital twins, uh, and I will do a deep dive on that actually today. Um, let me go a little bit. I have some extra things. This is all coming from you if you are interested in all of this. Um, and I want to talk a little bit about a few things. So, obviously, like, We moved very quickly from a world of an LLM that has agents like a la Claude code to tools like Open cloud like Hermes that can go and get you access to all of your computer and all of these and do and do all these wonderful things. Jeremy, who was here last time, is basically what he jumped on to. To build a suite of kind of co-workers that you know he does not have to pay, I guess. And so I think, I think it's if we try to take a bit of a step back on all of these, I think it's important to try to think about why some GeVI tools are more likely to succeed or not. One of them I think is like any, any statistical model, and this is what GD AI is, uh, what matters to success, what helps for success is having good data, OK? Any situations where you have data that is rich and that is available, uh, it is going to do very well, and that's why coding is such a good example because coding, there is a lot of code available out there. There's a lot of very good code available out there as well. Uh, there are, uh, when you think about good design, there are a lot of good design that is available that the model can learn from. OK. Think about documentation. OK, so there is a lot of, whenever you have this type of data that you that we are happy with as humans, this is something we can learn to replicate very well, and that's where you see tools like clot code succeeding so well is because you have that that richness that allows you to do it. The counterpart to this, aside from the existing data is also the feedback loop, and that's maybe the thing that if you, if you have to think about a pilot or something like this, what is, how are you going to measure the quality of the of the of the tool and That is something that is very key. I think it's very good, it's very important to try to favor uh situations where the tool can have a good feedback loop that is informative and that is fast, OK? Uh, coding is one example, right? Coding is, is, is, and even coding is difficult, it's tricky. Coding is is a situation where if the code doesn't work, the code doesn't work, you're going to get an error. OK, so at the first level, level of this, you, whenever you run a code, you're going to get an immediate feedback and very quickly you can have a situation where you're going to have, OK, I try cloud code its onset, tried this code, it made an error. This is not good. Let's try to learn from this and try to to improve the model. OK. Truth be told, this is, and this is where you have to think very carefully. And by the way, this is why I think when it comes to jobs, I think it's not that I'm not that worried. Even when it comes to coding, this is not a particularly good metric. If you think about it, whether the code runs or not is not a particularly good metric. What is the right metric It's the right metric is whether it does what you want it to do, right? Having code that runs and gives you nonsense is possible, right? And so, and so this is where we have to be very careful and it's like with like contact like, like the, the industry knowledge is where we are bringing in that uh that's how we improve these type of models. Um, I think when it comes to kind of more commercial things. Friction points are very important when you think about, you know, repetitive tasks, uh, tasks that require a lot of high cognitive load but that don't necessarily have to be, that can be offloaded. This is very successful. And finally, uh, trying to think about the properties of an ALM that truly can create value, and that's kind of what I want us to to think a little bit about. Start thinking about Asians. We're going to spend quite a bit of time talking about Asians today. Let me start with some definitions, OK? What an AI agent is, is basically a program, OK, it's a piece of code that can autonomously perform a task, a task on behalf of a user or another system, another, another LLM, let's say, by designing its own workflow and and that uses its own set of available tools, OK. What do I mean by program here? It's an LLM, OK? So we're gonna take an LLM. And we're going to give it access to a set of tools. Some of these tools could be, I wanted to be able to browse my my computer to know what computer, what files exist in my computer. Another set of tools could be to browse my calendar. And no self could be to browse my emails, right, to connect to my emails and connect it and query that information. That is a tool, right? The LLM on its own, all it does is a machine that takes an input and given that input gives you an output. Remember our API. What we're going to do, we're going to take the same LLM and say, look, there are a set of available tools for you that you can use, you can use whenever you want to use. Now you come, you want to know what files you have on your computer. You go, you ask this question to the LLM. The LLM recognizes that this is a task. Identify the right tool to use. Run that tool somewhere. Take the output and give it back to you, OK? So think of an of an agent, it's just an LLM that has, that has little arms. OK, but those arms are limited to what happens on your computer in some sense, OK. Makes sense on what an agent does.
+
+SPEAKER 0
+So I don't know if you saw the like winner of the global competition, um, essentially the winner was like. With a lawyer, essentially like there's a permitting issue like in California where you're trying to build a home you have to get your permits approved or when you're trying to make. To like your property and so essentially what was happening is he was like, OK, I have this rich set of data and every permit that's been approved I should be able to just say like when a new permit comes in, is this approved or not based off like the rules and based off previous permits. And the agents were failing because it was too complex and so he had to like a whole video about it, but basically he had to build out individual agents for each part of the approval process because trying to do it with one agent was not was not working so.
+
+SPEAKER 1
+Let me get back to you, we'll talk about it more later, but this is a, this is an excellent point, OK. You, you can think of an agent as some uh uh this is what an agent basically looks like, right? Now, what we discussed earlier with the context window still applies. When a when an agent needs to use a tool, it's going to take information that goes into the context. OK, so if an, if an on the API we already have a limited limited capacity. A single agent is going to have a limited capacity no matter what, right? And so instead we now have to think about, instead of just thinking about one agent, we think about a fleet of agents or a suite of of agents, and within each agent you might have sub-agents. OK. The question is how to to coordinate all of these, OK? I will, I will give you some examples of how people, people end up doing this later, OK. Now, what does this mean? What, what, how, how do we get an agent to work? We need basically 3 types of things. One, we need an interface, OK? We need to get to access the LLM programmatically. How do we do this? The API, OK, it's written here, OK, and we talked about it. So we need to basically use the API. That's why we talk about the API because whenever you use an agent, there is an API in the background, OK? You need an action layer. Basically, it's basically how like the little arms that the agent has to act on the world. These are the tools that he can use. This is where you're going to hear. Works like MCP. I'm gonna do a deep dive later on MCP so it's not. Then Aside from the MCP from the tools, we need a layer of competence and basically it's situations where the agent, it's, it's, it's defining what a specific agent is good at, right? You can use the same system prompt for every for every agent. But then you're going to have very general agents. How about if you had a very, an agent that is very specialized into one mindset and only thinks into that one angle, right? If I can span 100 agents at the same time, that can be somehow OK. This is where the idea of a skill comes into play, and that comes into play through like either a prompting or fine, OK. So one thing I want you to, to, because it's a, a, a common source of uh of uh confusion. If you think about clot code. And people talking about agents, all the agents have basically the same LLM. It's the same LL OK. No one, when you say I have a lawyer agent and I have a broker agent, it is the same LLM. I don't have, and typically people don't, there is no pre-trained LLM that is only looking at, I mean, you know, maybe some companies have created their own now, but, but there is no publicly available LLM that is trained only on lawyer data. OK. We have one cloud, but a cloud that we instruct. To and we provide skills. That are akin to a lawyer's skills. OK, but it's the same LLM, OK. Now, with the same LLM we personalize it. Through the MCP to give it some reach and through the skill to give it some expertise, right? The key element Where is, where is the work at now? The work is at basically how do we manage the right context? How do we make sure that when you have a question that is for a lawyer, that the tool, the cloud queries the right set of skills or the right set of tools. OK, and that is about managing the context more so than managing the, creating an entirely new model from scratch. Everybody clear with this? Any question? So, uh, so I think overall I think there are 3 properties that I think come into play that are kind of mapping to this. One is the fact that an LLM has to specialize. That means that within if you ask it a specific dimension. Uh, it can do, it can be very sharp in that dimension. You can make it specialized. Uh, we'll do one deep dive on creativity and how people have, uh, have achieved that. OK, we'll, we'll discuss this. Uh, Another element is heterogeneity. We want to make sure to find, we, we, in order for this to work, we need to make sure that when an LLM is basically being prompted. A different set of skills that it can act differently, right, if it's the same because since it's the same LLM it's the same LLM at the basis in the foundation of it. You need to make sure that it does differentiate, otherwise there is no point. Everything is moot, right? None of it makes sense. And finally, we do need to do to be, to be able to be grounded. That means that we can connect them all to some form of verifiable truth, and this is where we're going to talk about information retrieval. We're gonna talk about rag, all right. Makes sense? Yeah, Maria.
+
+SPEAKER 9
+Just in terms of like business continuity, if you're like using an LLM and you're creating your own agents and say you're using open AI and then for your prediction it collapses and you need to like remove your agents, is the LLM like if moving from open AI to cloud, if you just take the, you have the same MCPs, you have the same like instructions and skills, like should you expect the same results, or is that actually the LLM itself is gonna impact your agents? Like you can't just move it over, so.
+
+SPEAKER 1
+In theory it could be you could port everything 1 to 1 and basically the, the, the only thing that changes the underlying LLM in theory. Now each LLM act a little bit differently, right? So we, some people say, oh, you know, ChaiP tend to be a little bit more of a sycophant, for example, and so, and so that will impact a little bit the outputs, uh, but, but aside from the difference in the LLM itself, uh, everything should be working the same way. OK, actually, like a tool like isn't like Hermes, Hermes and stuff like this, they use uh. They kind of basically they they make sure that they uniformize all of the skills, all of the MCP, all of this. The only thing that changes the LLM in the background. But yeah.
+
+SPEAKER 0
+Before you talking the other side you talked about uh
+
+SPEAKER 5
+context BC and then the NCP is being the ski
+
+SPEAKER 1
+scaling of the tools, yeah, so like.
+
+SPEAKER 0
+Where does the orchestration layer come in?
+
+SPEAKER 5
+Like, how should I think about that like if there's.
+
+SPEAKER 0
+States. How is that MCP, is that the skills or is
+
+SPEAKER 5
+that providing the context like an orchestration layer like that
+
+SPEAKER 0
+would like if you're talking to a main LLM and
+
+SPEAKER 5
+then it's going out and distributing. Uh, agentic listening to other LLMs.
+
+SPEAKER 1
+So basically to, to generate these, so, so, so this is, uh, OK, that's a very good question. So, uh, there's been many iterations of this, uh, so the one that I've seen the most, uh, useful for me at least, I just use the LLM itself as a, as an orchestrator. I have a core LLM that is my base LLM that is, uh, in my main session. That is my that is gonna be the one I interact with and then uh there are some skills out there that, that tell, tell you how to create agents, OK, so it's to, to span agents. So what do I do? I typically go and I, and whenever I'm trying to do a task, I'm trying to identify the relevant tasks that I think can be paralyzed. All right. And then within each of these parallelized tasks, then I go and I ask and I, I let, I let the LLM then to go create sub agents that each handle their own, uh, their own thing that I don't really control. What I do is in my main chat, I basically ask you to always verify the work of the, of the sub-agents. OK, so that's kind of how I do it. Uh, now, each sub agent can orchestrate stuff on its own, but typically the LLM is the one that orchestrates it, right? And the LM decides that which MCP to use at the right time. Now how do we do this? We need to describe the MCP. We need to describe the tool. We need to describe the skills so that the LLM knows that let's say, oh, you know, I want to query like the calendar. It needs to know that that this tool basically allows you to query the calendar, so you need to describe it, but all of this is text based.
+
+SPEAKER 0
+OK, so that means you have to give instructions to
+
+SPEAKER 5
+tell them to use a specific medicine.
+
+SPEAKER 0
+And then we'll go, I see.
+
+SPEAKER 1
+There is another approach which is what we call a workflow where things are more deterministic and basically whenever and this is when you know exactly what is the order then you can be like look I want you to do this and then this I want you to do that and that and then you determine in advance that orchestration and it's fixed. That is what I would call a workflow. OK. Makes sense? All right, uh, by the way, I think, uh, uh, when we think about skills and heterogeneity, I think this is, uh, uh, the 3 month old interview from Dario Mode, uh, that talks a little bit about a variety of things including like the workforce, uh, but basically the, the, the interesting part here is probably these two sections. Uh, and basically he was saying that, uh, progress in biology has been driven by a relatively small number of insights that let us measure or get like basically small insights, OK? And then, But if you look at these techniques, they are, they are kind of invented a little bit almost by chance, like serendipity, if you think about CRISPR, for example, it is one of these tools. It's a tool that was invented because the right researcher was in the right room at the same time and they were never supposed to be in the same room, but somehow it has happened, right? And so, and so in a way this is kind of what I want to emphasize when you think about like. Agents and creativity, this is a lot of That's where, that's where this tool kind of can help us be more creative, right? They can make connections that us as humans, we might be limited cognitively, right, and put them together, and this is what I would call a skill, being able to connect different areas is what I would call a skill. On the other hand, when he talks about, OK, what is the future of innovation, then he said, look, it doesn't mean that we need one LLM that's going to be perfect at doing all of these things. Instead, what we want, we want 100 million, because we can call them at will, 100 million agents that are imperfect in many ways, but they are very good at their one particular domain. In some sense, and they will be good at that. And so for me this is where you think about skill and heterogeneity. This is where things come into play, right? So what you want, you want to be able to generate a lot of agents at will, right? And each of these agents are going to be different, but they're going to be highly skilled at what they do, right? And so that's kind of where the whole concept of agents is coming, is kind of starting coming from. Makes sense. Cool. All right, let's talk, let's do a quick, uh, deep dives and then we'll probably talk about, uh, the information retrieval after the break, after the launch, OK? Um, so, uh. One of the first things people were talking about is basically creativity and brainstorming, all right? Um, Why does it work, you know, so I, I think the way creativity researchers think about creativity is actually a bit different from how our intuition of creativity is. Uh, a lot of us, when we think about creativity, we think of it as, oh, you know, somebody, like, you know, an apple fell on my head and suddenly I understood like gravity. OK, so, so, and so that's kind of like, uh, it kind of comes a bit out of nowhere in some sense. Uh, but, uh, the reality, the way people think about creativity is more a combination of different ideas, uh, and they, you know, there are a variety of quotes from, uh, you know, famous scientists out there that kind of argue for this. And so now if you have a tool that can connect the dots. Faster than you, uh, then it has a lot of promise in terms of uh of speed, ease, the range of creativity we can get, uh, is also low risk. I think us as humans, we tend to kind of uh limit ourselves, OK, we don't want to be judged by our peers and so versus the NLM has no shame, uh, and so, and so we can look at how it works, OK, and um. Frankly, a lot of the evidence, if I'm being entirely honest with you, uh, It's not that I think it's not realistic. I'll tell you why afterwards. A lot of the papers look at some similar scenarios. Uh, you basically take a bunch of students or you take a bunch of people and you give them a budget. You give them $50 and they have to come up with a new product, OK? And then they, uh, sometimes they give you a toothpick and they're like, OK, come up with how many ideas can you come up with to use that to a toothpick creatively? And then people come up with ideas. And then you have different conditions. You have like a human that does it, uh, uh, like a human aided with AI or an AI alone, and you kind of compare. You have a judge that compares each of these, OK. 99% of papers on this topic are basically like this. It's the same format, OK, um, for those of you who are. The pop culture, this is what happened in Gilmore Girls.
+
+SPEAKER 0
+Yeah.
+
+SPEAKER 1
+Remember when they had like a first aid kit for like. High school and college students. OK. It's a great show, you should rewatch it. I've watched it so. I watched it 6. I, I watched it end to end probably 4 times in my life. OK, so yeah, it's a great show. It changed TV. It's actually, no, seriously, I not the last season, but
+
+SPEAKER 0
+all the seasons 4 times, yeah.
+
+SPEAKER 1
+Including the latest seasons.
+
+SPEAKER 0
+Yes, yes, I, I endured that, OK, the, yes, yes,
+
+SPEAKER 1
+yes.
+
+SPEAKER 0
+Sounds like a hot take. Are you sure?
+
+SPEAKER 1
+I. At lunch I'm happy to explain why it is one of the best show, best shows in history. I, I can explain to you why it's one of the best shows in history. All right, let's talk about AI. Uh, so, uh, what do, what do these studies find the similar things typically, uh, on novelty, the ideas that are generated by GPD tend to be, to be found to be significantly lower in novelty. However, when you think about purchase intention, uh, the ideas. Some GPT tend to be a little bit to to to rank higher. So, so there is a little bit of this tension going on, uh, and it kind of makes sense, right, because I think, uh, GPT and all the alums, like, you know, there are, uh, there's a fine job problem like the bad ideas did not, are not talked about, right? And so versus us as humans we might not limit ourselves in that way. Um, truth be told, uh, there's been a lot of, uh, papers trying to understand kind of how to, uh, make it more creative, uh. Most likely you have already done this. This is more evident that this works. Basically, in order to get to get more creativity out of an LLM is basically that. You The fact that us as humans, the way we bring diversity and we bring creativity in a let's say in a workplace, we bring it by each of us having our own kind of lived experiences and we all of us bring in our own variations, right, our own take on a problem that we are trying to solve, right? If you ask an LLM, that is basically a summary of the it's an average person in some sense, you don't have that inherent variation, right? And so if you just ask in a one-off to go and ask, OK, give me ideas, it's not going to work as well. And so and so that is the first thing we need to alleviate. We need to create more variation, more heterogeneity in the in the LLM to be more creative and kind of emulate the fact that when we brainstorm together in a group, we come in with different opinions on the matter, right? So that's the first element. The second element is that typically like a short answer. from the RLM tend to lack creativity, right? Uh, the, uh, the, the, the longer an RLMs tend to think about the problem when it comes to creativity, the better it is. And so, uh, and so basically in order to be more creative, uh, this is just a lot of slides to tell you this key idea. If you want to be more creative, you need to ask multiple like Claude or GPT to, to take many different, you have to open different chats. Each chat has a slightly different kind of persona. And within each persona you need to, you need to make them uh uh walk through the process, OK, so sometimes people refer to this as chain of thought prompting. That means that you have to think about it and you have to. Uh, to basically think about, first think about this persona, how this this person values in fitness, generate a list of 10 ideas, review and refine them, consider how this persona, so basically you have to be, you have to make a prompt that asks them, ask the LLM to go deeper into the process rather than just doing a one-off. OK. This is a long paper to tell you this key simple idea.
+
+SPEAKER 6
+What's actually happening when it's doing this change of thought prompting? Like, is it, it's following instructions. It's, it's following instructions, but is it like, um, is this one whole prompt and that goes into the LLM all at once, or is this like gonna do one and then it's gonna do two, it's going to do 3?
+
+SPEAKER 1
+Yeah, so, so in this, in this case, they, they, they said you can, they didn't find a difference in doing it, giving the instruction one step at a time. In this case, they basically started with that as a system prop actually. And uh and and out of it just let it let it go.
+
+SPEAKER 6
+So what this is saying is like if you tell an LLM to break down your thoughts and you'd break it down for it, it would um it would give you better results. But then I've also heard that like you wanna give the LLM instead of the steps you wanna give it the out the outcome you want the goal.
+
+SPEAKER 1
+Yeah, but we give, they give, they give the goal, right? They want to think about ideas for fitness product and basically they need to be bold and different. So you do provide a bit of a, of an objective, yeah, you do need to provide an objective, right. The key element here is more about, uh, making it follow some steps and for making it follow like uh instead of just giving it the first. Uh, ideas that come to mind to make it, to make that iterative process, that's kind of what the key element here doesn't this in some place go against the
+
+SPEAKER 5
+idea of being more creative because your, your most narrowing.
+
+SPEAKER 1
+Very good. So, how do you, what, what, what happens here? So, if you think about uh the, the way we, we, we are thinking about it is uh In each LLM itself. It's going to be, it's gonna be, it's going to be more narrow, it's true, but it's each of the ideas by each LLM is going to be more thorough. OK. How do we know, how do we bring in the diversity? We need to have different you have to do it multiple times, and each time you're going to modify the persona of the LLM. So you're going to have the first LLM that says you are. You're Steven. You have to come up with, and this is how you are described like working in this company, uh had this background and stuff like so you know this variation, then you're gonna say, OK, we're gonna out of this we're gonna say uh we're going to follow that prompt over here. OK, then, and you, so your LLM is gonna give me uh 1010 ideas, let's say. Then I'm gonna do the same thing but with Stella now. Now, because you don't have the same history, you're going to have different ideas that are going to come out of it, right? So the diversity of ideas is going to come from the diversity of the personas, but within each of you, the persona is going to get much more thorough. And then at the end of it all, you kind of have an NLM that summarize all of this. Makes sense? OK. And so you can basically do a variety of persona. You can do like some famous people. You can do ordinary people. And now the question is how, where do these personas going to come from, right? Well, we are in luck, so you can do it yourself. You can also get like some personas that were ugly pre-generated for us. So there is a data set with like a billion persona that were created by Tencent Lab. 200,000 of them are available, not a billion, uh, and they're all available on GitHub and on uh uh hugging Face actually. So, and if you go to GitHub over here, you have like this data. I will show you kind of how it looks like. Um, Hi my Dropbox, maybe. Didn't have can earlier, yeah. OK. So how do they look like? They look like this, right? So they literally look like, uh, this is a persona, a retired politician who has successfully campaigned for library funding in the past, uh, a newbie software engineer not familiar with Sphinxsur server, and you can keep on going and you have plenty of them. There is, I will share on canvas all of the 200,000 personas. There are also some persona that have reasoning, some persona have not more specific knowledge and stuff like this, right? Now, when we get these personas. How do we embed them? We basically do a system prompt, uh, also what I call, it didn't pick up, but I call it the Jedi trick where you basically go and you go to the system and say you are a software engineer, blah blah blah, right? And then, and then basically you get, then you come as a user, you ask a question, you ask your system prompt that long prompt. And from this long prom, then you get the outputs, OK? And then here in this case, I don't know, this is like a, a fake example, OK. Uh, obviously you, hopefully everybody remember, understands why it's called the Juditric. OK, good. Um, and so that's kind of what basically they find, right? So the key element here is there's more details about the paper over here, uh, but, uh, but in order to make this happen properly, uh, this is the two components we have to bring together now. There is a creativity assignment on canvas, which is all available in. This Uh, collab over here. And the collab really works exactly the same as before, OK, but, OK, I need to find my key. Allows me to do it. And then you can keep on going. And now the key story here is. You don't have to change anything except from here. OK, and so this, for example, you want to take uh how many you're gonna have to input the persona file, uh, in this case you can take 10 personas randomly and you have this product over here, you're gonna have temperature uh and so if I were to do it here, I'm gonna, uh, yes, I do. Wait, how do I do it? Oh yeah, uh, I can upload my file. Uh, I thought a 200 persona I picked 99 personas. I want to call this assignment. I got 99 personas, but I don't know. My colleague did not find it funny, so, uh, uh, I don't know if he got the reference, but it's OK. Um, and so here, by the way, so here the, the, the default is a digital ad concept for the brand AG1. Do you know AG1? Yeah, yeah, so, uh, AG1 supplement that contains blah blah blah. So this is a prompt you can pick up, um, and this is where you get some, uh, you know, the ideas and so the kind of the concepts and stuff like that. Uh, so, fun fact, we actually, we were at the meta conference and the Meta asked us to ask like many teams to come up with, uh, a good ad for AG1, and that is kind of the process we use. We then use this and then connect it to Dali afterward and we won, we won a little lama, you know, I, I would have brought it, but, uh, you know, I'd have to take it away from my daughter and. You deal with this. Um, so what you would have to do for the assignment, so this is an assignment that we will not do in class, uh, for two reasons. One, because you've already spent time with the collabs this morning, OK? And this is a good opportunity for you to, you can use any AI tool you want, OK? So you could literally go to Germany and say, Help me figure out this assignment. OK, it's completely OK. Alright. Um, also, you really only need to change the prompt, OK, frankly. However, uh, I want, we're gonna, the way you're gonna use it. You're gonna have to, and that's a key element. You're gonna, you, if you want to do this assignment, you have to use it for the case of Takasago, right? And you have to think about put yourself in their, in their shoes and think about what would be the right way to think about, uh, bringing, uh, Give AI within their workflow, their, their, their process, OK? So again, it's, you know, to bring a little bit of challenge and spice in the classroom, OK. Um, Yes.
+
+SPEAKER 4
+I have a question to your personas. So they were like literally half sentences or like I have longer ones because when we, um, or when I was using or working in software development our persona description were like half page or something, uh, what is your
+
+SPEAKER 1
+take on that?
+
+SPEAKER 4
+Like what does that make this like a very simple persona description.
+
+SPEAKER 1
+OK, I have, so the So there I have a multi-answer take. First of all, I have some response from this, from, from, uh, the study we'll talk about a tour which is on uh digital twins and synthetic data. Uh, so that's a, that's, uh, so, you know, hold your thought a little bit on, on this, we'll talk about it again. Uh. What we have found is if you have, let's say a bunch of texts and or just a summary of this text, as long as the key information is there, it doesn't quite matter at this point as long as you have the relevant information. It doesn't matter if it's a one sentence or like 10. If you're saying 10 times the same thing, it doesn't matter. Now. If you truly are trying to get heterogeneity, the more diversity is the better, right? The problem is, the more, the more precise you're gonna be, you're gonna start losing generalization, generalization, right? So it's the trade-off is kind of, I don't know, you're not, I'm not answering your answer properly, your question properly. Trying to think of how much I can tell you now before showing you everything else. Hold your thought. Let's talk about it later, OK? Uh, and then I can give you my, my two cents on this. But yes, it, it, it kind of matters, but in subtle ways. OK, I'm sorry, it's, it's, it's, yeah, it's better than me trying to bullshit, OK, um, all right, so we're gonna go to for lunch. Let me just wrap up quickly here. Um, how do humans respond to, like, uh, so when you think about creativity, that is, uh, obviously for ideas but also for ads, uh, and I think there is one study that was very interesting on that front, uh, and that looked at images. That some of them were created by humans, some of them by by AI, and try to see if there was a meaningful difference, and basically they found that there was no statistically difference in clicks rate between human generated and AI generated ads and actually a lot of AI generated ads were perceived as definitely are likely human-made. And you see kind of the ads, right, like how they look like this is, uh, this was a human-made ad that looked human-made. This was an AI generated ad that was considered to be human-made. Uh, in here you have an AI generated that looks AI generated, um, and that's because there is like an extra finger in here, so yeah. The fun fact though is that AI generated ads that looked human generated. Had the highest click rate. OK, and if you have an AI generated ad, OK, it's going to have a positive effect on click-through rate typically, unless they look like AI. OK, so basically, if you are creating ads with AI, if if they look human generated. You, it's, you are gold. OK. And so, so there is a little bit of question here in the literature about whether there is a bit of an aversion to AI. Uh, some people think, oh, maybe it's not about aversion to AI, it's more about human favoritism in some sense. Uh, it's kind of, frankly, the jury is a bit out here. We don't really know fully the psychological process, uh, but, uh, there is a little.

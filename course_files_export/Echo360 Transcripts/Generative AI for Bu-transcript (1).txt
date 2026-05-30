@@ -1,0 +1,1001 @@
+SPEAKER 0
+Oh that's There's probably like the plug-in didn't work. Yeah, exactly. It didn't work. OK.
+
+SPEAKER 1
+All right, everybody, we'll get started.
+
+SPEAKER 0
+That's what it was. I was like. I get this. I went, I went from Hi everybody.
+
+SPEAKER 1
+Hi, everybody hear me? Well, it's not too loud, the microphone. OK, cool. Uh, so, uh, I will introduce myself in a hot second, so, but I'm Malek Ben Sliman. Uh, I will myself in a hot second, but obviously like I want to talk a bit about AI to get us started, so obviously you're here to learn about AI, uh, and, uh, one thing you learn in the next month and a half is that things happen very quickly in this space. And so I'm curious to see to get us started, if you heard any news that you found exciting in the world of AI. In the past 1 or 2 weeks.
+
+SPEAKER 0
+Yes, the model is going to create cybersecurity problems, right?
+
+SPEAKER 1
+The Mythos Mythos is like the new kind of supposedly state of the art type of model. It was trained a little bit differently from other from the other models. There are some questions about cybersecurity. We'll talk also about maybe it's not only about cybersecurity, it's also about constraints on capacity. So these are things that are going to be also important. Yes, apparently Claude has a new financial analysis tool.
+
+SPEAKER 0
+So they can do the job of finance.
+
+SPEAKER 1
+fantastic, fantastic. So you see kind of there's this big movement among players in the industry. Claude is very big on everything, productivity, and so they're just going at every single thing starting from Excel, PowerPoint, and now going even in more like financial, some form of financial modeling and stuff like this. So and so that's kind of some of the strategy that Anthropic is taking. So this is something that is interesting as well. Anything else you find interesting? Yes, I mean.
+
+SPEAKER 0
+AI and Anthropic signed a deal together.
+
+SPEAKER 1
+Fantastic, yeah, SpaceX, two deals, cursor, the cursor deal, uh, which I'm not sure where it's going to go, and, you know, it's kind of a curious move as far as I'm concerned, uh, but, but the big one is with Anthropic as well, right? And so, and so there that does tell you. One, how well Anthropic is doing right now and how much they are constrained by capacity, right? And so that's kind of where where they are. And yeah, go ahead, are being rapidly right, so there's a lot of question about jobs, right? And so so there's a lot of layoffs and so you have to. Think about, OK, maybe is it, is it a replacement, is it an overcorrection from previous time, and so these are open questions. I don't necessarily have the answer to this, but, but that is something we have to think about as well. So this is kind of a big question that is on everybody's mind and every student's mind for sure. Anything else you find interesting? Yeah, OK, one last one, yeah. OpenAI public IPO, OpenAI, I didn't hear the first, the first part of it. Yeah, so OpenAI is like getting ready for an IPO. I have a hot take about OpenAI that I will share in a second. But yes, opening an IPO, anthropic as an IPO as well, most likely this year, so this will be kind of big move in the market for sure. All right, so, so this in a nutshell kind of summarizes some of the questions we're going to have to think about in the next month and a half. OK, so there will be questions about capacity constraints. There will be questions about what it means to have new models. There will be a question about, what, what's going to happen to the business, what is the ecosystem going to look. and the ecosystem for these big players for the opening eye and anthropic, but also what it means when it can do the job of financial modeling, right? So there are questions about whether SASS is dying or not and this type of question, how is it going to impact the labor market. That in a nutshell kind of summarizes a lot of what I'm going to try to cover in this class. It's a very, it's as an instructor, it is both an exciting. Course to teach, uh, but it's also a lot of, uh, a lot of pain because I have to update my class every 2 weeks. Uh, so, uh, I finished teaching this class uh like about the beginning of March, and I already have to change a bunch of my material like a month and a half later, but that's what makes it fun, that's what makes it more exciting, and so uh we'll have to work together to make sure that we are following the news and we are following what's going on and try to interpret what's going on in that, in the, in that field. So, uh yeah, so let me introduce myself quickly though, OK, so uh my name is Malik Ben Sliman, OK, it's a very confusing name because Ben, everybody assumes is my middle name. But Ben is not my middle name, Ben is part of my last name, OK, it's a two parts last name, uh, and so it doesn't really matter, you should call me Malek, OK. Uh, I, there is no point in calling me Ben or Ben Sliman, it doesn't matter, call me Malek. Um, and it's actually very common, the type of names. It's, I'm from Tunisia. Everybody knows where Tunisia is. Yeah, yeah, everybody knows now, you know, uh, you know, some time ago, maybe not, but yes, I'm Tunisian, and so in Tunisia, this is a very common. type of name and with a space in between. I am, I lived there. I was born and raised there. I moved to France when I was 18. I'm an engineer by training, so I studied engineering in France. I went to to Rue de Grand in central Paris, so typically you don't need to know about it, OK. The only thing, the propaganda piece that I was taught to tell is that everybody knows about. Paris in one way, which is that one of an alum actually designed and built the Statue of Liberty as well as the Eiffel Tower, right? So, so that was kind of the, uh, that is kind of the big thing. Unfortunately for you, I did not do anything that is as impressive as that. So I've been, I've been at Colombia for quite a while actually in very different capacities. I came here as a master's student in engineering, so I did operations and obviously then I saw the light and I decided to move to business. I moved to the old campus. I did my PhD in marketing at CBS and then, so during my PhD I was working, I guess now we call it AI, but at the time. We called it machine learning, deep learning, whatever you want to call it. It doesn't really matter. The type of questions I was interested in is whether we can use this type of models like computer vision models, neural networks, deep learning methods to help us predict the price of art. So I had collected a lot of artwork. Paintings and also information and I, I built a pricing model. I was very lucky, you know, when you are doing research, sometimes you do a paper and then it kind of dies. I was very lucky to be able to go to Sotheby's afterwards, so I actually joined them afterwards. So Sotheby's, everybody familiar. Yeah, it's a big auction house, and so there we we built kind of at scale like an auto pricing model. We built a recommendation system, we built like an artist tracker, kind of a reputation tracker to, to try to predict which artists are going to be trending over time or not, so the type of question we were trying to ask ourselves then. I then decided to. Change a little bit and go more into a startup and I went from art to factories. So yeah, because it's great, you know, it's good to explore different things and learn different things. So yeah, I worked with factories in a startup called Oden. We collected a ton of data. So for each factory we have hundreds of machines. Each machine produces. 700 sensors and second by second data, and so we had a ton of data and we had to kind of make sense of it, try to kind of help improve production, the production setups, like reduce costs, increase throughput and stuff like this, and I think that's kind of summarize a little bit what I kind of like to do in in. comes to analytics and research and stuff like this, I like to think about data that very few people have seen. Our data is something that, uh, believe it or not, Sothebys did not have good data. I had actually better data somehow. So, so it's kind of this type of industry that don't necessarily, it's not that data doesn't exist, it's just that it was not necessarily easy to put it together, and so that's kind of what I love to do. Um, OK, maybe let's, a few more things about me. Uh, so this is, uh, my wife and daughter, uh, in Tunisia, in Gerba, so this is where I'm from, actually, I'm from an island in Tunisia, so it's a very small island, um, and I have a lot of hobbies, you know, I try to prepare for my retirement, um. I have a lot of hobbies. One of them, I collect coins. I collect a lot of coins, American coins. I collect world coins, so this is something I do. I also watch a lot of sports. OK. I watch, I think, 4. 5 games a week. And so these are my two teams, Real Madrid and Olympique in France. I never lived in Madrid. I never lived in Lyon. OK, so this is the beauty of soccer. You don't need to have any physical connection to a place to just love the team. So that is what I will say. So, uh, what I wanna do a little bit, I wanna kind of, this is what we're gonna try to do today, we kind of have, uh. My agenda, you will see can be a bit fluid, especially when we have 6 hours. Maybe I won't finish what we do today in the morning, we'll put it to this afternoon. It's more like, you know, so we can take our time and make sure that nobody is left behind. I'm going to talk a little bit about the overview of the course. You'll see our process for this course is a little bit different. From other classes in the sense that you will build your own adventure. We'll talk a little bit about some AI tools and use cases. I will introduce a tool that I built called the AI List. It's a little punny name, but nobody cares about the pun, and then we'll go through a little bit of a technical expertise. OK, so a little bit. My goal is not for you to become, you know, to leave class. And build a transformer model. My goal is for you to make sure you understand at a high level what is going on, what does it mean when people say I'm training a model. What is the data that is being used? What are we actually trying to, what does it mean when we say oh, the machine learned something. So this is kind of what I want us to understand and make sure we have this kind of common understanding here. We are going to have. A guest speaker on Zoom this morning and then this afternoon we'll have another guest speaker coming from, uh, they're coming from different kinds of areas, I will describe it a bit later, but uh but you know, it will be exciting to see, and I will, I will try to spend a little bit of time either in the morning or in the afternoon to try to talk about the project for the class, right, so I think it's something that is typically nice. So, um. You'll see that there is the expectation about this class is actually kind of funny because It's not in a lot of electives, you want to do, you want to learn, you want to do this job and you want to learn about this particular skill, and this is what it is. Here the type of your expectations in the classroom are going to be overall fairly different. Over time. I think we've converged on four personas. So one, some of you are more like business users of GI tools, so you argue. You are in the workforce and you want to go and you want to see how can you optimize your daily life in some sense. By the way, this is Chad GPT, a business user of JI. Some of you are trying to think more of yourself as like maybe on the consulting side or the general management side, and you want to kind of think about how to drive digital transformation, right? And so. So this we are, you know, so it's the same person, but now you are wearing a tie, right, according to GT. Some of you want to develop, OK, some of you are into entrepreneurship and you want to develop, so you are the same person, but you just don't have a suit, and some of you want to invest. And so here we are. You just have a board that says Gene AI and AI, AI, AI, OK, you just want to talk about AI, OK, so this is, uh, this is not me, OK, don't be offended. It's uh it's coming from chat GPT, but we'll talk about why you see kind of the same person 4 times across 4 different chats, and we'll talk about this later today when we think about uh about how the models are trained and the biases that we can, we can see. Uh, if you ask for all of them at once, by the way, you do get a little bit more, a slightly more diverse crowd, and if you ask for it, you get something better. Uh, by the way, I kind of love the old Chad GPT. Uh, it was way more colorful, um, even though it was less. I guess realistic And by the way, Google is the same, so this is like a very classic thing that you will see. So, looking at you, right, so this is data. I know, by the way, Canvas was down, so some of you were not able to complete the, the, the pre-class assignments, so there is no, I understand, uh, but this is the data I think I took it at 9 p.m. last night, 8 p.m. last night. Uh, and so I've, in the class, I got about 84% of you consider yourself to be business users. Uh, what I find, it's very much like a lot of people are business users and something, OK, so I see this a lot, and in your case, There are quite a few of you who are on the general management and consulting side. Actually half of you are all like you know on the entrepreneurship side, which is cool as well, so you'll you'll get to see kind of different, different kind of mindsets maybe when it comes to the class, and some of you are on the investing side. So I think I personally love the fact that we have different personas in the class because you're going to really get to see if you are on the entrepreneurship side, well, you have 84% of people here who could be potential business users, right? So you have both customers, investors, and everybody in the same classroom, and I think that's pretty cool. Typically, It's kind of a very broad class by design, and what I think people want to get from this class is a bit varied. We're going to try to touch on a little bit of everything. And then, uh, and then there are a lot of other classes on AI, right? And so, and so the goal here is to kind of give like the baseline and then hopefully then if you want to learn about a specific thing, you can go, there would be another offering. Some of you want to understand kind of how it works, what is the process to change any AI model. Some of you care about real world applications. Some of you care about the ethics of it, right, and the potential issues that you might have when you have these models, right? You want to think about how it applies to business. It's kind of interesting that GPT felt that real world and business applications are a bit different, and some of you are obviously more into technical elements and what's going to happen. The future, so I will try to cover a little bit of everything. And if it's not enough of what you are really wanting to do, well, you know, raise your hand and I'm happy to entertain. So this is this is a fun class in that way. So with that said, so in order to cover all of this, the way I think of the arc for the class is like a tree. We're going to start with the roots, right, so how the tools are built, the dark side maybe of AI and AI in general. Then we'll do a deep dive on what it means to actually build. AI, what does it mean to actually when somebody tells you, oh, you know, I have an API wrapper, like a GPT wrapper or like a cloud wrapper, what does this mean exactly? So we'll kind of go through this. We'll go through what it means to say, oh, I'm building an agent. OK, so that's kind of the type of question we're going to ask ourselves and also what type of palette. Can we go and put out there and then we'll finish kind of thinking big about uh the ecosystem side, the monetization, uh, some of the management aspects like the labor market, the impact on the labor market and stuff like this, this is how we'll finish it. In the last class, we'll also have your project presentation, so that will be, hopefully we'll cover a lot of ground, hopefully, all right. And so, and so the mindset, like there's a lot of questions that come so just to give you a sense, we, my colleague and I created this class about 6 months after Chat GPD came out, and so, and so there's some element that kind of stays some some, some, obviously a lot of the news information is going to be different, but I think. The mindset we've had is to always try to kind of strike a good balance between, let's say, how much, how much we're going to learn to use the tools versus understanding how the tools work. There's also a balance between how enthusiastic we are about the technology and how skeptical we are. So my goal here is not to tell you, oh, AI is awesome and AI is going to change the world and we are all going to be better. But my goal is not also to tell you, well, we are doomed and life as we know it is over. OK, so the goal is to try to be somewhere in between, and I think, you know, we'll, and by the way, maybe some of you will lean more on one or the other. The goal is to try to be, to try to kind of get a measured, nuanced view of the technologies. That's kind of my goal here. The other element is I will try to do as many hands on more activities versus kind of lectures, so we'll try different things. So there will be a lot of quite a bit of doing as well, so we'll do a bit of getting our hands dirty, doing some things on GitHub and a little bit of coding, and so you'll see we'll get something. Everybody will be happy, hopefully. The key element though is that I absolutely don't know everything about AI. I try my best to stay apprised, but, but there are many things where because you're more interested in some areas, maybe you're going to do more deep dives than me because I don't necessarily have that particular interest. And so if there is something that is exciting to you about AI or something that you read or you found that is cool, you should definitely bring it up, right? So this is a class that really benefits from this. And the last element, and that's something that I've been thinking quite a bit. The course is called GDI for business and not for individuals, and that does introduce a little bit of nuances. I think when you think about how we want to use GI for individuals, it's all about ourselves in some sense. It's all about how can I increase my productivity, how can I be access to the information, the expertise, how can I do more things well enough, let's say I can do vibe coding. And I, I'm not going to be coding as well as a software engineer, but I'm going to do it well enough. And but when it comes to business, I think the questions are a little bit different, right? Basically you need to think about how you're going to get people to pay for you, right? And, and the key element here is who's going to pay for good enough across many different things, right? And so that's kind of the question that I try to think about. I don't think I'm not claiming that I have the solutions here, but the key element I do think when it comes to AI is that if everybody in the room is going to be good enough, you still need some way for you to differentiate yourself and to kind of stand out, and there are different ways to stand out. Some people argue you should be vertically differentiated. That means that you are going to be the best, you're going to work the hardest, you're going to be better. Other humans with AI obviously better than AI alone, and so that is one way to differentiate yourself. Another way is to be unique, right? And so, and so to kind of think about using Give AI to to kind of stand out and make your personality shine in some sense, right? And that's kind of what I want you to do, right? I don't know what is right, what is the best. You probably know this better than me because you are seeing it in your organizations. But whichever you think is the right way to do it, I think you should just adopt it and stand out with it, and that's kind of, and that's how, that's why I designed the course in a much more flexible way than I would for another class, right? So you'll notice if you look at the syllabus, I don't even remember how many points I have, right? So there's a lot of points that are available for you to gain in the class. Uh, you can get like I think up to 120 or 125 points, right? Now, you can decide to do all of them, that's completely fine, but if you're not interested in, let's say, coding, right, I understand that you don't want to do it, right? And then it's OK to not do that assignment and do another assignment that is more exciting, right? So there are some assignments that are more about the ecosystem, about, uh, let's say more of, you know, the consulting aspect, the business side of things, and if this is something that is more interesting to you. You can do it and don't do the coding one. If it's the opposite, that's fine by me as well. There is no judgment on my end for whether you wanted to do this assignment or not. A lot of the assignments we try to do them in class as well, so to reduce the work outside, but the key element is for you to to differentiate yourself horizontally or vertically, whichever you want. Now, if I have 120 or 125 points, potential points, I still need to give you a grade at the end. Believe me, I wish I didn't have to, it's the bane of my existence. So the way the rules of the game are simple. If you get below 60 points, you are going to fail. OK. Again, 125 points. If you just want to do the bare minimum, this is fine by me, alright? Uh, if you want like in the HPs getting to 60, 60 to 90 points is completely fine. Uh, above 90 points, it will typically be HP plus and above, right? I have some limitations with the curve and stuff like this because, you know, my boss also wants me to come and. And control me, but, but, but, but the key element here is that you do what you take what you want from the class, right? And if, if the 70 points is what you want, it's completely fine by me, but the 70 points you do, do them well, that's all I'm that's all I will say, all right. And how to, now you're gonna ask me, how do you gain points? Uh, well, attendance, attendance is one, so, yeah, before I forget, uh, so, uh, so you can, you get, if you show up on time, you get points. Uh, we have like uh surveys, pre-class surveys, so you can gain points there, so you see, you know, yeah, to the 60 points, you, you have a path, OK, so it's like, you know, it's like winning an election, you have a path to, to, to winning, uh. There is a class participation, OK, so this one is actually pretty high because I think this is the class benefits from participation. And so, and by the way, participation can be a very big discriminator. We will talk about a BRT experiment most likely next week, and this is an experiment that I've built to explore two elements. On the technical part is how to use the API. I will describe what I define what an API is. When we get there, but also to study substantively biases in a systematic way in LLMs in these models, right? So that will be an assignment that requires a bit of coding. You will be very heavily guided, but again, this is you decide. There will be a creativity exercise. This one, I would say, is on the harder side because there is a little bit more coding, but again, I will guide you. There is an ecosystem exercise. I will describe it when we get there. The key element here is for you to take the business mindset and to pick one question that you find interesting and and try to do just a slide to summarize your thoughts on this, right? It could be about. What is the stack looking like? What is the infrastack looking like? Maybe you want to think about the ecosystem and the climate aspect, and you want to do deep dives on data centers. That's completely fine as well. If you want to think more about a question like, oh, is SAS dead or not, right? These are this is the type of assignments where you can do these things. There will be a group project. I will describe it at length later, but even in the group projects, there are options. So there will be, if you want to just take a tool and you don't want to build, let's say, but you want to just, you've heard that this tool is going to really make you more productive and you want to do a deep dive on it and learn how to use it very well during the semester, that's. By me. You can do a tool workshop, and the goal here is for you to learn how to use a tool, but also give us a demo, but also tell us why you think it's a good tool. What makes this a tool that's going to survive or not. If you are on the building side, there are two different types of projects. One is what I call a leading a project, and that means you think about an organization. It could be. Another one, it could be yours, you decide, and from there you build a business case around AI, right? And so you think about what would be a good pilot, what would be a good project for AI projects, how do you, what type of stakeholders do you include, what type of metrics do you take, and so that kind of mindset. And if you're on the entrepreneurship side, you can think more about the building side. All of them are equally difficult. All of them you're going to have to do a demo. If you're on the building side, you're going to have to do some prototyping. If you are doing the tools, you're going to have to do a heavy user demo, like an experienced user demo, not just like a simple overview of the tool. And so none of them are easier than the others. At the end of the day, you can decide how deep you want to take it. So far so good.
+
+SPEAKER 0
+OK, uh, you can earn points by doing a show
+
+SPEAKER 1
+and tell. Uh, if you've done something that is related to AI and that you want to show to the class, let me know, send me an email and. Show it to the class, it's gonna be fun. If you want to, uh, so you know I have some examples here, if you have a lot of opinions about AI, well, you can do a hot take, alright, and so you can reach out to me and tell me what is your hot take, and by the way, I mean, both of the show and tell and the hot takes, uh, it should be very low key, right? So, so it's not like if you're going to do a hot take. You just have to make your point. You come here in front of everybody and you tell your point and you explain why you think this is the case, and we debate, alright. My hot take, I don't think OpenAI will survive. I think OpenAI is a, I don't know, it used to be a hot take, like like a year ago it was my hot take. Now I think everybody's like, oh yeah, yeah. Oh yeah, well, I was there, you can look at the recording a year ago, I still had that heartache. I need to think about a new one for next time. Um, but yeah, so, so, so whichever it is that you think you think is maybe counterintuitive, you can come and present, and we all want to hear about, about it. We'll build a co-pilot. So this is my own version of what we call a rag, so retrieval augmented generation. I will describe what that is, and the idea is you will build your own co-pilot that contains all the information that you have gathered, all the class slides and stuff that you have guys are during during in your classes at Columbia, right? So that's kind of the idea. There is a reason why I like this example, this assignment. I think it is this idea, this algorithm is actually one of the first pilots in many organizations because it's a very nice type of project. It's fairly well defined and it's something that can have a lot of value there. Um, we'll also, you can also contribute to the AI list, I will describe it later. You can also participate, by the way, through word bingos, OK. So, uh, this is to make sure everybody is still like kind of, uh, you know, nobody is sleeping in class, you know, nobody is like, you know, even if you're bored by me, you can try to find, oh yeah, did this, did he say something? OK, uh, so, uh, so give me half of it so I can. I don't think I have enough, but OK, we'll, it will, it will move around, it will move around, OK? So, OK, it's a very simple bingo game, OK, you don't have to be the first, OK? You got bingo, just yell bingo, and I think you can go upload like a photo of your, of your bingo on canvas or something like this. It will look. It counts, it's, it's some people want to talk a lot, some people are active listeners and don't want to necessarily talk, and I want to make sure that I reward a little bit the different type of uh of behaviors in some sense. So you, if you don't get any bingo, you might still get the full points of participation, right? So it's complete, and if you get all the bingos, but otherwise, you know, like you might not get a full point participation, right, so it's a, it's a combination of everything. OK, John.
+
+SPEAKER 2
+Um, but this is not bingos. We all have the same words.
+
+SPEAKER 1
+Yes, yes, yes, OK, it's just, look, I mean, yes.
+
+SPEAKER 0
+Sorry, yes, you, I do not respect the rules of
+
+SPEAKER 1
+bingo, but in my defense, in, in real bingo, only one person wins. Here, everybody can win.
+
+SPEAKER 0
+OK, so.
+
+SPEAKER 1
+I guess it's not a bingo, yes, it's, it's bingo inspired, cheating deliberately bring up one of these. No, I have to say it, I have to say it. If you say it, I mean, yeah, you can do a phrase with everything, OK, um, you know.
+
+SPEAKER 0
+Yes, you can.
+
+SPEAKER 1
+Frankly, I mean, there are some days that are very hard to get a bingo, I would say. I think today is actually easy. Um, any other question?
+
+SPEAKER 0
+Are you counting? Yeah, why not?
+
+SPEAKER 1
+You know. I, I think, I also have a bingo for the afternoon, you know, so if you, if you miss your shot this afternoon, you this morning, you might have a chance this afternoon.
+
+SPEAKER 0
+Yes, I was just gonna say, what do you think about Gemini?
+
+SPEAKER 1
+Very good. You understood the game very well. Very good. So, uh, So let's uh talk a little bit about, uh, about the, about AI. OK, I talked a lot. Let's talk about what you wanna, what you want, what you're here for. Uh, so, uh, overall, I think, uh, there's been a bit of an evolution overall. On how people have been using AI. I think initially there was a lot of initial question, like a question about, OK, this is cool, I can do a poem, I can do this, and I think what we have started seeing, and that has been driven a lot by anthropic as well, it's been, it's been used a lot and a lot more in the workforce for everything that is related to some form of productivity. And if you think about You know, tutoring or teaching how to give advice, how to do research, how to do communication. You do also see some interesting variations that are driven by the market. You see some elements around how to do. How to do computer programming, how to do financial modeling, but also on relationships and personal reflections and using AI as your sounding board or your therapist and stuff like this, we'll talk about the. You know the difficulties that may be related to this and looking at you, it's actually very nice because you cover a lot of, a lot of these, so a lot of you use it for marketing and search engine optimization. This is great. This has been one of Very, very exciting kind of development in search engine optimization now it's called like uh GEO, so generative engineering optimization. I don't know what it stands for, but, but it's basically using if you through. We've learned what keywords to bid for and how to, how do we optimize our advertising, etc. but now we also have a tool that knows maybe more about your market or your industry than. Than you know whatever you know within your company. Here you can get a peek about what your competitors are doing. And so then a lot of people now are using Gene VI to start to think about OK, what keywords you should be bidding on, etc. etc. Obviously on marketing, whether it comes to campaigns, visuals, and stuff like this, a lot of you are using it for writing and editing on ideation strategies, so a lot of brainstorming happens with these tools, coding and technical, so. I'm impressed. OK, so a lot of you are already coding, uh, so this is great, and then you see kind of, uh, some like a little bit of a heavier tale afterwards when it comes to translation and stuff like that. What is cool also, and I will show you the data from 3 months ago, this is which tools you have mentioned and which tools you have used. So I get 60, by the way, this is, this is summarized by Gemini, by the way, and so. You get in the class, in this class, in this section, 60% of you tend to use chat GPT. I see a lot of you are starting to use cloud as well, so it's a 50%, and then you have the Gemini co-pilot Dali, etc. etc. that are appearing at the end. All right, so. It was very cool to see because I asked the same question in January, right, for my previous section sections, and this is kind of how it looked like. You basically had like they had Chad GPT 73%, and then Jamy 24%, and Claude was 3rd with 13%. And we see kind of this big kind of flop flip within the NBA population where Claude is getting more and more popular, and I think that kind of reflects an overall trend actually in in the market, all right. Uh, now. Obviously this is more like statistics. I'm curious what type of applications, you, you've all put them there, I give you the high level. What type of applications actually did you use? What type of things did you do that are related with AI where you leveraged AI? In your personal or like workforce, I mean.
+
+SPEAKER 0
+Pakathons using anti-gravity from Google and then right now at work we're using cowork a lot.
+
+SPEAKER 1
+OK, so, and what were you building? Oh, so for, for hackathon, so you were building something for hackathon things with Instagram, but at work I'm using
+
+SPEAKER 0
+cowork to just rally all the Slack messages, very good,
+
+SPEAKER 1
+very cool.
+
+SPEAKER 0
+Awesome. Yeah, I've been using, so I've been developing my own app for, I have a vending machine business, so the app, so we can take all the telemetry and also at work. I work in cybersecurity, so I've built with co-pilots a different security agents to help me. Assess the security of my customers and build solutions.
+
+SPEAKER 1
+That's awesome. OK, that's very cool. Yeah, that's a nice, uh, that's a nice application. Yeah, um, I work in finance and so using quad
+
+SPEAKER 0
+code to like home, uh, SEC filings and then also using it to get like a 500 page SIM, just drop it into like an already pre-built template that fills out half of it and then we iterate off the rest.
+
+SPEAKER 1
+That's awesome. Yes, like, uh, I think, and it's nice to see like everybody kind of. Their own kind of template, but it's very it's it's a very neat application.
+
+SPEAKER 0
+So you mentioned keywords, so we're actually announcing in a few weeks the ability within Google Ads. So instead of target based on keywords, you're actually just inputting in tokens and then basically the keyword targeting is not keyword targeting based anymore, it's token based. It's not semantic targeting anymore.
+
+SPEAKER 1
+Oh wow. That's awesome. OK, I would love to learn more about this idea. Yeah, OK, that's awesome. Yeah, OK, yeah.
+
+SPEAKER 0
+Healthcare and we've been using GBT to parse out important actionable findings and.
+
+SPEAKER 1
+That's awesome, yeah.
+
+SPEAKER 0
+Um, in my role, I'm a product manager, and today we're solving for the problem that there's so many dashboards in our company, so I've built out with cloud code one dashboard that advisors can customize on their own based off of like how they can best manage their books.
+
+SPEAKER 1
+That's awesome. That's a very cool application, yeah, yeah, software engineer, and
+
+SPEAKER 0
+I'm surprised that I use the cloud models and it is writing almost 80% of my code. Yeah, um, and I'm surprised how well it's able to work with code that's been built over decades, not just, you know, the past 2 or 3 years.
+
+SPEAKER 1
+Yeah, I, I mean, application for code has been, has been huge. It's been a, a huge, huge, uh, change, I think. Uh, yeah, we'll talk later about what, what it means for the role of software engineering. I think there's been a bit of a debate, but I think it's a very interesting, uh, I mean, I don't know, maybe tell us, what do you think about the role of software engineers. Is it dead? Is it, is it OK? What do you think?
+
+SPEAKER 0
+I mean, I still have to monitor everything it does. Absolutely.
+
+SPEAKER 1
+Yeah, no, absolutely. I think, I think there are many reasons why I think the original thought, I think, is actually not that that it was that software engineering was dead. I don't think it's going to pan out.
+
+SPEAKER 3
+Uh, I run my own startup and, uh, our, uh, development team, uh, they're using cloud for coding, uh, and the operational team we're using the, uh, uh, cloud API open AI API and the gen uh and the Kinney coding plan for AI agent. So we are now reviewing our own AI agent.
+
+SPEAKER 1
+That's awesome. So you have your own, so you've built your own agent. Very cool. That's awesome. Yeah. So I have a former student of mine who they build their own, like their product is their own agent, but that works with like, let's say, inventories and stuff like this. So I'll try to see if he can come.
+
+SPEAKER 0
+Yeah, uh, yeah, safe. I work in asset management distribution. Very cool. Yeah, that's a good, uh, that's a, that's a very
+
+SPEAKER 1
+nice because it's a lot of data, so it's a very nice summarization is something he does very well, Devin,
+
+SPEAKER 0
+uh, I work in an investment firm and we invest in. 40 to 50 different funds and the funds give us data on their holdings and we have a dashboard that aggregates everything and gives us allows us to track our position so in a way you kind of get to
+
+SPEAKER 1
+to expand the amount of data that you. Using compared to what you were using before, now you can really convert the text into something that you can uh into numbers or or whatever you can, something that you can track in more easily.
+
+SPEAKER 2
+So I work in health tech and um I'm the CEO of a 300 person company so my job is like trying to figure out what is happening in the company at any given time. So I created an operating system that brings in the dashboards that you're talking about, but. Team productivity for every function where are we at as it relates to progress and budget and then FTE count and then you're seeing open openings or job openings per per function and then recently I added this feature that uh we're recording all the meetings in the company now so then you take an agent that listens to those meetings and creates kind of conversational intelligence so you know what's happening in every project too.
+
+SPEAKER 1
+It's very cool. You should talk to uh. The CEO of the business school, I think you would, you, she would love your ideas. Yeah, yeah, no, I'm serious. Yes, OK, uh, in product management, I've been using cloud
+
+SPEAKER 0
+a lot to build out, um, database schemas so we do data transformation and so just to iterate on schemas and work through really large attribute sets. It's very cool.
+
+SPEAKER 1
+This is a, this is a core application as well, yeah, OK, last one.
+
+SPEAKER 3
+I just want to represent the very low level people that didn't flip to Claude yet, so I used to
+
+SPEAKER 0
+chat to PT to take the very pointy edges of
+
+SPEAKER 3
+my emails because I'm Brazilian and the culture is the
+
+SPEAKER 0
+same. So yeah, very low level.
+
+SPEAKER 1
+I mean, and for what it's worth, they do have different styles. The, the styles tend to be very different, uh, so, so it's. No hate for using, I, I think the company is still gonna die, but uh but you know, but, but you know, it's it's no hate for this, you know, yeah, it's uh it's I had raised. Cool. Um, so yeah, so, so I think, I think like now the amount of applications have kind of grown quite a bit and you know, within each kind of. Within each company, within each area, within each role, you kind of think about different ways to use it to kind of make it more productive either by removing of maybe some bottlenecks, maybe getting access to information, etc. So these are some, it's a nice kind of repository of ideas and business applications. So if you are interested in. You know, brainstorming and getting some ideas there and you know I think this reflects a good trend. Like you have a lot of companies that started having AI teams or AI teams. It starts with like big companies like JPMorgan was actually very quickly equipped to adopt to adopt AI actually, but then. Also a lot of startups, if you think about the Y Combinator, at some point it was only Gene AI. I think it has changed a little bit. And again, what's exciting is it's across every field. If you go from healthcare to tech to cybersecurity to insurance, all of these can have potentially some can benefit from it. And, and we kind of start seeing kind of this, the beginning of this kind of ecosystem, right? So you have like the providers, kind of that maybe the foundation aspect of it. Some of them are more on the co-pilot side, on the audience side, if you want to generate videos, products, you have cursor here, I think cursor, Codem, I'm sure Code is still here, creativity tools, etc. etc. But you still have a lot of questions, right? You still have a question about whether, where are we. There is this belief, I mean, there's impression that we are in a bubble, and even though every company might have had some pilots, at the end of the day, it doesn't mean that it actually generated value, right? So that's kind of the big question that we are all trying to ask ourselves, and you have kind of conflicting reports. Some studies find that you know what, 3/4 of enterprises report positive returns on investment. At the same time, MIT tells you, oh look, 95% of GEI pilots are actually failing, and so everybody has potentially the potential value for it, but then once you actually implement it, you see this type of, you start seeing kind of the frictions, right. And so we're kind of in a weird world in the past two years where on one hand you're like, oh this is a revolution, on the other hand, like you know we are already kind of losing steam, there might be a bubble, etc. etc. and so you see kind of I think the good summary of it all is that we don't really know. We are all kind of experimenting, and I think that what I love about this article is at the end of the day, I do think we are seeing indeed way, way more kind of potential applications, but Every, a lot of it is still at the pilot phase, right? And so, and so the question is how can we go move from the pilot phase to something that will be actually be like fully implemented and fully used by the by the oil. And so the problem with all of this, and if you are, if you are teaching this class, it's a nightmare, is that you have way too many tools out there. OK? It's a ton of tools, and, and frankly, half of these tools I have no reason to use. If you think about some of these tools exist to train the commercial side. Even if I wanted to use a tool, I could do a demo with it, but I don't even know what to look for. I would not be able to distinguish. It's not also useful that all of them are basically appearing and disappearing within a six month window. You have companies that That get popular, some get acquired, some some die, and so you get into a little bit of an issue, and this has been kind of the constant. Many things have changed in AI, but there are some constant, some constant elements we've seen. A lot of, you know, use case applications, a lot of capital is being involved, is being kind of pushed toward AI. A huge stock movements. If you look at how lopsided some of the ETFs are now with AI, you have a lot of turnover of models. Every 3 months, every 4 months, you have a new model, right? And it's kind of a weird. Thing like it's kind of odd that we have a new model every 6 months even though there is no proof yet that the new model is doing much better than the previous one, so it's kind of we kind of have this weird element that oh everything is moving very fast and so and so you have all these questions that come in and out and stuff like this. And so my goal for the class is to try to. To kind of abstract away from that impression that everything is happening so fast and that it's very hard to, you know, to kind of get into this and to kind of, kind of. Try to get a step back on the industry. And try to analyze it in a very kind of nuanced way. So I want to think about the concepts that I think are likely to stay relevant, that I think are here to stay, both on the technical side but also on the business side. I think it's important for us to talk about a mode. What makes a tool or an application more or less important, relevant for your company? I think that's something that is interesting. And I think it's also important to think about the global impact of this, and so that's kind of my main goal at the end of the 6, 18 hours together. So speaking of these tools, uh, so again, I told you there's a little bit of a punny name. So a lot of students come in and they're like, oh, I want to learn the tools, I want to know which tool it is, and then I'm like, tell them the same spiel, I tell you that I, I don't know the tools, and then. My colleague and I were like, you know what, what we are missing is like, you know, when you, there's a ton of movies and you don't know which movie you want to watch, and it would be, it's nice to have websites that tell you this is a good movie, this is not a good movie. And so that's why I've built the AI List, which is a tool that is built for you, that is. A repository of, it's community generated of all the tools that you you find interesting that you've played with, for each tool, you will be able to go and add new tools if you want to, if you can review and comment, you can write posts. I also have a CBS corner I will show you. Let me show you this right now, OK. Uh, let me log in quickly.
+
+SPEAKER 0
+You want to, OK. Stupid security, no, I'm kidding.
+
+SPEAKER 1
+Here we go. And so that's kind of how it looks like. So if you want to learn about Cloud, you can go to cloud, and I try to get fresh news. It's a work in progress, and you can go ahead and kind of give your opinions, give some feedback if you want to search by use cases, you can, you can, you can find use cases there if you want to post something, if you have like a hot take and something that you find. If you don't like the review format and you just want to say something about AI, you can go ahead and be there and be featured there. I just introduced a CBS corner, so it's entirely new. Nobody has ever used it, so be the first. And this is the idea is more that look, this is only a lot of everything else is available to to others. The CBS corner is only available if you have a GSB.com. or Colombia.edu account and if you have questions it's completely private. Nobody else outside will have access to it. I'm working on a lot of features. I'm working on features to kind of have connected to LinkedIn if you want to showcase your post, if you want if you have a project you want to showcase on the website, you can showcase it there. So it's a work in progress. I'll give you some time to play with it now. I'll give you 5 minutes or so and And any feedback is appreciated. And by the way, you gain points, OK, if you contribute to it, you can gain points. OK, so if you write a post, if you recommend companies, if you write good reviews, you get, you get points. OK, so, again, you can make it. You can, you can pass the class, I promise. Alright, so how about I give you about 5 minutes to kind of just uh play with it, and then we can see, so you get a sense of it.
+
+SPEAKER 0
+I, I just, I'm just registering a couple but they like created their password. Uh, I'm in, yeah, I'm not sure. She's like CBS or CS. I'm still pretty like. But I used to see. There's no uh like double clicker. I Yeah use whatever you want.
+
+SPEAKER 1
+You can use something else if you, if you don't use the Colombia one, you won't have the CBS corner, but you know, maybe you don't need it. That's the CBS corner is only for Colombia, for Colombia accounts. Yes, this is, again, this is, I told you there is a little bit of a pun, but nobody ever cared, uh, but yeah, it's obviously coming from the A-list.
+
+SPEAKER 0
+What's the name of the website? Yeah. I. Oh, I It's like a registered user. I mean, once you, once you like create your thing, did you register you, yeah, great. then it'll show up on the. To this day. No, Dan, Dan, I still like try to register. So I just always think about. I was like are you. OK. So It's like, you know. That's your lungs. Just Oh wait, did you use your GSP? much. You. For some reason I'm sorry which account did you use? OK, you have it.
+
+SPEAKER 1
+Oh, .com.
+
+SPEAKER 0
+How do you even have a dotcom account?
+
+SPEAKER 1
+Yeah, yeah, I mean, yeah, so yes, look again, I.
+
+SPEAKER 0
+Yeah, I can.
+
+SPEAKER 1
+Everybody sign the she the sheet for this morning.
+
+SPEAKER 0
+Tell me. Yeah. Yeah. Did you see anything?
+
+SPEAKER 1
+Oh yeah, it's, it's not that clever yet.
+
+SPEAKER 0
+It's not that clever yet.
+
+SPEAKER 1
+I'm working on making it clever. Yes, I, this is my project for the next, for the next month and a half. Yeah, so, so for now the search is a little bit dumb in the sense that you, it, it tries to fix, to find a specific pattern, but I'm going to have an LLM at the end in the next two weeks. I'm gonna have, you can ask, it's like, oh, I want to do this, what would you recommend based on that, so this is my. Number one activity after the class.
+
+SPEAKER 0
+Yes, yes, yes, yes, that's kind of the ideas question, yes Yes, global impact, yeah. It's. So it could be that could save Open AI, but
+
+SPEAKER 1
+I think I am not entirely sure they have really a vote anymore on they have had so many executives leaving and so many talents leaving. I am not entirely sure that as.
+
+SPEAKER 0
+As an entity, it is, yes, it is definitely possible. It is definitely, yes, yes, I think, I think the
+
+SPEAKER 1
+government might do this as a protection to avoid the bubble to burst. I think that could be also an option.
+
+SPEAKER 0
+That's bugs, yes, yes, tell me.
+
+SPEAKER 1
+I have a bugs.
+
+SPEAKER 0
+Oh, thank you so much. Alright everybody.
+
+SPEAKER 1
+Alright, let's, uh, let's get started. OK, so I already got 22 suggestions, so perfect.
+
+SPEAKER 0
+So, uh, my plan for the next, I'm hoping to,
+
+SPEAKER 1
+uh, that we can take care of the technical part of the class in about. An hour and basically this is the deepest, the most technical part of the class is today, and we get it out of the way and then we just focus on the fun stuff. So obviously I'm saying an hour. I talk too much, so it's going to be a little bit more like an hour and a half, but we'll make it, we'll finish today for sure, OK, so. I think it's useful when we want to understand how any of these models to work, to try to think of ourselves like a model, right? And so I'm going to give you an exercise, so I actually collected data from the survey yesterday, and I'm going to give you some data and I'm going to ask you to think about how to use this data to build your own model, and then we'll see kind of later how it replicates everything we actually do when, when the model is trained. So, so my mindset here is that I want you to know enough to be dangerous. If somebody comes with some jargon, you know enough to be able to discuss. And so for today, I asked you in the pre-class assignment to come up with, to rate restaurant concepts. I asked you to, uh, so I gave you 5 concepts. I gave you the urban forger. It's all $60 all three courses. The Hyper Urban Forager was about like, you know, everything is forged within 100 miles of New York, you know, why not? Another one is Global Grandma's Kitchen. All right, so it's about to represent New York and our culture. The midnight market, right, so this is more like, you know, like kind of replicated the vibe of night markets around the world. Postcard from the future, where it's more like futuristic, and finally, the Silent Supper Club, for those of you who don't want to talk to others. And so the task for the day actually is going. I'm going to give you data. I'm going to give you, it's on canvas. I'm going to give you data about, I also asked you to come up with what you think would be an ideal concept for you. So I asked you, I said, look, think about a $60 prefixed menu. What would be your thing? So far I think I have like 40 people in the in the assignment. In that survey, so for 40 of you, I will give you what they said is their preferred their idea for a nice concept. All right, so this is the data you will be given. And now your goal is to kind of use that data. To predict The ranking of these 5 concepts. All right, that is the role of the, the, the, this is the goal of the, the next like 10 minutes or so. If you go to canvas. Uh, there are If you go to Canvas, which is not open for me yet, but if you look at the files for the first session. You will see two files. I can show them here, but one file is. What is it? One file is an Excel file which is Western Preferences from Canvas survey. And so this is for everybody who filled up the survey. They tell you, for example, the first person, the first person in the survey, it's anonymous. I would like to see themes that are provocative and create an experience for diners that might change from time to time, from time to time, right? So they want fresh produce, in season produce, and organic vegetarian, vegan proteins. Here the second person wants a Spanish restaurant with a three course meal, then a fusion restaurant. So these are like responses from you. And then there is a Word document. That represents exactly the 5 concepts that you had to write for the day. Your goal using these 30, 34 answers or so predict. The ranking in preferences across the entire section. Question. No? OK, I'll give you about 7, 10 minutes, and then we'll we'll see kind of how you approach the problem.
+
+SPEAKER 0
+Do we use processed potato?
+
+SPEAKER 1
+You use whichever you want to use. If you want to go with vibes, that's fine by me.
+
+SPEAKER 0
+OK, it's completely fine.
+
+SPEAKER 1
+If you think like you have a better pulse of the section, that's fine. This is data you can use, you don't use it.
+
+SPEAKER 0
+We're predicting only out of the like choices that you provided.
+
+SPEAKER 1
+Yes, out of these 5, I'm going to tell you the, the, the way I'm going to format the question is the following, actually. OK, let me, so the way the format is going to be, the, the question is going to be looking like. Is. Like this, it's. Basically, how do you rank this concept from 1 is the most popular to 5 is the least popular among the students in this section? And so for urban foraging, you're gonna have 1234 or 5.
+
+SPEAKER 0
+OK. It's, yeah, it's just. I OK. Yeah. You listen. It's like. What. of Contest first I can be here to talk about. Are you still working? To figure out who's going to win at least contests. I do wish you that's great, I have fun. Repeat ranking the concept.
+
+SPEAKER 1
+That's all I need. I want you to rank the concept.
+
+SPEAKER 0
+What?
+
+SPEAKER 1
+I, I said 10 minutes, but it will be 5 minutes. So you don't feel rushed.
+
+SPEAKER 0
+OK. Yeah, that's crazy. Like I don't know that these lines is Boris Johnson.
+
+SPEAKER 1
+How are we on the rankings?
+
+SPEAKER 0
+Yeah Who is still working through it.
+
+SPEAKER 1
+OK, you see quite a few, yeah. Take your time, there is no rush.
+
+SPEAKER 0
+It's Claude.
+
+SPEAKER 1
+Oh yeah, you're all waiting Claude to respond, yeah, fair
+
+SPEAKER 0
+enough, yes, that will take some time, yes. It's a Yeah, it's uh J and I came back. There's no way out. You want there's. The most preferred Really Yeah, yeah, basically that I have in this class that I, uh, I reordered this stuff. I was like I have to do this exercise. I just literally I used all that we were um Claude and, but, uh, Jim and I when Grandma's kitchen is best right we're still working through it. Who is not ready yet? Yeah, I still have like 7 people.
+
+SPEAKER 1
+It's like 10, like 20%.
+
+SPEAKER 0
+Oh, that's a smarter. Oh, how, like what they attribute it to etc. that's where that's right. I think literally just. like. I still waking up excel. Um, you see, that's the problem with blood is it's just as confidently, all right, where's the session one I put in the um. This one that's the only way.
+
+SPEAKER 1
+All right, are you ready?
+
+SPEAKER 0
+Yeah, alright, so how about before we, uh, we start,
+
+SPEAKER 1
+so how did you do it? What, what was your process?
+
+SPEAKER 0
+Yes, go ahead. Yeah, so I, so I, uh, so I went in and prompted, uh, so I was just using chat to Petite, which I wanted to use it before it went out of business, and so.
+
+SPEAKER 1
+OK, so Chat GPT. OK, very good.
+
+SPEAKER 0
+But what I did is I asked, uh, Chad GPT to, to, uh, to create the prompt for me, uh, so the most accurate prompt. So I used the prompts to create the prompts, OK, for the accuracy, and then I ran it twice, uh, in the event there was any type of like misdata and I kind of like hallucination or anything.
+
+SPEAKER 1
+OK, so you created a prompt to, to ask it to rank efficiently.
+
+SPEAKER 0
+I created the prompts and asked it to create the, the best prompts. For, for itself, but with the goal of finding the
+
+SPEAKER 1
+optimal ranking. OK, so, so it's a two-step process uh with uh create problems. It's a two step in some sense. By the way, I apologize in advance for my handwriting. OK, I, this has been the bane of my existence. Vivian, what did you do?
+
+SPEAKER 0
+I took a screenshot of this task and then a task, and then I uploaded this screenshot and then.
+
+SPEAKER 3
+OK and just do what the task using these files.
+
+SPEAKER 0
+OK, so you did a screenshot of this and then
+
+SPEAKER 1
+you fed it. What did you feed it? You fed the screenshot and what else? The two documents OK. Oh, the two documents, the Excel and the, so, OK, screenshot plus Excel plus the plus the the description of concepts. And, and just to clarify, for both of you, the goal you asked to to come up with, with the ranking, right? So the goal was to come up with the ranking, and so you landed with a ranking for all of them, you got the ranking for each of them. Is that correct?
+
+SPEAKER 0
+Kathleen. So I uh. I kind of gave it the prompts. I said, uh, we're trying to predict out of the these boy of choices. I bet at the CSV. Then I fed it the, then I said like, based on the sentiment of this, I would like you to give this prediction. Then I said, once you're done with that, generate a prompt for me to take into code X, and then I want you to generate a visualization with rationalization for why you.
+
+SPEAKER 1
+Very cool. OK, this is an elaborate thing. I don't know how much if I start writing it, it's gonna take me too long, but yeah, OK, that's, that's very cool. So it's like, again, but going back to this idea of having like multiple kind of LLMs talking to each other and writing the prompts, I think that's a very clever way to, to, to approach it, Stella.
+
+SPEAKER 0
+I wanted some chain of thought. So I, after the prompt, I asked her to predict which of the variables, and then I wanted to see if I agreed with it. Then I fed at the CSV and and told me,
+
+SPEAKER 2
+told it to.
+
+SPEAKER 1
+OK, so, so you looked at some of the, you looked at the results and then you said, look, I don't think this is quite right, so you asked me to kind of revise it a little bit. Is that fair? OK, so, uh, so maybe with some, uh, some human feedback as well, a chain of thoughts, and plus some human feedback, right? So there is in some sense, some kind of, uh, you know, some loop kind of to clarify. OK, anybody else, Steven?
+
+SPEAKER 0
+I, I said that I'm uh in this Columbia Jenny. That was my prompt that we're trying to rank order this and uh then I found that the two files. Um, I did this for all three Claude, Gemini and chat GPT. It was interesting because the result was. Generally speaking, the uh, Claude and Chat GBT actually had a similar result for Gemini didn't. It's exactly the same problem.
+
+SPEAKER 1
+I see, I see. So, so basically you kind of made them compete, compete, but then you, so what did you do? Did you just go with the majority rule? Did you pick one or the other? What did you do?
+
+SPEAKER 0
+I, I literally said that, hey, I'm a student here.
+
+SPEAKER 1
+Yeah, yeah, no, but your ranking, how are you going to pick your ranking now for that question?
+
+SPEAKER 0
+Oh, how I, I'll probably, I guess, just go with Gemini and. basically pretty much have the same result.
+
+SPEAKER 1
+So, uh, ask multiple, ask multiple LLMs, OK. And then you can do some form of maybe like a majority, majority, majority rule or something like this.
+
+SPEAKER 0
+I didn't go further. OK, yeah, no, that's fine.
+
+SPEAKER 1
+OK, all right, yes, the fact that we were supposed
+
+SPEAKER 0
+to use a tool.
+
+SPEAKER 1
+You don't have to use like I told you, you can use it.
+
+SPEAKER 0
+I rated myself first and then I was like, OK, and then I was bored and I'm like, OK, let me rate it with Claude, and then Claude rated it the very same. I rated it. So, so, OK, so, so you start with the human
+
+SPEAKER 1
+and then you got confirmation from the from the LLM, yeah, why not? OK, why not? OK. So, uh let's let's look at the results first of all. Let's see how you are doing, how each of your methods are doing, and then I will explain to you that the process you followed is actually one step into training every single model out there. Any single LLM, any single vision model, it always goes with something similar to this, OK, but let's look at it. So again, going back to ways to earn points, you can earn points by winning challenges. OK, so we have competitions in the class, OK, so bring your competitive side, um, and so, uh, so you know. So, full disclaimer, so this is gonna time matters. You have to be fast, all right? You have to be very fast.
+
+SPEAKER 0
+So you gain points if you are fast, if you
+
+SPEAKER 1
+get it right, and the faster you are, the more points you get.
+
+SPEAKER 0
+What are the nature of these questions?
+
+SPEAKER 1
+I will show you the questions first. No, come on, I will, uh, OK, uh, Paul everywhere, Paul F.com/ Malek Bensliman. There is no question yet. It's reading challenge.
+
+SPEAKER 0
+The most aggressive group of people. Why are we not being quizzed? Why are, where's the quiz?
+
+SPEAKER 1
+I, I. OK. Everybody has it, everywhere, can we, can we go? Can we get started?
+
+SPEAKER 0
+I'm ready. Let's do it. not just at least where we at. OK.
+
+SPEAKER 1
+He OK. Do I have everybody? Cool. So, uh, what I wanna do, right, we, we'll kind of evaluate your models, your methods. Uh, so I'm gonna ask you for now, there, there will be like a lot of questions today for the challenge, so don't worry. Uh, so, uh, the first question is, how do you rank this following concept, the urban forager? OK, from 1 to 51 is the most popular. Alright, how do I? No, no, how do, how do your method rank? Yes, yes, yes, no, look. I asked you to predict, to, to build an approach to predict the ranking. I want to evaluate now your your approach, right, so what? No, not yet, I have not uh didn't set it up yet.
+
+SPEAKER 0
+So you wanna make sure that everybody is on the
+
+SPEAKER 1
+same page with me, right? It's not what you like, it's what, it's what here we go.
+
+SPEAKER 0
+Oh, yes.
+
+SPEAKER 1
+So this morning I'm nice. I'll give you 30 seconds. In the future, I'll give you 20 seconds only.
+
+SPEAKER 0
+So it's not like.
+
+SPEAKER 1
+You, you, you score points if you are, if you get it right, and uh and if you, and if you got it, if you're fast. Speed matters, speed matters. Yes, the faster you are, the more, the more points you get. Yes, yes, you will see this, we'll see you. If you're wrong, you get 0 points. OK, so here we are, OK. So, uh, so you see like I have.
+
+SPEAKER 0
+So, so, so, so this is, this, here we are.
+
+SPEAKER 1
+So now, for some of you, 45% of you, you got it right, OK, so 45%, you are absolutely correct, and so your approach has been fine, right? Now, right? Obviously there is like a bunch of you who didn't get it right, all right? And so now you have to think about what you do next. Do you keep on following your model or not? That is up to you. Do you change your mind, you say, Alexis?
+
+SPEAKER 0
+Because I've been this sick, I know the answer. Alright, I should do this next time. All right, so, uh, so I, I see a lot
+
+SPEAKER 1
+of like 1000, so yes, you're fast, very good. Alright, uh, now how about global Grandma, Grandma's kitchen. OK, so 321.
+
+SPEAKER 0
+it's error. OK, here, here, don't worry, don't worry, it happens. This is Paul everywhere, OK, it's.
+
+SPEAKER 1
+You have an error. No, I have 40 people that are good.
+
+SPEAKER 0
+I'm gonna get.
+
+SPEAKER 1
+It's OK, everybody. It's so it's, it's, it's not.
+
+SPEAKER 0
+There's been many ways to get points, many ways to get points.
+
+SPEAKER 1
+That's in many ways to get points, I promise you.
+
+SPEAKER 0
+All right.
+
+SPEAKER 1
+It's your data, I promise you it's your data.
+
+SPEAKER 0
+Yeah, so now all of your models, only 14% of
+
+SPEAKER 1
+you were correct here. Uh, curious, who got it right for the two of them. Well, here we go. So we have uh 33 of you who are like maybe the winning approach. Uh, let's keep on going. Let's keep on going. All right. Uh, now we're going to see. Yeah, here we go. Uh, so how about the midnight market? Alright, so do you mean error. Yeah, right now there is nothing going on, but here, is it working now? Yeah, OK, alright.
+
+SPEAKER 0
+Yeah, This is I'm like you will find that head
+
+SPEAKER 1
+tech in general sucks. Invest got hacked and I was happy like they. That product has not changed since like 2013. It's like it's ridiculous.
+
+SPEAKER 0
+You should buy a new cannabis for so much.
+
+SPEAKER 1
+Bye. OK, so very good. So I got a lot of. Alright. Uh, let's see. OK, so I have uh Jamie, Stella, and Steven. Good job, so you got it uh perfect, perfectly.
+
+SPEAKER 0
+All right, how about Posca for the future?
+
+SPEAKER 1
+No, no, no you're being fast. Everybody's, uh, managing.
+
+SPEAKER 0
+sound Paige, what happened to you? I'm, I'm guessed.
+
+SPEAKER 1
+Oh, I see, I see, it's OK. It's OK.
+
+SPEAKER 0
+I, but you see, like you were not as fast
+
+SPEAKER 1
+as the others. That's why you, God, yeah, yeah, speed matters. OK, I got everybody. 48. OK, good job. So a bunch of you got it. So, so now, obviously the question is, OK, uh. The first two you saw like only like there were like a lot of errors. So what did you do in the to kind of adjust your algorithm? Did you change your mind? What, what was your process, thought process?
+
+SPEAKER 0
+I told you it was wrong.
+
+SPEAKER 1
+Oh, and then you asked for a new thing. Yeah, very cool. Yeah, so, OK, so, so, but you kind of reacted to some feedback to kind of improve your approach, right? So now this one hopefully everybody has followed. OK, so I will ask you about the last one, the Silent Supper Club. If you followed everything. Everybody should get it right.
+
+SPEAKER 0
+OK. What.
+
+SPEAKER 1
+This is the last one, OK. We already ranked 4 of them. I sincerely hope you know the answer to this one.
+
+SPEAKER 0
+I don't know. We spoke to. I don't think it's 2.
+
+SPEAKER 1
+I don't, I, I, I forgot, but I don't think
+
+SPEAKER 0
+it's 2. Yeah, it is 4. Look, there was only 1 slot left, OK, so there was no way to, there was no way to mess
+
+SPEAKER 1
+it up at this point. All right, so, OK, why do I do this process, OK, because this in a nutshell is what training a model looks like. We are going to get some data. All right. From this data, we are going to think about an output that we care about, right, and we will define, we'll see. You can take a very high, a lot of different data, a lot of different outputs, OK? It doesn't quite matter what you do in between, OK? Everything here is like more of the technical stuff, but you take an input and an output, right, and then. You're going to build a model, which is, you can think of it as an approach. Some of you decided to go with two prompts, right? A prompt, a two-step kind of approach to kind of do the, do, do the prompt and to build a better prompt, right? Some of you decided to do it with a screenshot and Excel and just and put it there, right? Some of you had like the human feedback, you said, look, this doesn't, doesn't, doesn't fit, right? And so, but this is the approach you followed, right? Now, what you do, you look at it and you kind of once you build the model. You look at how your model is performing, right? So you, let's say you you predicted that it was in the order 12435, let's say, and you can then look, oh, this was the right order, OK, this was correct. This was correct. This time I made a mistake. Because I made a mistake, now I'm going to take that feedback, bring back here, and refine my model, right? I'll rethink once I, like I'm going to rethink maybe the approach I followed to then go back and predict the follow the following one and predict this one and so on. The point of training a model is basically us doing that process, that iterative process, many times. We're going to do it thousands, thousands of times, and every single step we're going to refine our process a little bit until we finally get a model that, given some description and some excel, will allow us to get the ranking. Right, so Natalie, first, and then I will get to you. Yeah, I was gonna say like in the LLM that
+
+SPEAKER 0
+is search we actually used. Annually, so we used to hire like thousands of human raiders in India, and they would actually one by one go to every single search and every single search expansion and then rate the match from a scale of 1 to 10 based on the criteria we gave it and then we would actually manually take all the rating and then retrain the and then you retrain the model in
+
+SPEAKER 1
+that way, right? So that's exactly how how it would work it could absolutely work this way in practice and that's how it worked for you. You look at it, you have, uh, what what was your input in your case? Search. So you have some search data, right, and then you come back here, you have an LLM, and now you look at the rankings, and then you can go back and say, hey, look, you made a mistake here, so you have to refine your process, and you keep on going and going, and at the end, over the first time you're going to make mistakes, right? It's completely OK. But by the second time you get a little bit better because you learn from your mistakes. You also learn from what you're doing well. And the goal is to try to modify your process until you get something that works. Yes, and you're um talking about mistakes, um, does that
+
+SPEAKER 4
+mean for you, you're not the same like the majority of all the others, or what is correct in that sense for you?
+
+SPEAKER 1
+So that's perfect, that's excellent. What is correct, the metric for correctness is also something you have control over. In this case, you could say you could have different metrics. Here in my particular case, I said, do you get the exact rank for each of them? That's a mistake for me. If you didn't get, if you made a mistake in the rank of one of them, that's one mistake. I count it as one mistake. You could say across all of the rankings, how many did I get did I get wrong, let's say how many different ordering did I get wrong? That would be a different way to kind of characterize it. So the nature of the mistake is something that will depend on typically on your output, what you're trying to predict, what is what is the business question you're trying to solve. That answer your question.
+
+SPEAKER 4
+Yes, and, and right is where the majority will be, right, or Right would be, yeah, the opposite of that,
+
+SPEAKER 1
+yeah, you got, you got the right ranking. Right? I'll give you some other examples as well for with with actual LMs and so that will help because there
+
+SPEAKER 0
+is such a, you know, human factors so large in choices here. The fact that 70 or 67% said that grandmas was number one, don't you think your model might be incorrect?
+
+SPEAKER 1
+I, my model is uh my my my data is my is your data. OK, this is your data, it's not, uh, I took you for for the for the pre-class survey. All of you had to tell me which one you prefer, right? And from this, I said I found that uh uh I think 13 out of 32 wanted like the midnight market. And then the grandma's I think was 2nd, is that right? Or which one was 2nd, I forgot. The forger. The forger was 2nd, I think it was 11. And then, uh, Grandma was 9, and then it was 3 and 2. OK, look, it's not about my models. This is your data. This is you. You told me that this is like most of you prefer the prefer the, the midnight market.
+
+SPEAKER 0
+So here's how I'm like looking at this as a psychologist, right? So I'm not a psychologist, but like is the most warmest memory you can think of if you had one, of course, but like what I'm saying is just it's very like emotional and so it's surprising that it would have been number 3. J I can give you the data, I can give
+
+SPEAKER 1
+you the data and you can verify my math, but I literally did just a count. I literally counted for everybody, but, but I think, but by the way, I mean, but, but that's why we do modeling. That's why we, that's why we build these models, right? Us as humans, we have our own belief about belief about what the, the average population will believe, will act, right? The goal of the model is for us to kind of abstract away from this and learn from the pattern, right? So that's exactly the point. That's that's exactly what we're trying to do here. Because you're coming in with this idea of like grandma is going to be heartwarming, some of you are like, oh, you know, like I see myself in Queens and like going to the midnight market, and so maybe you see yourself in a different mindset, right? And so all of us are coming with different opinions, and the goal of the model is to is to kind of try to get rid of, to try to extract the signal.
+
+SPEAKER 0
+Apparently some of us got the answers for the rankings right. What do you think there are differences between the ones, or I guess the prompts, uh, Ask them who got
+
+SPEAKER 1
+it perfect, who got a perfect ranking? Yeah, tell me, what did you do?
+
+SPEAKER 3
+So I thought, I, I, I thought that task was very simple. Like I put in the chat GPT that like like I literally copy of the cushion and then just analyze this uh CSB data survey responses and find the pattern and based on that rank and I don't need your
+
+SPEAKER 0
+personal.
+
+SPEAKER 1
+Oh, you said I don't very cool just based on
+
+SPEAKER 3
+data.
+
+SPEAKER 1
+OK, so basically you see it's kind of like thinking simply a page. What do you do?
+
+SPEAKER 0
+Um, well, actually, I actually had a question, and maybe I mean I this goes to that as well, um, but I did it in like a series of prompts. So like familiarize yourself with this. OK, now familiarize yourself with this. Now here's what I want you to do. Is that typically not great? Like is it gonna lose things along the way, or is that? I just feel like sometimes when it's simpler then it's not trying then it's not gonna make things up and start adding its own opinion if I give it really simple things to do.
+
+SPEAKER 1
+OK, so yeah, so, so you're kind of referring to the idea of limited context. The more information of some of the information gets lost in a way, uh, we'll talk about why actually like in a little bit, um, and. That is a pattern we see a lot. That's why kind of managing the people talk about managing the context window or the memory is like something important. So yes, typically you don't, you, you want to kind of, you kind of want to strike a balance between how much information you give. What I find for myself is that typically the more prescriptive you are, in the original prom, the more prescriptive you are, the better the output is.
+
+SPEAKER 0
+That's just really interesting to me because. Like, yes, I probably should work on that, and it just goes to like how my mind thinks, which is like, I want to start with this. Oh, now I've thought of this other thing based on the output, so it's just interesting to say you kind of have to make your plan. Yes, absolutely.
+
+SPEAKER 1
+I think, I think if you look at my prompts, my prompts are like 40 lines long. It's like a, it's like a, it's like a book, you know. No, but it's very long because, because, because then I want to reduce the variance in the output in a way. But you know, in some cases, there are cases where you want to have like let it, if you're trying to brainstorm and you don't want to put in your own biases, you might want to let it talk. Here he still said, look, I don't want your personal opinion, so maybe you know maybe that was interpreted in a way as well, so. But I mean, to be clear, all of your processes could have worked, by the way, OK, I don't think your strategy was inherently better than another. I think, for example, for, I don't know, you did, you asked multiple LLMs, right? Maybe now you can go back and look at this and say, look, Germany, you made a mistake, right, and Germany, you made a mistake. Now you have to learn how to do it better. And so now you can go back and maybe with a second round if I asked you to now work on it. You probably would be able to kind of get a model that would give you the right answer. So all of your approaches could have potentially worked for sure. Yes, yes, excellent, I actually did ask Claude.
+
+SPEAKER 0
+Um, I was like, my professor said these were the correct rankings. Can you explain to me where we may have gone wrong and to your, to the point earlier. Uh, Claude said I went wrong by overrating the unique experience in cultural storytelling aspect of the global grandma's kitchen kitchen pushing it too high. So, and then I said, moving forward, can we take in the professor's feedback to ensure the rankings are correct?
+
+SPEAKER 1
+Yeah, that's cool. Yeah, yeah. So you can go and add and refine the property in that way. Yeah, if you know that the LLM tends to kind of overemphasize the kind of the the the the warm aspect of the grammar, you know, maybe you say, look, you have to tone this down, right? And Steven.
+
+SPEAKER 0
+We were briefly talking about this in some ways this is. We're, we're assuming we know the final product, the output, which is like you're wrong because you know the answer. In real life it's too subjective. So for example, uh, I do mergers, acquisitions, so we do a lot of market research before we go and acquire in a new industry. So we do do a bunch of surveys. We don't know what the final answer is.
+
+SPEAKER 1
+I'm like, you don't know the counterfactual and even whatever
+
+SPEAKER 0
+the final answers are, are highly subjective. I, it's sort of like a circle of reference here is where Yeah, we're going back and saying, yeah, we're wrong based on our prompt, but I don't have that.
+
+SPEAKER 1
+So, so, so that's fantastic, right? It goes back a little bit to what you were saying where like, oh, everybody wanted the global grandma's kitchen, right? And, and then you're like, look, maybe the data that I got from you in the thing, maybe there was a mistake there, right? And so what you are saying, what you are saying basically refers to how do we build the right set of input and output. That allow a model to to to to do a good prediction. And so what you could do, for example, in your particular case, you can look at deals and you can look at the history of deals over, I don't know how many years and say this was a successful deal, this was not a successful deal right now it is true you don't know the counterfactual of what if I take this particular deal and I didn't do it, what would have happened that you don't observe, but the but the overall idea is that if you look over. A large number of deals, you will see some of them have succeed, some of them were successful after the fact, some of them were not successful, and then you can use that now you have some realized thing of saying, OK, try to find the patterns in the ones that were successful and the patterns in the ones that were not successful to help you predict. Makes sense. So, the way you think about your input and output has to be a little bit different. OK. I'm gonna give you some other examples, uh, where hopefully that will make things a little bit clearer, what the, what do I mean by cleaning the input and the output. All right? And in fact, in the case of an LLM, I will tell you that. Sometimes you, you, it's a lot of what we do is basically use the, the original, the same input data as both the input and the output. And so this is, you know, a little teaser for 20 minutes for now. Um. So yes, so, so let's, so that's kind of the overall plan, right? We go from an input to an output. We have a model, and we're going to do a lot of loops to improve our models, right? In a nutshell, this is what we're going to do. Everything that's coming now is just making it, making, taking that concept and making it a little bit more rigorous. So the first thing I want to talk about is in the world of we are. And AI in general is all about data, right? In fact, a lot of going back to the fact that some pilots are failing, I think a lot of it is because companies are forgetting this, right? We have companies that have not gone through the data science craze of the 2010s, right, or have not gone through building ML models over the past 10 years with all of the learning that came to it and all of the mistakes that came along the way. I've seen this a lot with factories, right? Factories in 2019, a lot of them were still working with pen and paper, but suddenly Charibli came out and were like, Oh yeah, we need to use AI. And so then there's a lot of a lot of learning that companies had that they didn't have, and that's why there were a lot of mistakes that were made afterwards. And in the world of Give AI in particular, I want to point to this particular bucket which is what I call the unstructured data, so. Typically, if you go to business analytics or a lot of statistical models that you have seen before, they are all in the world of structured data. Structured data means data that can easily and very naturally go into Excel. Think about your linear regression. In the linear regression you have a bunch of x variables, you have a dependent variable which is maybe whatever, how many cells you have and stuff like this. And then the goal is, given these x variables, find the regulation, the corresponding y in your M&A deal, let's say you can have a bunch of financials. The output is 0 to 1, success, not success. And then what type of model would you do? In that case, like a regression, yeah, so back to business analytics. You do a logistic regression, right? So, so, so that's kind of the idea, right? So, so in a structured data, in a structured world, everything fits very well into into into an Excel spreadsheet. The problem is a lot of models are built for this structured data, but in reality it's only, I think structured data accounts for maybe 5 to 10% of the entire data that is available out there. Most of the data does not come naturally into an Excel spreadsheet. A lot of the data comes from, let's say, focus groups, surveys, observation, right, videos, right? A lot of data comes from online reviews, social media data, right? All of this is text, images, videos, audios. These are not naturally coming into Excel. That is what we call unstructured data, right? A lot of the work we did in the past 50 years, we've known about this for a long time, but a lot of the work has been to think about how can we convert this data into numbers and then, and then be able to build models that extract as much information from that instructured data. So that is a challenge. That is the big challenge in everything related to GE AI. All right. Now, There are two ways. So this is just for jargon. OK, I want you to know the jargon. That's all it is. Ultimately what we did, it's it's, it's been an effort for 70 years from many different areas and different fields. The element, the idea was, OK, can we generate insight from unstructured data? For example, can we do sentiment analysis? Even that is not trivial because that I need to take my text data, my social media data, which is text. And I need to, let's say, extract whether there are a lot of negative words or not, but then you need to extract what is a negative word, right? Do I need to go manually and decide what it is, or do I need to label it? Do I need to ask people also, if I want to do a linear regression with this, how do I move from text to a linear regression? Every single model we do in math needs numbers, right? Model does not take words, it takes numbers. How do we go from that, from words to numbers, right? And then over time as we got better at this, we started doing more of the, I don't know why it's not working. We tried to understand how do texts come to be, how can we, if we understand how text paintings are being painted, etc. then we can replicate the generation process. And that is where we, that is where GVI came into play, right? Now there are many ways in which we can do this. The how basically you might hear the concept of a supervised learning versus unsupervised learning. Supervised learning basically means that you have an input, you have an output that is observable, right? And we're going to use data to predict that outcome whenever you do a linear regression. That is supervised, right? Whenever you do logistic regression, that is supervised. Generous neighbors, very often it is supervised as well. All right. On the other hand, on the, on the other hand, you have unsupervised training, and that is when we are trying to understand what type of patterns are in the data. What type of patterns are interesting for us when we think about text? Well, we want to know, for example, that after a dot, there is an uppercase letter. That is that is typically a pattern we care about, right? We want to know that after a subject, after a noun, that is a verb, that is a pattern. And so the key element, a lot of what we do in Gene VI is basically a combination of these two elements, right? A little bit of supervision, a little bit of unsupervision to track the key patterns in the data, right? Sometimes you might also hear the, the word discriminative AI versus geneative AI, and this is basically the way to think about it is unsupervised and supervised is how the model came to be, right? How did we get the parameters in this model? Discriminative ogenic is what do you do with the model once it exists, right? You can use it for a discriminative task. That means that you want to, let's say, detect, rank, forecast. This kind of sucks. OK, you want to kind of you want to rank, for example. Restaurants, you want to forecast a number, you want to predict whether the deal is going to be a success or not. This is what we call discriminative AI. Give AI is when we want to create new content. It's when you want to create a marketing strategy, a marketing plan, and you go to cloud and give me a marketing plan for X, Y, and Z, and it gives you new text. Here there is nothing discriminative. There is no output that is true or wrong in some sense. There is only a text that is being generated. So think of the the learning side as how do you obtain the coefficient in your regression. The discriminative part, the, the, the, the, the discriminative adjective is what do you do with the model once it exists. That's how to think about it, all right? Makes sense? So, by the way, so these are some examples that you can come, right, like you can find like from preventive diagnostic, for example, would be more discriminative. If you think about a co-pilot, drug discovery can be more generative, and sometimes you're kind of in between, right, so it's kind of a spectrum of where the, whether you are more discriminative or generative. So it's good to know the jargon, that's what I care about here. Just the jargon, it's one is the how, the other is what, what do we do with it, OK. So I'm going to give you a break in a second, uh, and then we will kind of, we'll have our guest speaker. Obviously you know I told you we spent 70 years talking about neural networks and AI, and if you think about, you know. 2001, The Space Odyssey and stuff like this, you see the idea of AI is not is not new in some sense. What makes this particular wave of AI a little bit different from the previous one, right? I think what's going on is there have been a few kind of elements that converge. One is data, OK, and, and data is in two ways. One, we are, we are able to access a lot of data. That before we didn't have the capacity to observe. Even think about social networks, right? Social networks, we know like if you go to high schools, yeah, you're going to see a lot of networks among people, right? You're going to see the popular kids, the unpopular kids, but, but we don't know who it is, right? We don't know who is popular or unpopular. Now this is data that is observable, right? That's something that was, that was, that is really pertaining to our personal communications. That was not that was not even visible before that now we can extract and scrape from the internet, right? Now, not only can we access data, we can scrape data, right? We can store the data. Which is not something we were able to do before, right? That leads me to the second element that is changing for us, the hardware. A lot of evolution on hardware starting from obviously CPUs got more efficient, but also GPUs, data centers, and that's why I'm excited. So the guest speaker in the 15 minutes is actually works with gig Energy, and so they build data centers. So that's kind of the key element. Finally, the software side, the modeling side. Because we did not have this type of data, even in terms of imagining new models that would leverage that data was difficult. I think nowadays we have been able to improve our software in terms of coding languages like whether you use Python, Cudda, and stuff like this, but it's also about designing neural networks, designing architectures that can extract as much pattern from the data as possible. That is where you hear the words like transformer or attention layers, right, that we'll talk about later. These are terms that are basically just telling you, look, these are new architectures that did not exist 1015 years ago, that we can now leverage to extract as much data from very complex other pattern from very complex data like text, right? So the three in combination lead to where we are at today, OK? It doesn't mean that the future is going to be only relying on these models, but this is what, this is what allows us to kind of be here at this point, OK? So, uh, I'm gonna give you about a 13 minute break, we'll be back at 10:30, uh, and we'll get, uh, yeah, our first guest speaker. On Zoom today Yeah, it's it's over there.
+
+SPEAKER 0
+I. Yeah, yeah, I got one. I do not have it.
+
+SPEAKER 1
+It's over there. I don't know where it is.
+
+SPEAKER 0
+Hello again. I. 90 minutes. It's a lot of energy. Great. I didn't know you were doing and then afterwards I'll like. Great. my friend it's worked out well and I haven't yet. It's uh. The kids, but I thought, No, no, no, the visas, I like I think my visa, everything else is done. I just think you get the visa like I want to do something you get in then. Um, OK, so our main thing is trying to play logistics to Beijing. Well we're gonna go to Japan after so what we're doing is my wife's gonna do is. Yeah, so I'm just I'm like, yeah, yeah, I'm excited. That's my. My, my, I mean my one consolation is like me. Um. Yeah, yeah, but then we're gonna, yeah, um, yeah, onenghai, yeah, I went down the rabbit hole about the year I read, I read the hotel travel agency. So this is why, yeah, my is hard because I bring up. No, I get it. Yeah, yeah, yeah, yeah, yeah, I'm going to get to talk to a bunch of English finance. Yeah, that'll be cool. Yeah, I love London. Yeah, yeah, really see it here too. Yeah, I was like really excited and admit I was like, oh, it just feels like the first day of year one. Like I wish I got here it's me though I'm coming out. I'm gonna run downstairs to get some more I I'll do 8:30 session and executive ethics and see how it is. I'm going to keep, I'll keep it on the back, it's and see how it is. But, let me start. Is it just one class for this one or two classes today? This one is, but the other one's also true. Yes, I know. Oh, this one, are you, are you a, a viewer or no, I have. You can drop, it's to drop. OK I registered for it yesterday. So it's it can't be everybody, right? It doesn't have, yeah, on paper you could also have and we've only been able to do that for the second part, yeah, because I'm not the entrepreneur you'll be it. Yeah, that one I'm not doing because that's a really good question, yeah, I, I want, but they will be in, uh, for classes in the 6, the 6 classes so I have to figure out better to do another time. I wanna do it actually, but don't know. You know, I'll miss a lot of classes, but I'm doing entrepreneur strategy. I'm sorry, of entrepreneurship. Oh, are you doing it on Saturdays? Like, yeah, yeah, OK, I'm doing it on Fridays. Um, actually, I give you. Thank you for reminding me. Fridays, which time? Oh, you're doing it with another professor, right? the founder of Wandering, you know, Wandering. For the we have the CEO of that company's one Alexandra's it's basically, but the first. So when, when did it start training, uh, so by the end of the semester, uh, so was, yeah, are you doing April was I remember to do the BA 2 MBA 3 months. Which I'm already assigned. I'm already, already selected, but I cannot take the week off, so I'll see what I can maybe do next Sunday, Monday and Tuesday I try to work while we. I'll figure it out. You mean this? doesn't make sense. The economics of either strategic behavior, yeah, people said that that works very nice. Yeah, I'm doing a. Week already? Yeah, next, or next, next week. OK. Yeah. OK. that one is very nice. So yeah, it's like I got yesterday. I was like like performance for April 2025. Uh, which I could where I would, but are you doing that one, corporate innovator. No, no. Napoleon's glances. I'll try to do that one another time. That one, it's very nice to you. Yeah, I'm on a wait list if actually I'll do it. Um, That's the problem. I don't have that much holiday. I do good. Um, so one of the students that's supposed to be in this class, Edwin Delphin, he told me to do the, um, he, he had to travel for work. He emailed you.
+
+SPEAKER 1
+OK, OK, no problem. I'm just, oh, and I didn't, and I didn't respond to, to my email.
+
+SPEAKER 0
+Can, can it work for a full week?
+
+SPEAKER 1
+OK, yeah, probably I haven't seen it. Yeah, OK, OK, yeah, tell him thank you. Tell him, tell him thank you for letting me know, and no worries. Yeah, it's, I look, I know it's, uh, yeah, yeah, yeah, no, thank you for, yeah. I'm just lying. Yeah, no, I got you. I got you.
+
+SPEAKER 0
+I Are you no, you're not in corporate, uh, and development. People said it was good. Um, yeah, I think so. I think that one. I don't have to do anything. Are you, are you doing? Yeah, that one I'm, I'm doing. I'm that's when I do it, yeah, yeah, I remember
+
+SPEAKER 1
+you, yeah, yeah, yeah, I remember, yeah, not that, you're not the only one. Yeah, there was a, that's how we met, yeah, yeah,
+
+SPEAKER 0
+yeah, yeah. How many tricks, so I lost money, but so like how many trades did it. Yeah, yeah, yeah, yeah, so I, I remember, I remember
+
+SPEAKER 1
+you, yeah, I remember the three of you, yeah, yeah, yeah, I told you, yeah, yeah, I remember you, I linked in.
+
+SPEAKER 0
+Yeah there's no paper projects, project you decide.
+
+SPEAKER 1
+No, no, no, you decide. Look, look, I mean, no, no, I mean, OK, cool. No, no, no, I mean, I mean, look, yeah, yeah, no, no, you do, you do your thing do you.
+
+SPEAKER 0
+You have to do your thing.
+
+SPEAKER 1
+No, no, what you just said earlier.
+
+SPEAKER 0
+No, no, it's exactly what is what is the point
+
+SPEAKER 1
+is whatever I told you, yes.
+
+SPEAKER 0
+so we're so used to I understand, I understand, yeah,
+
+SPEAKER 1
+yeah, yeah, but you know I mean this is, yeah, yeah, yeah, yeah, yeah, yeah, because, uh, because she, yeah, it was Kaylin, Kaylin's fault, yeah, yeah, she. She was in my class when she was interviewing for Open AI and um yeah yeah I was kidding yeah yeah she was cool, yeah she's yeah yeah it's the
+
+SPEAKER 0
+question is, is 0 should this not be the bad
+
+SPEAKER 1
+leadership. I think they've missed every, I think they've it's a
+
+SPEAKER 0
+technical thing you think it's a.
+
+SPEAKER 1
+No, I think I, I, I, I think it's as a tool, as a product, I think they missed, they missed, uh, a lot of like bars. I think, uh, so I think that there is, there are many layers to this. One on, on product strategy, I think it is, uh, I think they made a mistake. Uh, I think, uh, Anthropic really went for productivity. They really went in the workplace and maybe the model for like, you know, everyday thing for therapy maybe. Not great, right? Maybe you don't feel like it's your best friend, right? But yeah, and, and I think whoever wins, we spend 8 hours a day in our workplace. Whoever wins the workplace, uh, I think that does have a huge. Uh, also, it's not really like $20 each is quite a bit, right? Like it's not easy to go and have both of them, one for personal, one for work. Like, I think you get to the $20 mark.
+
+SPEAKER 0
+I have a company, yeah, yeah, which is it's just that I separate it. I don't do anything, yeah, same thing, but I, so, so the benefit of, of my setup is that I
+
+SPEAKER 1
+was one of the early users and so at the time you see the evolution, yeah, and so Colombia was
+
+SPEAKER 0
+not ready yet to have like you have it now, but $1000 counted as a $1000 loss so I'm keeping my personal lot. I'm not because you like the cash proceeds and like come back into the of the club. I've heard everything about you.
+
+SPEAKER 1
+I, I know you were in there as the president of the club and everybody. You met with Olivier, to be.
+
+SPEAKER 0
+You're only seeing one. You met with Omar. That's you. So over the last semester now the school's been asking us. I'm saying. And so one of the things, one of the things I advocate on is like the university. No, I wanted to get it. I wanted to get him, but the school just gave it now, but we do have we do have it's a logic you do have. So now they're like, OK, everybody, let's, uh, we talk about other reasons why everybody's sit down.
+
+SPEAKER 1
+A female guest speaker is about to be here. Hey Sam, nice to have you. Thank you for coming.
+
+SPEAKER 5
+Good morning. How's it going?
+
+SPEAKER 1
+OK, let me try to, um, have you see, you know, I don't think you care about, uh sorry.
+
+SPEAKER 0
+OK, um, all right, let's see.
+
+SPEAKER 1
+I'm in, here are the all the students. OK, I'm gonna have to manipulate the camera, uh, so, so anyway, so here we are, um. So, OK, I will move the camera so everybody, if you have questions and everything, so hopefully that will be, uh, fine.
+
+SPEAKER 0
+Uh, you hear me well, right, Sam? Sorry, you hear me well, right?
+
+SPEAKER 5
+Uh, more or less.
+
+SPEAKER 1
+Oh yeah, OK, so I'm gonna pass on the microphone
+
+SPEAKER 0
+later if you have questions, if you do have questions. Uh, so, uh, um, it's really exciting for me to have Sam, uh, here, one of the, it's the contact came from an MBA student actually, uh, and I was
+
+SPEAKER 1
+talking to her and I was like, look, one of the big, uh, big questions that are happening in AI
+
+SPEAKER 0
+now is computer, right? So, uh, it's something people probably have known about before. Uh, but, but now you've seen kind of Claude has
+
+SPEAKER 1
+these big issues where like they need to have as much power as possible and so, uh, and so the info side is, is getting more and more important and I think we know it was kind of lamenting like, oh, you know, it would be great to have a, a guest speaker, uh, that, uh, that knows. He knows about that he's coming from the data center work that can tell us about, about this and she's like, yeah, I know somebody. I know Sam and, uh, and so then, you know, I asked him to, to come and he would kindly, kindly accepted to come.
+
+SPEAKER 0
+Uh, so thank you, Sam, for being here. I think uh uh everybody is ready for you, to hear from you.
+
+SPEAKER 5
+Absolutely. Well, thank you everybody very much for uh for having me on a nice Saturday morning here. I can kind of go in a couple of different directions here. Um, like I can give a little bit of an overview background. We can do a couple of minutes of Q&A. How long do you want me to kind of talk for on background and data centers, the industry, what we're doing, and then some Q&A? What, just so I understand what would be helpful here.
+
+SPEAKER 1
+Uh, up to you. I will let you decide. I think maybe like, you know, 20 minutes, 2020, 25 minutes on, uh, on the background, up to you, you know, uh, and then, and then maybe there'll be, OK, one question we put the curtains on, it's just too
+
+SPEAKER 0
+bright. Yes, of course, this is a simple problem, uh, uh,
+
+SPEAKER 1
+but yes, so, and then maybe, you know, maybe if the students will have questions, I'll try to monitor and stop you if there are questions.
+
+SPEAKER 5
+Yeah, I'm sure there's probably a lot of questions around data centers. Uh, it's a very hot topic right now, so happy to kind of, what I'll do is I'll give a background to myself, background on the company. And then uh we can move into some Q&A as typical that's where kind of the interesting conversation is. So, back to myself, my name is Sam Cedar. I'm the chief growth officer for a company called Giga Energy. We are about 7, approaching 8 years old company. We started in the flare gas Bitcoin flare gas capture Bitcoin mining space about 7 years ago in East Texas. For those of you who don't know what flare gas capture is, uh, in the oil and gas industry, there's those flares that shoot out and kind of burning off excess gas. That gas is actually energy, that heat is energy. And so if you can transform that source of energy into a source of heat rather than energy, you can capture that basically free power. And that free power comes with a big asterisks and asterisk, and that there's a cost to create that power to generate that power, but the concept was there's an arbitrage opportunity. You can actually mine Bitcoin for less than you can process the you mine Bitcoin at a higher return than it would cost you to process the gas, turn into energy. Uh, Crusoe is a company that you probably are familiar with if you're in the data center world, starting the exact same place in East Texas doing sorry guys capture Bitcoin mining. Like anybody in the Bitcoin mining world, uh, transition to the AI world, um, the difference that we took versus many other companies is that we really doubled down and invested heavily into manufacturing. Um, I'll share my screen here and kind of run through. I need a permission to share there if you don't mind presenting it. OK. OK. So, and can you see the screen there?
+
+SPEAKER 1
+OK. I do not.
+
+SPEAKER 0
+Yes, we see it here. We see it on the, the monitor, but not OK. Yes, yes, yes, we're good.
+
+SPEAKER 5
+Perfect. The big old giga logo, can't miss it. Um, cool. So basically what we do is we do prefab modular data centers and so the biggest issue that exists in the industry right now is half of the data centers in the US are delayed right now. Most of them are delayed, actually, all of them are delayed for two reasons, basically. There's either long lead equipment items, in the sense that you can't get transformer, switchboards, substations, e-houses, any of that equipment fast enough, and then the second issue is labor. And so, we took the approach of how do you remove those two issues as risks, and one of it is in-housing everything, and the second of it is To, uh, own the own the whole stack, in the sense that we need to own all of the different manufacturing equipment that goes into it. So, on an AI infrastructure stack, if you look at it here, where it starts is in the power land. That's a piece of land that has access to a lot of power. Uh, when we talk a lot of power, we're not talking, you know, enough to run your, your hair dryer. This is 10s to hundreds of megawatts up to gigawatts per perspective, excuse me, per perspective about 1 megawatt of power. Oh. Per perspective about 1 megawatt of power is about 1200 homes worth of power. It's when we say 10 megawatt site or a 100 megawatt site or, you know, 2 gigawatts of power, which is what's currently in our development portfolio. Um, that's a lot of homes, a lot of power, and the really impressive thing is how dense that power is able to be in a small square, small area. Today I'm going to dispel a few myths. Uh, one of those myths is, uh, we're, we're using all the water. We don't, we're a closed loop system. We actually operate sites that have no running water to them. You fill the site one time and then it's there. Um, we'll dispel myths about noise, um, about it's kind of a pollution. So there's a lot of myths that exist in the industry, and there are data center developers who do use a lot of water and who do cause those issues. Um, we're not one of them, and we can kind of use that. Talk through it. But what Giga owns in the stack here is we do everything up to the rack, and that means the land, the power, the construction, the permitting. It's called EPC or GC work, general contractor work. Um, so, we own the land all the way through providing a turnkey they call RFS, ready for service, data center for a flu a um neo cloud, such as like fluid stack or core weave or lambda, any of those guys to come into, or for hyperscaler such as a Google, Amazon. Microsoft to come into, say a rack ready space, that means you can come with your rack, your your Nvidia rack, your TV rack, your D-rack, whatever it is, and you can plug it in. We'll talk about what that means in a little bit. Three different parts of the business. First is the infrastructure manufacturing arm. So that means we manufacture transformers, switchboards, substations, e-houses, kind of mentioned before. The next is our power origination team. And so power at this scale is difficult to get. And so we have a team that full-time goes around the country looking for what we call stranded power, meaning they're at a substation, there's available large load capacity that we're able to procure, and then we are, we purchased land right next to it. And build at a data center there. And the data center is able to be built in a roughly 8 to 10 months. Industry standard right now is 18 months, so we're the fastest data center developer in the country by a margin of 10 to 15 months, roughly. And the reason for that once again is prefab modular solution, where you remove about 90% of the labor from the field and turn it to the factory. The analogy that we always give is that most data center developers, no offense to them, Build data centers by basically taking a box full of Tesla parts, throwing those parts into the field, and then trying to assemble that Tesla in the field, minimal labor, lack of skilled training, as well as lack of proper tools, resources, quality controls, reliability testing, all that, as opposed to crazy concept, building the Tesla at the manufacturing facility, where we have all that equipment, where we have all that specialized training and knowledge, that's what we do. We build as much equipment at a factory level as we can. Test it and then the key here is commission it. So the term in the industry called commissioning. So when you build something, you don't know if it works or not until you commission it. So we actually commission at the factory level, make sure that it works, and there's level 3, level 4, level 5 commissioning, 3, level 4 commissioning, which means we don't actually have the GPUs in there for kind of safety, um. For reasons that GPS could get damaged in transit, we are able to do what's called load bank testing. So we will, with a load bank simulate the power as well as the cooling at the factory. To ensure that it fully works. The next is the development. So that's our in-house construction team. We actually build everything ourselves. Typically in a data center, there's a huge stack of people that are involved. You site selection, you have legal, you have EPC contractors. Each one of these different groups is the reason why there's all the delays in the US. And so when you put all these every time you want to schedule a meeting between these, it's a few days. Every time somebody's delayed, it delays everybody else. Until you bring everything under one roof, you are not able to be fully responsible, or really fully in control rather, for all the work that's being done. So that's been our approach is just bring everything in-house, as much as you possibly can. For those of you familiar with any of these numbers, there's some of the logos up there that we work with um quite heavily on the left side. On the right side is an AIPod, and we'll talk about what that means here in a minute. We sold about 6.5 gigawatts worth of equipment. We have two big manufacturing facilities in the US. Happy to host anybody here uh for a tour that would ever be interested. The medium voltage pad mount facility in Houston, Texas, a medium voltage pad mount. Most of you probably don't know what that is. It is those big green boxes you see outside of buildings that power the entire building. So it moves power down from a very, very simplified basis. It moves power from the power line to a distribution level in the sense that you can pick it up um for to power a building, uh, you know, if you want, the analogy I give, which is a poor analogy. is if you get a pizza, and they don't, they just deliver you the whole pizza and it's not cut into slices, it's very hard to eat it. Similar concept with transformers and switchboards where power needs to be divided up, brought down to uh different voltages and amperages. That can be used at at whatever you're trying to do for. UL 891 facility is in Long Beach, California. Uh, ULA UL is a listing for a certification. 891 is that listing, and that's for switchboards, low voltage switchboards for data centers specifically. One thing I'll make a comment on here. That's really part of giga ethos is basically, we just have a very simple mindset, identify issues that plague, identify problems and bottlenecks that plague the industry, and then just build around them. So, for example, we were trying to get a transformer 7 years ago, we've been getting transformers. Everybody said it would be 60 weeks, 80 weeks to get a transformer, right, that just makes no sense. It it takes 3 to 4 weeks to make to manufacture a transformer. Why do we have to wait 12 to 14 months? Let's just build them ourselves. And so we said, OK, great, let's go build them ourselves. So we started building them ourselves. Ourselves for ourselves and then everybody else is saying, wait, can we buy Transformers from you, you know, you're gonna be half the lead time or a third of the lead time and all of a sudden that's ballooned into, you know, over $100 million this year worth of equipment we've sold. And so that's just in the past couple of months here. And so the same thing is true with the switchboard facility where we said everybody's complaining about their lead times and switchboards. Vertive is a huge competitor of ours, you might have heard of them in space. They're at 40 to 50 weeks on Transformers. How long does it actually take to manufacture a transformer, sorry, a switchboard. The answer is 4 to 6 weeks. And so, OK, so if we can deliver, we went to the customers, our whole, our our whole customer base, and we said if we can deliver you a switchboard, 6 to 10 weeks, would you purchase it and how much? And they said, absolutely, we buy the whole set, we buy the whole factory out. So great, we'll go build a factory. So we built the factory and sure enough, now it's fully sold out. We're actually expanding it as well. And so that's been the methodology. In our business is ask the market what it wants, and it's simply just build that. Historically, we built a lot of different Bitcoin mining sites. I know I'm kind of being long winded here, so um we can pause for some questions here in a minute. I'll just run through this part of it and then we get into the engineering tech stack as well, for anybody who's curious about it. But when we say sites in operation, we built a lot of Bitcoin mines historically. Uh, that's been shifted over heavily to, uh, data centers. We have about 500 megawatts of land that Giga owns, and we're developing, and then we have about 1.5 gigawatts of land that other groups own that we were brought in simply as a developer for. Excuse me, how it works is our origination. We have an in-house project design team. Uh, it's led by a guy named Onga. He joined us from Google. Google, he was the director of data center infrastructure for the past 5 years. Uh, his job was simply rapid deployment for data centers. Sorry, I lost my voice this morning. And so he, you know, just last year, for example, he built out 100 megawatts in 8 months, which is to the best of our knowledge, the record that anybody's built a data center tier 3, which is meaning a full reliability, full redundant reliability data center, meaning there's no single point of failure within the data center. In a period of 8 months. Manufacturing and procurement, that's all in-house, and then all of the construction and conditioning as well, it's all in-house. I'll pause there for questions uh before I kind of give a little bit more about how this actually works on the ground, uh, and then we can kind of zoom out and talk about industry as a whole.
+
+SPEAKER 0
+Um, how do you decide where to build the data centers?
+
+SPEAKER 5
+Yeah, absolutely. So we have the power origination team. I'll just stop sharing my screen so I can see y'all here a little bit. I'll jump back in. So we have a Power origination team. It looks for a couple different uh characteristics. So one is power price. And so power price at about 25% of the optics of a data center is how much the power costs to use. In California, for example, power prices range from 14 to 40 cents per kilowatt hour. That doesn't make sense. So, you know, we'll, market rates, we gotta start talking some talk about some economics here, but market rate for all-in price, when I say all-in price, that means there's the Because you're not even further. There's two ways you can price the data center. There's called triple net as well as modified gross. For those of you show of hands, who's with the term triple net versus modified gross. OK, cool. Um, and so, basically modified gross means that you are, uh, including some of those, uh, pastor rates that come there. You're talking about property tax, you're talking about, um, different, uh, utilities that are on site, operational costs to actually have people on the site vers a triple net lease. Only includes the, it doesn't include any of those um kind of fixed costs that are associated with running the facility. The two biggest fixed costs that exist is one is the property taxes, two is the operational cost, meaning all the people you actually need to have on site. So, when you price out a lease, there's two different ways to do it. One is triple net, which will be a lower number, but whoever comes in as the tenant is responsible for carrying the cost, basically all the costs of the site. A modified gross lease means the landlord, us, is responsible for carrying all those costs. And we'll, so you, you negotiate in two different ways on a modified gross versus triple that. But we're talking modified gross numbers, modified gross to remind us all is the all-inclusive number uh with an asterisk, uh, in that it's energy is a pass-through. So every other cost is more or less fixed. Sure it can change a little bit depending on what the site is, but the true variable cost is power usage. So when you price out a data center lease, you'll have it be base plus E. is the terminology for it, E being electricity or energy. And so, uh, you'll say base plus E, that all-in number, a lot of people are right now the industry is about $200 per kilowatt month. And so the way we price it out is over the over it's a time bound. So there's kilowatt or I guess one, who knows the difference between a kilowatt hour and just a kilowatt in terms of how you, how you rate everything. OK, so a kilowatt and ask me questions, there's no such as a dumb question. So kilowatt hour is a unit of measure. It is a single, think about it like gas. A kilowatt hour is how many gallons of gas you physically purchased. So a kilowatt hour is a single gallon of gas. A kilowatt, when we're talking about kilowatt month, kilowatt is a unit of, uh, think about how best analogy would be how big that gas pipe is when you're trying to fill your car, how many gallons per minute you can get out of there. That's your kilowatts. So, on a site, and let's talk about megawatts cause in kilowatts it gets confusing cause the numbers get big. On a 10 megawatt site, it means at any given moment, I can pull 10 megawatts of power. A megawatt hour is a single measurable unit of power, that's how the utility company charges. So, the variable cost there, that E number, it's how many megawatt hours per month I actually purchase. So, just because the site's 10 megawatts, doesn't mean I'm going to use 10 megawatts constantly and every, every time. To get the total number of megawatt kilowatt month or a megawatt month, it's how many hours in the month you're actually gonna be using power or have the ability to use power. Gets kind of confusing, we can, I can break it down and I'm happy to kind of go offline and talk people through how it works on a model basis. Um, I see the question there, that is, uh, when I'll just finish this thought in terms of going back to power price and and getting back to the original question about how you choose sites is. In order to hit that $200 all in, if a power price, like most of our sites are about 50 cents per kilowatt hour, or about $50 per megawatt hour, that means that you have 5 cents power, which is very cheap power. That means that of your $200 that you're trying to target, 50 of those dollars just the power pass through. That means I only get $150. If the power price there that I can really charge could be in the market. If the power price is double that, which is even less than it is here in in San Francisco where I'm at, then all of a sudden instead of 10 instead of $50 per megawatt hour, and now be $100 per megawatt hour, which means I can only really charge $100. In as my as my rental fee, and that becomes really, really tight margins. And so power price is the first thing that's most important, and then the ability to access power. So if I find a site, there's only so much load that can exist at any substation. So the first thing you need is power. Second thing you need is a power price to be to to work. The third part is you need to land near it, and after that, you're then you get into the really details of civil work, which is, are you out of a flood plain? Are you in an area where you're permitted to build? Um, and so on. I'll pause there. Does that help answer that question? I know I saw another hand go up. Yeah, yes, OK, quite a few hands, right.
+
+SPEAKER 1
+I will let you go. I'll Steven, go ahead, and I will move like this. I'm still trying to understand your business model.
+
+SPEAKER 0
+So you're, you're, are you essentially like an OEM like manufacturer, but you're not a GC. So there are other players that are kind of building this, but they're not in the market. For example, there's companies like Crowncore that's building the actual buildings, but not necessarily like the transformers. What I, I'm, I'm just trying to understand sort of like in the landscape, what exactly are you and what are you sourcing to like other vendors or partners.
+
+SPEAKER 5
+Yeah, absolutely fantastic question. It gets super confusing cause the honest answer is we kind of do everything. Uh, and the reason for that is that in order to be able to control our destiny, we need to be reliant on ourselves. The reason that half the citizens in the US are delayed right now is exactly the reason you just said. There's a lot of players who do a lot of different things. Their schedules don't line up. They're not incentivized for their schedules to line up. They've got projects all over the place. They just want to get the cash out and, and do what they do, um, with the bare minimum they need to do in order to be able to get their paycheck. So, the reason that we've brought everything in-house is that we are an OEM manufacturer. Absolutely, 6.5 gigawatts is a lot of equipment manufactured. We have a full, we are really two massive companies in one, in the sense that we have a full manufacturing arm that operates completely independently. And then we also have a full development arm, data center development arm that does land power, the IP and
+
+SPEAKER 0
+background. I do building materials and I also, so I do M&A for a building materials manufacturing company. Pryor was an electronic components company. So this industry that you're playing is of an era that we're trying to go into.
+
+SPEAKER 5
+I didn't hear the last sentence. The industry, the industry that we're in the industry that
+
+SPEAKER 0
+you guys are playing is a big strategic focus for us to get into for the right to play. So we're building up a lot of areas. Sorry, so this is not fascinating. This is like right in, yeah, yeah. And so I mean the key, the key is, and
+
+SPEAKER 5
+the reason it gets confusing is that we have multiple companies that are a customer of ours and a competitor of ours, and it gets very confusing. Uh, and that a lot of companies are reliant on us for their long lead equipment items. Yesterday I got an email at 11:00 p.m. last night from a competitor of ours saying we are in, we are so underwater in, in like, so everybody gets delayed if they don't get online to the tunes of millions of dollars a day if your data center is delayed. And so the whole concept of competitor goes away pretty quickly and it's costing you a lot of money. We've got no issue selling the equipment. There's plenty of demand flow. And so we got a, you know, email late last night that said, you know, we're underwater, we're direct competitors. Here's a list of all the stuff I need. Here's the current lead times, and they were ridiculous. They're like 80 week lead times on a transformer. I can literally build you one of those in 6 days in the factory we've got in Houston. And so we're like, yeah, sure, you know, we got your back, no problem at all. We brought the lead time down from 80 weeks to like 24 weeks for them. Um, and we're able to save them, you know, tens of millions of dollars, but, you know, we also made a lot of money there. I didn't, you know, I didn't give them their friends and family discount, a small group of people here, but at the same time they're still saving a lot of money, and, uh, so we operate heavily of. Competitor and friend of almost everybody in the industry, and that's because our business is really two businesses in one. The the secret sauce for us though, is that two businesses in one, where I get first dibs on my entire manufacturing line. When I'm developing a site, I, I know I've got that material lock. Everybody else thinks they do, and they do, candidly, but I really do, and that's why I can commit to these really long. Sorry, really short, uh, build timelines, because I have 100% confidence that I will get the equipment when I'm promised the equipment, because it's my own guys. Guys being a gender inclusive term.
+
+SPEAKER 0
+Oh, thank you. OK, uh, we'll keep going.
+
+SPEAKER 1
+OK. You, you go, and then we'll keep on going this way, sorry, I mean, over there. You, you get your time, right, as someone who leads,
+
+SPEAKER 0
+uh, operations and growth, what's the first thing that breaks when you're trying to scale this quickly?
+
+SPEAKER 5
+Yeah, so right now, so hiring is the biggest thing. So about A year and a half ago we said um we need to hire a lot of people, so we brought in one recruiter and then we realized we had about 80 open roles at the time and the way that we were hiring was uh going having you ever wanted to hire going on LinkedIn and being like, oh this person seemed interesting, um, and that doesn't scale. And so we brought in a recruiter and we said, oh this is actually really helpful, great, crazy concept recruiters can recruit. And uh so we said, OK, let's get a 2nd 1, 3rd 1, 4th 1, now we're up to 4, we just hired 3 more so and so basically we're hiring about 4 people per week right now and we're trying to scale it to be about 10 people per week. And so it really, uh, but with that becomes uh It's hard, right? I have no idea. I walk into the office every week. I'm like, are you interviewing? Do you work here? Like, what's the deal? And so, uh, you, you it becomes really hard to get everybody trained and scaled up in that way, and the biggest bottleneck for us as people, uh, it's a, it's a matter of that. I have probably about 20 unanswered emails by the time I leave every couple calls, um, and these are all opportunities, like they're inbound opportunities saying, hey, I need 10 megawatts, hey, I need 100 megawatts, hey, I want to buy X amount of transformers, switchboards, substations, whatever it is. So the biggest issue is scaling right now is doing it properly from a personnel standpoint, and then on the flip side of it, doing it properly from a customer support perspective. So, you know, we have a whole customer support organization, they fly around the country and fly around the world making sure customers are taken care of, but as you scale, you can scale nonlinear with people. In the sense that one person can can support many projects, you can't scale that nonlinear with support to a certain extent in the white glove service they're trying to offer. So, I don't know if that exact answer to your question, but it all comes down to people is my answer right now. Thank you. All right, over there.
+
+SPEAKER 0
+Good. OK, we can come back.
+
+SPEAKER 3
+My questions on um like capacity and demand.
+
+SPEAKER 0
+So if you are you able to increase capacity of existing data centers, or do they max out and then you have to build new ones? And if you have to keep building new ones, how quickly is that happening? Is it like 1 a year, 5 a year? What does that like growth look like? Yeah, great question how it works, so.
+
+SPEAKER 5
+Most sites, uh, not most, a lot of sites will have expansion opportunities. And when we sit when we talk about expansion is not land, it's power. It's relatively easy. People are getting smarter is the wrong word for it, but kind of landowners in the middle of nowhere are getting kind of catching on to the game when we, uh, you know, go out there and try to buy huge pieces of land in the middle of nowhere, like, OK, I, I, I get a feeling what you're doing here, you know, a million dollars an acre, we're like, whoa, whoa, whoa, buddy, it was like $1,000,000 last week, like what's the deal? Um, and so. People are catching on to that. So land didn't used to be as much of an issue as it as it is today, but the issue that has always remained a problem. And so there's a site, for example, we're building out right now, it's a 24 megawatt site outside of Houston. Uh, it's got a 74 megawatt expansion. This gets a lot into utility dynamics. There was a change that was made on Texas grid earlier this year. It's called the batch study, uh, for anybody who's a who's a power nerd in here. Basically, any power, uh, load, so it's not a load request. So you put in a load request to the utility, it has to work its way through a bunch of studies to determine. A, if they can give you that load, that load being a certain amount of energy at a site, um, uh, A, if they can give you that load, or B, um, what the cost will be to upgrade the infrastructure. So, the infrastructure upgrade cost is often beared by the landlord. So, we will pay millions of dollars in infrastructure upgrades to utilities. Another myth that exists. Data center world is that we're, you know, ruining all the infrastructure in in the United States from uh uh by using up all the power and sharing all the equipment. It's actually the opposite. We're actually paying out of pocket for all those upgrades and like a lot of these rural communities that we build data centers in because they have, you know, a shuttered a coal plant or shuttered a large energy source. We'll take that over, we'll use all that power, but we also pay for insane upgrades to the internet, to the tunes of millions of dollars of high-speed fiber to an area, had very limited internet before, and that's shared with the whole area as it's it's, it's not owned by us. We're just paying for the upgrade. Same thing with power, you know, well, every time we upgrade infrastructure, we overbuild such that the whole community gets upgraded in our infrastructure, um. I actually forget your original question as I'm kind of going on my tangent here.
+
+SPEAKER 0
+What was it? Like are you building? How quickly are you? Oh, expansion, yeah, expansions, yeah, yeah, yeah.
+
+SPEAKER 5
+So yeah, so the answer to expansion is yes and no. Some sites have expansion, some clearly don't. It's always, it's always over a period of time. Um, we build, we build in roughly if you ask, if you put me against the wall and said how, how fast can you build me a data center, I'd say 6 months. But we say in the industry 8 to 10 months, and the second we get an expansion, I go out to market and sell that. One important thing to understand is how the industry works. So there's 4 pieces of Naked Data Center. There's the land and the power, there's the uh tenant who's actually going to be paying for it. There's the project financing, um, who's gonna pay for it, and then there's the developer. So those 4 parts of it. We are, we have a project financing group, we are the developer, we own the land and the power, we need to bring, I need to bring the tenant. And that's really what I spend most of my time doing, talking to all the neo clouds and hyperscalers about bringing that tenant. I don't build a site. I, I'll, I'll do a lot of permitting work. I'll do dirt work, we'll get the site leveled and everything. Maybe we'll do the work to kind of get the substation in so that there's a site's ready for power, but I won't break ground until I have a tenant sign. And the reason for that is, it's roughly, uh, we charge the industry about $11 million per megawatt to be able to build it out. So on a, on a 100 megawatt site, we're talking about a $1.1 billion buildout cost. That's not something we just like, I build it and see if somebody comes. It's not Field of Dreams out here unfortunately. And so, uh, basically what we need to do is sign the customer, we get a prepayment from that customer, which is the equity part. Uh, is this a finance class, or real estate class? Is this, I mean, we can kind of get into the financial.
+
+SPEAKER 1
+It's a GI for business class, so you know, so it's, it's as broad as you want it to be in some sense.
+
+SPEAKER 5
+OK, who knows the term LTC. the cost, yeah, bingo, 5 stars, um, and 5 points, bonus points, where you go. And so there you go, nicely done. So LTC super important thing in the industry. So LTC for those of you who aren't familiar, basically means, um, it's loan to cost. So it's on a very simplified basis. It's how much if I'm gonna ask you for a $100 million loan, how much am I going to put up as equity on that loan, uh, in order to be able to unlock the, the loan amount. And the, the key here is it, it. The lower risk a loan is for the bank, the more like the, the lower the number you'll need to put up as equity. So, in the data center industry, I want to put up, I want to have as high a loan costs as I can, in the sense that I want like a 95.5, or if I want $100 million. I put out $5 million the bank gives me $95 million. Then I'm gonna be able to be very capital efficient in that moment. And so, um, depending on who the customer is, their investment grade, also known as IG, and my loan to cost is a lot lower, um, in the my loan to cost, meaning that the amount that I need to put in is a lot lower, which is great. And so that's what I, uh, that's what I really care about. So basically you get the land, you get the power, you get the, um, for the developer. I get the customer, I get the product financing, and then I had to, then I go ahead and build it out. So that whole period though, we're able to do it in about 8 months to get back to your direct question.
+
+SPEAKER 1
+Alright. Kevin, and let's keep on going.
+
+SPEAKER 0
+There's a lot of capex going into data centers right now, but you can make the argument that it's not sustainable from free cash flow perspective. When do you anticipate it starting to plateau, and how does that inform your business model?
+
+SPEAKER 5
+Yeah, so with half the data centers, we're already at more demand than supplying data centers. Half the data centers are delayed right now. There will be a lot of corrections with developers going belly up who never built a data center before, due to the industry, just kind of the get rich quick folks, um, who are way over their skis and have overpromised underdelivered. So there's one kind of pool of people who will be in that. They're actually good for our business, um, because we're going to be able to buy projects for cents on the dollar. Uh, speaking very candidly and directly in open business terms is, um, there's, there's kind of called the second owner or third owner concept in the real estate world, which is typically the first developer and kind of a new project, a new world will, um, kind of not do it right, but they'll put a lot of capex into the project. We'll be able to basically purchase that capex at a below market rate. But the kind of overarching answer to your question is on an inflation inflation adjusted basis, we're in the largest single spending event in human history since World War II. World War II is about $4 trillion inflation adjusted that was spent on just building out equipment and kind of on the world, or the estimates are we're going to spend about $8 trillion over the next 10 years on data centers. So, I believe even no matter what we see in the world so far, we're, we're just scratching the surface for what is needed. To be able to build everything out. And the question that I always go back to and people kind of seem dubious about this, like, is this a bubble, is this gonna pop? We are for sure in a bubble, but there's a bigger bubble that we haven't touched yet. So, that's the the way that we see it, and the backbone of that is, look around, every single person in this room has a computer, every single person in the Wi Fi, every single person has a phone. You know, 3 months ago, 8 sleep mattresses got stuck in the upright position because an AWS data center went out. People could literally couldn't go to sleep because the data center went down. So if you think about our reliance today on data centers versus how much more reliant we are getting every day by day versus the rate data centers are coming online, we are way outmatched. So, that's my belief on kind of the outlook on uh on what additional capex needs to go into the industry. Tanya.
+
+SPEAKER 0
+So I think skipping the power grid queue obviously helps you build faster, which is a competitive advantage, but how do you plan to power this massive, you know, giant size AI hub of the future using just localized flared gas? Like how do you see that in terms of a limitation on the business?
+
+SPEAKER 5
+Yeah, so let me take a big step back here in clarification. We don't do anything flare gas today. So, if you Google Giga, you'll see a lot of flare gas stuff. Uh, we hired a marketing group recently who's going to clean up the old internet, um, to kind of, I, you know, somebody prepared for an interview, they, they come in, the first thing they start talking about flare gas. I'm like, OK, clearly you giggle, you googled the company, fortunately not what we do anymore, nor have we done it for like 4 years. And so, uh, everything we do today is on grid, uh, and so there's something called behind the meter. And so behind the meter basically means you're creating your own power grid, which is natural gas. You hear a lot of these people, a lot of people talk about there's a shortage of natural gas generators and turbines. All those people are doing what's called behind the meter projects, where they're basically going and building a big data center off of a pipeline of natural gas. We don't do that today. Maybe we'll do it in the future, but everything we do is on grid, meaning we're, we are purchasing power from the local utilities, um, or directly transmission level power. And then using that to power the sites. So I guess the answer to your question is we scale with with how the national power grid does, not with our own equipment or like natural gas or like behind the meter, folks are done.
+
+SPEAKER 1
+All right, yeah, go ahead, we'll come back afterwards.
+
+SPEAKER 0
+The question is around how you use AI for predictive maintenance of the equipment, and then if you can just explain, I'm curious about that. And then how do you partner with the utility companies? Are you keeping that data to yourself? Do you share it with them in a way where they can also update their equipment? Curious about that.
+
+SPEAKER 5
+Yeah, I, I didn't hear the first question. I heard the second part of it, but the first one if possible to repeat.
+
+SPEAKER 0
+Are are you using AI for predictive maintenance on the equipment, the turbines, the transformers, all that.
+
+SPEAKER 5
+Yeah, it's a great question. Um, so, we, there's pretty strict maintenance schedules that we follow. So we have what's called a tier 3 and +1 redundant data centers, which effectively means, uh, and this is all customer requirement. On a 100 megawatt site, we have about 100 megawatts of generators that are just sitting there idle. They're not doing, they're simply just sitting there in the event that a data center goes down, they'll be able to pick it up. So our SLA, who's familiar with SLA and who knows what SLA is? SLA is a service level agreement. That is what we are committing to in the contract. To match the terms. So the the most important part, there's SLAs in terms of build timeline, like the penalties we're talking about before for, we say it'll be built by December 31st, and it's January 1st instead, you gotta pay, you know, a million dollars a day or whatever. It's really steep fines, so that's the SLA on the build timeline. The SLA on operations is downtime. So we're allowed to be down for between 90 minutes to 8 hours per year cumulatively. So it's a very, very little downtime, or we start getting fined heavily, uh, sometimes in the form of rent credits or whatnot. But we really care about being online, and, uh, our customer really cares about being online so that your chat GPT is able to help you do your homework, which nobody does here right now. Um, and so, the, uh, the answer to that though, is because of that, we have very strict maintenance schedules. So, AI is great and predictive and, and all that stuff, but at our scale, um, you know, we just need somebody who goes out there and checks every day the oil levels levels of pressurization levels is always walking around because the downside risk of us going down will cost us significantly more than the labor that I have on site going through making sure and doing preventative maintenance and all the different equipment. Um, that was the first question. And the second question is on the utility side, uh, There's not many data on utilities, so to speak. Uh, they're very from a national security perspective, there's no publicly available data sets produced by utilities really. Um, as you can imagine, it's a security threat if it's public information where all of our power is consolidated and what power runs, what, you know, military bases and stuff. So the US government does a very good job at keeping a lot of that tight lipped and All these um locations that control power of the command centers are some of the most highly secured places you've you've seen and been to, and, uh, and a lot of them are classified even where they are. So what we do is we uh have hired, we, it goes back to hiring. So we've hired a lot of kind of 2030 year directors from a lot of utilities around the country, have a little bit of tribal knowledge and they're able, able to help direct us on our strategy to secure more power.
+
+SPEAKER 1
+But you've been waiting for a long time.
+
+SPEAKER 3
+Yeah, so I work in the same industry and buy all the equipments you listed here.
+
+SPEAKER 0
+Just curious, uh, about your solution for high voltage. Are you doing only transformers or doing substation on scale, and what voltage class are you doing for high voltage transformers? Oh, we're getting, we're getting.
+
+SPEAKER 5
+Up there, um, so we'll do like 138 KV is probably where we're kind of the highest we're seeing right now on a high voltage side of things. We do, um, we do the high voltage transformers. So basically substation transformers for private subs, um, you can fully nerd out and I can introduce you to the team over there that does data center sales as well if you're looking for it. But you know, we're able to get. Down to like 8 to 9 months lead time versus a lot of people are like 2 to 3 years of lead time on high voltage subs. Just so everybody knows what we're talking about right now is think about it, the way the power comes in, you see those big overhead lines, those lines, the high voltage lines need to drop down to a distribution voltage. And so that's what the substation is doing there, and there's a high voltage transform substation transformer. That's what we manufacture and that's one of the longest lead equipment items in the space because utility will say, hey, yeah, I got, I've got 50 megawatts in this transmission line, but there's nowhere for you to pull it off. Think about it. Think about a high voltage transmission line is like a highway, and there's no off-ramp. So like, yeah, you you you, I got room on the highway for you and I'm happy to to give you some space, but There's no, there's nowhere for you to pull off and slow down to go to McDonald's on the corner to buy a burger. And so what we do is we will build those substations, transformers, so we'll be able to say, no problem, we can manufacture that equipment for you, and um and that's how we're able to access a lot of power.
+
+SPEAKER 0
+What are you doing for the higher voltage class transformers like 230 KB 345 KB?
+
+SPEAKER 5
+Yeah, we started, we started touching the 345. We haven't gone above 345. We've done like, we just did like a 200 NBA 138 KB one, but I can send you a full spec sheet if you're interested.
+
+SPEAKER 1
+Here we go.
+
+SPEAKER 0
+Yeah.
+
+SPEAKER 5
+Uh, yeah, I'll say this, if, if some, uh, equipment sales come from this class, this is like the best ROI ever.
+
+SPEAKER 1
+Daria, I have a quick, actually a quick two questions.
+
+SPEAKER 0
+One is, uh, so it doesn't sound like you're concerned about the limitation of the grid that US has to offer because I'm an investment and like our biggest, uh, sort of concern is that where the growth is coming from, and it just sounds like you are not concerned with. How much electricity you can get from the grid because I know US infrastructure is really old, right? So you guys are updating, you know, parts of it, but like there's only so much you can go with the update. So is there like a concern in your area or is there, you know, none whatsoever? Yeah, so I'll I'll say this, and some of you
+
+SPEAKER 5
+might just see there's a deal that came out yesterday. It was like $421 million for like a 1.5 gigawatt expansion. So, you know, uh, and that was a core scientific site everybody can look up. So the answer is, yes, it is getting harder to buy power. When we were buying sites, you know, we used to buy and sell Bitcoin sites, um, up to like two years ago, we'd be buying them for, you know, 50 $50,000 a megawatt, selling them for $48,080,000 to $500,000 fully built out operational site. Now, we're looking to just buy just a piece of dirt for like $500,000 a megawatt. So, like prices have gone up about 10x the past couple of years, cause people are getting smart. So there is a power crunch. That's happening. Um, there is a power crunch is happening, and it is a concern of mine, to be able to access it. There's more power coming online. Uh, my belief is a lot of projects are going to go belly up. We started to see that, and a lot of those, a lot of people were able to secure gigawatts worth of power early on, and that they are like, I got this, I got this. A lot of those projects are really struggling, so there's going to be a correction. It's not going to be soon, in 18 to 24 months maybe if you, if you really put me on the spot, where some of these big projects are basically going to say we, we can't do what we want to do, and they're going to be hit with what's called minimum billing. So in the, in the electrical world, you have a minimum billing, which means that the utility grants you power a certain day you have to start paying a minimum amount of that total they they gave to you, but on a gigawatt scale, it's going to be, you know, tens of millions of dollars per day. That you're required to pay or you have to give up the site. Once you give up the site, and all of a sudden all that power goes back to the pool, and then it can be reallocated. And so, my belief is you're gonna have a lot of behind the meter projects come on, come online. You're gonna have a lot of uh small modular reactors come online, you're gonna have a lot of power returned to the grid and grid infrastructures come online, new power generation come online, and so this won't be as big of an issue as it is today in the future, to a certain extent. But at the same time, other countries are passing us left, right, and center. I spent a lot of time in Asia. I've got a full team of about 50-70 people, um, at 22 uh 2 offices over there. Every time I visit, I'm going next week actually, uh. They're they're doing 1000 KV lines overhead. I mean, in the US we're like just as we just talked about before on high voltage side, we're talking still like 138, 345 KV and that's the thing about when I say KV that's how many think about the highway, how big the highway is. So 138 KV 345 kV, that's thousands of kilovolts that go through the power line. In in China, they're doing already like twice as big power lines as we're doing, and they're putting up left, right, and center, and they're building power plants online. And the whole thing about AI it's pure power race. Whoever has more power will win. And so the US is starting to get smart about it, but we are fully behind other countries. Um, uh, when it comes to the amount of power generation we can have.
+
+SPEAKER 1
+Cool. All right, go ahead.
+
+SPEAKER 0
+Are you encountering any challenges at the entitlement level to get the permits you need to build your data centers?
+
+SPEAKER 5
+Once again, more and more, uh, you know, we got a lot of, uh, Facebook groups forming in different places that we're building, um, you know, Stop Data Center in X City, uh, and I think that comes down to what I kind of talked about earlier. There's a lot of myths that exist in in data center development, a lot of bad, uh, people in the data center world, um, who develop quick and dirty and cheap. Uh, and with that, there's a lot of people who use a lot of water. It just, you know, it's the most efficient way to cool a data center is by using raw water, hands down, right? If you take a river and run it right through, you can. Um, I'll zoom out and we'll get engineering here for a second. It's called PUE power utilization efficiency and their effectiveness, I forgot which one it is. But basically, power utilization efficiency or effectiveness, effectively that what that is, is how much power that comes into the site you can actually use for compute. What that is, what that amount is, is the amount you can charge, and this becomes very important to understand why all these myths, why all this backlash in the data center world exists, and it's because this term PUE. On a, we operate at what's called a 1.4 PUE and that's the peak that you get to. So, what does that mean? On a 140 megawatt site. I can only sell 100 megawatts worth of compute to a customer, and the reason for that is that other 40 megawatts is going to be used for coolant. 39.5 will be used for cooling, 0.5 will be used for like lights and stuff and random random, but basically that's ancillary systems. Nobody's on site. Almost all of that is going to be cooling. If I use raw water, my PUE, so for how the math works on it, I take my total gross megawatts, 140 megawatts. I'm gonna divide that by 1.4. That gets 100 megawatts. That means I am able to sell 100 megawatts. If that 1.4 PUE comes down to 1.3. Then all of a sudden, I'm able now to sell whatever that delta is 104 megawatts instead of 100 megawatts. So greedy developers are saying, I'm going to trade water usage for cooling, and therefore I can sell more megawatts. And that is the reason that a lot of data center projects are getting a really lot of bad publicity. We have taken the approach of, we use what's called the closed loop system. So, I'm more, I am less efficient, but I am not requiring, I'm not required of any water. I do a one-time fill on my project, it's no different than the car you drive, right? You have a radiator in the front of it, circulates glycol uh coolant through it, and it removes power from your engine, sends it out um through fans. Same way our data centers work on a much bigger level, obviously, but the same way that the same concept for how that works. So, I'm not, uh, so the whole concept of PUE is why the industry has a lot of backlash. So getting back to your question on entitlements, uh, we are, we have a lot of questions about water. And so once we get past the water question, then we're able to get most things permitted, but we, we, we walk into a very Uh, tough energy room. A lot of times we have these permitting meetings with local municipalities, and they're they come at us real fast saying, how much water are you using? You know, what's your noise level? Our noise level is 70 decibels at that property line, 85 decibels at 1 m. You know, that's, that's quieter than walking down the street. It's not allowed at all. Um, and so we, we, we, once we get past that point where people understand our solution, um, has taken the approach of, uh, lose some upside, um, to be able to, to work within the confines of a community and not affecting the environment, then we're able to get the entitlements.
+
+SPEAKER 0
+But wouldn't that give you like a competitive advantage because that way you can go to different places where the people who rely on water cannot go or, you know, I guess you can go closer to communities than versus somebody who is not doing that, um, right? So, does it give you like a A better strategy
+
+SPEAKER 5
+is a is an incredible competitive advantage for us once we have people understand that advantage. So the hardest part is what people, everybody's really quickly jumping, really good at jumping to conclusions and assumptions. And so for us, the hardest part is getting in the room to explain that. Once we're in the room and we explain it, then it's smooth sailing from there.
+
+SPEAKER 3
+Hey, Sam, um, I run one of the largest Bitcoin lending platforms. So if you ever want to, uh, borrow against your Bitcoin, please contact me.
+
+SPEAKER 0
+Actually I, I heard Bitcoin and I heard borrow, but
+
+SPEAKER 5
+I didn't hear the rest of it, so we support
+
+SPEAKER 3
+Bitcoin, but anyways, that's one of my. So my question is, uh, we purchased some Ovidia H 200, uh, uh, last year, and we, uh, placed them in the tier 3 data center, uh, near Ovidia in in Santa Clara, um, and our machine generates around approximately 20% annual return, while the data center costs us around 70% of the annual cost, uh, which significantly compressed our margin. So now we're looking for sell our machine. Uh, so I think the broader issue is, uh, is the cost of pass-through. So the costs are coming from a media to uh data center and then electricity and to the end uh and to the model like cloud of open AI and then to the end user. So I think, uh, as you mentioned, China is doing much at much larger scale than United States. So what do you think if you, uh, if you guys want to remain a competitive advantage and, uh, win the AI race, uh, on the supply chain level, who should bear the cost? Is the data center or electricity? Providers.
+
+SPEAKER 5
+Good question. Um, it's a multi-trillion dollar question for who should bear all the costs of this stuff. Uh, uh, I don't necessarily have a good answer for you. And just to make sure I understand the question, you're basically saying, It's very expensive to run compute, um, and that costs, you know, folks like me should make less money, uh, to, to be able to, you know, let others have more compute, uh, in an indirect way.
+
+SPEAKER 3
+Uh, I think the cost at the, let's say we, we are, we own the GPU, right? So as the GPU owner cost is really high for us and the high, high because of the high cost from the data center and then we are resolved to the high cost to the end users.
+
+SPEAKER 5
+Totally understood. So there's a 30% inflation on costs due to requirements that shouldn't exist. So when I talk about n + 1 redundancy, so we have. I don't know, on a site will have maybe $100 million worth of generators that sit completely idle, in the event that once a year there's a little bit of a brownout. Or a power outage. That cost, in my opinion, and the industry is moving this way, it's like a public information like TPU architecture from Google has basically uh removed the need for for generators um because they have batteries within the TPU. And so TPU is a Google product, a competitor to Nvidia. And so, uh, once the costs come down and people understand that, you know, I can build for 30% less if I don't have the need to be online. If I can be up a 98% uptime versus 99.9999% uptime, and all of a sudden my costs come down 30%. So what really, how, how worth it really is it for you to be online, uh, or how worth it is? What's the value for you to be online all the time, which is down for 24 hours a year. And so I think once the industry comes around to that concept where We reduce the redundancy requirements and the uptime requirements on data centers, then your costs will come down drastically. But right now, the reason the costs are so high is that we are overbuilding all these crazy redundancies to be able to make sure the data center never goes down. Certain types of compute absolutely need that, right? Talking about military, talking about defense, you're talking about hospitals, use AI for surgeries, you're talking about banking, all that stuff absolutely needs that 99.99% uptime and can never go down. I don't know what your compute use is, but if your compute use can be down for 12 hours a year, then, and if I tell you 30% off if you're down for 12 hours a year, you'd probably say yes, I don't know what your use case is.
+
+SPEAKER 0
+Sam, there's a lot of that answer your question. Yes, thank you. Yeah, Sam. There's a lot of talk of companies wanting to build data centers on, on the moon or, you know, underwater. Is this, are those use cases actually economically viable, or is this just, you know, a form of click bait?
+
+SPEAKER 5
+I get asked this like all the time, it's so funny, so. Uh, what's really funny is for April Fools' Day, we actually did a LinkedIn posts, they're like AI generated data center on Mars, and uh we got like a bunch of emails, people were like, I'd like to invest in
+
+SPEAKER 0
+that.
+
+SPEAKER 5
+This is like it's a terrible idea. It's and it's April 1st. Like, let's put some math together. Uh, but the answer is the math of it checks out. Problem is maintenance on the moon is very difficult. Maintenance in space is very difficult. Once data centers reached the point where they're truly self-reliable. And it can run in West Texas, in the heat, in the different conditions for on its own for a year without a single person touching it and send it to space. Right now, it is so unbelievably far away from that, that I just have no idea how you'd have any maintenance of any sort with data center in space. All the math is great. Like the science of it checks out. It's just maintenance.
+
+SPEAKER 0
+And same goes for data centers being built underwater.
+
+SPEAKER 5
+Uh, yeah, so I, I have a big background in marine, uh, in maritime, uh, in maritime defense specifically, and, uh, saltwater kills every possible thing that you could ever imagine. And, uh, when you use saltwater, like there's a lot of data centers by the ocean, or kind of on the water, like, oh, let's use the ocean to help cool this thing. Aside from the environmental aspects of it. It will kill your data center. Like, it doesn't matter how good your stainless steel pipes are, like, eventually they'll rust. Um, and, uh, and that's just an issue when you have so much capex going to a project, you know, a lot of the, the water, the, the GP is actually like clean the water. The water is like cleaner when it goes in then when it comes out, just from the, the processing and heat and all that kind of stuff. And so, Underwater is great, but it needs to be on a non-direct cooling basis, and it just, like, you know, you, you're putting Hundreds of millions of dollars worth of equipment underwater and hoping they don't have a leak, which will destroy hundreds of millions of equipment. So like your risk profile goes up, insurance is insane. I'm trying to get those things insured because we looked at one at one point. And so, yeah, once again, the math, it goes back to this, the math, absolutely math. So we talked about PUE before, your PUE would be insanely low if you had an underwater data center, but your insurance costs and risks and maintenance and all that stuff would go through the roof and become big risks.
+
+SPEAKER 0
+That's awesome.
+
+SPEAKER 1
+I feel like you've covered everything that you're planning to cover anyway, with the questions.
+
+SPEAKER 5
+Yeah, it's more fun to be interact, so hopefully that was valuable, valuable for people. Oh, that was awesome. I can't hear anybody anymore. I need the clapping.
+
+SPEAKER 1
+Thank you, sir, thank you so much, Sammy. So I know it's early, so I hope you get to enjoy the rest of your Saturday, you know, the students bear with me.
+
+SPEAKER 5
+Thanks so much for the time, everybody. Have a great one.
+
+SPEAKER 0
+Bye bye. Oh that's. All right, how about, uh, I have a suggestion. How about we go for lunch now and come back
+
+SPEAKER 1
+5 minutes earlier, OK, this way we beat the crowd.
+
+SPEAKER 0
+So 12:25, we're back, OK? it Oh yeah, yeah.
+
+SPEAKER 1
+Yeah, you can contact them. Yes, I can send you the email.
+
+SPEAKER 0
+Yeah, yeah, yeah.
+
+SPEAKER 1
+I will send it. I can send I will give you the contact. I send the contact to everybody.
+
+SPEAKER 0
+I mean, I didn't ask. Uh, so, yeah, yeah, he was not a Colombian, no, no, but, but, um, the student who was in my
+
+SPEAKER 1
+class last semester, uh, I think that's, uh. And so that's how I, that's how the contact came.
+
+SPEAKER 0
+And, and, and actually the way it happened is she,
+
+SPEAKER 1
+in her ecosystem exercise, she was, she basically took a different, everybody went with staff and stuff and she's like, oh, I want to talk about like climate. And I was like, yeah, that's cool. So then she did the whole thing about the, the, the like the data center kind of economics and stuff like this. And I was like, oh, this is very cool. Where do you get this information? I, I would love to have somebody. And she's like, oh, it happens like that. And uh and so that's how it happened and like I feel like for like for yeah it was a big miss in the class to not have more information
+
+SPEAKER 0
+about about infrastructure so I think it was great so I will, I will after right after the class after
+
+SPEAKER 1
+after 12:25 I will I will write I think so,
+
+SPEAKER 0
+yeah, yeah.
+
+SPEAKER 1
+I didn't ask for it, but yeah, but yes, you can go for it.
+
+SPEAKER 0
+I can, I was just a pre-class survey, but that's
+
+SPEAKER 1
+it. It's OK. The, the, the next assignment will be due for the, the, the. Because of the, so yes, I said now basically, uh,
+
+SPEAKER 0
+the current assignment that are the due date for the current assignments are all gonna be scrambled because I prioritize having to be guest speaker, so, so, so, so yeah, yeah, so yeah. Yeah, so, so initially I think the. Yes government She better not throw out love, she's uh chess, I'll be calling her myself. And then give me a chance to pick it up. You can't. as well as for.
